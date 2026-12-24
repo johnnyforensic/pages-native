@@ -23,7 +23,7 @@ Give your Mac-connected agent this repository link and ask:
 
 > Install Pages Native from https://github.com/johnnyforensic/pages-native, following its README. Verify the local Pages version and native controls, preserve any existing installation and my documents, run the public smoke tests, and open a new editable test document in Apple Pages.
 
-You need a Mac with Apple Pages Creator Studio 16.0 (build 7052.0.68 tested), Python 3.14 with Pillow, and the Swift command-line tools (`xcrun swift`). Other app versions, operating systems, and agent hosts have **not** been independently certified. The original v1 was developed and tested in Mac-backed ChatGPT/Codex; other agents with compatible local tool and skill access may use it, but we have not yet independently tested them.
+You need a Mac with Apple Pages Creator Studio 16.0 (build 7052.0.68 tested), Python 3.14 with Pillow, and the Swift command-line tools (`xcrun swift`). Other app versions, operating systems, and agent hosts have **not** been independently certified. The original v1 was developed and tested in Mac-backed ChatGPT/Codex. A user-reported Grok Bot beta successfully used the core workflow and created a native document. Different agent hosts and other physical Macs still need their own validation. See [practical beta notes](BETA-NOTES.md) for known caption and pagination constraints.
 
 ## Manual setup (Mac and Codex)
 
@@ -57,6 +57,7 @@ Open the new file in Pages, edit a text box, save, close, reopen, and export a l
 
 - [Command guide](COMMANDS.md) — reading, creation, editing, validation and command examples
 - [Authoring](AUTHORING.md) — specification format and supported features
+- [Practical beta notes](BETA-NOTES.md) — multi-table captions, styles, and pagination
 - [Feature matrix](FEATURES.md) and [offline searchable guide](FEATURES.html)
 - [Native workflows](NATIVE.md) and [verification](VERIFY.md)
 - [V1 checkpoint and remaining gaps](V1.md); [research evidence](REPORT.md)

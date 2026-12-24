@@ -1,5 +1,7 @@
 # Authoring and editing
 
+For common caption, style-name, and pagination issues, see [practical beta notes](BETA-NOTES.md). These writer boundaries should not be bypassed.
+
 Use UTF-8 JSON with unique keys. The writer rejects unexpected options. Measurements are points (72 per inch), colors are `#RRGGBB`, coordinates start at the top left, and boxes are `[left, top, width, height]`. Positions inside text are zero-based UTF-16 code units. Document pages, grid rows and grid columns are one-based. Refer to [README](README.md) for the command sequence and [NATIVE](NATIVE.md) for the proof and app route.
 
 ## Start from a working plan

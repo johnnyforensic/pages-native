@@ -9,6 +9,10 @@ Use the single local implementation in `$HOME/Pages Format Lab`. This public pac
 
 Read [the v1 scope](<../../../Pages Format Lab/V1.md>) at `$HOME/Pages Format Lab/V1.md` before using experimental operations. Search exact Apple guide tasks with `python3 -m pages_lab capabilities --tasks "task name"`. A structural test alone cannot establish native editability. Keep cross-page equation reflow, math in boxes, authored text gradients and other locally tested operations experimental until the requested change passes native checks on a copy.
 
+## Avoid common v1 authoring pitfalls
+
+Read `BETA-NOTES.md` in the lab. Native table-caption creation is bounded to one table with header cells; for multiple or headerless tables, use explicit styled legend paragraphs or add attached captions through native Pages on a verified copy. Built-in style names are reserved; use distinct names, with a built-in base if useful, and explicitly set normal capitalization where required. Attached caption text is single-line; use ordinary paragraphs for multi-line legends. For fixed objects in flowing documents, require a guaranteed page from a section or an explicit page break. A kept heading and chart can repaginate; size and review the actual native PDF. Never silently drop a caption or infer pagination from a valid archive.
+
 ## Choose a route
 
 1. Read the lab’s `README.md`, `COMMANDS.md`, and the relevant section in `AUTHORING.md`. Run `python3 -m pages_lab doctor`. Check `python3 -m pages_lab capabilities "topic"` for the feature and version. See `FEATURES.md` for tested boundaries. Use real Pages on a separate local work copy for UI-only features. A listed control alone is not evidence of an end-to-end result.
