@@ -64,8 +64,8 @@ SEEDS=('580-populated-headerless.pages','03-values.pages','581-two-grids.pages',
 def seed(tables):
     require(1<=len(tables)<len(SEEDS),'use one to eight flow tables')
     listed=any(t.get('header_rows',1) or t.get('header_columns',1) for t in tables)
+    require(all('caption' not in t or t.get('header_rows',1) or t.get('header_columns',1) for t in tables),'use Pages for a native caption on a headerless table')
     if len(tables)==1 and listed and 'caption' in tables[0]:return '04-caption.pages'
-    require(all('caption' not in t for t in tables),'use Pages for captions on multiple or headerless tables')
     require(listed or len(tables)==1,'use Pages for multiple tables with no header cells anywhere')
     return SEEDS[len(tables) if listed else 0]
 

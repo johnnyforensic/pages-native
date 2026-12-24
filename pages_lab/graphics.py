@@ -35,7 +35,7 @@ class Drawings:
 
     def caption(self,owner,width,value,*,title=False):
         if value is None:return self.tx.add(3097,Message())
-        text=string(value,limit=2048)
+        text=string(value,limit=2048,soft=not title)
         sid=put_story(self.tx,shape_story(self.styles,[text],'Object Title' if title else 'Object Caption'))
         helper=self.tx.add(634,Message().put(1,7 if title else 1).put(2,1 if title else 7))
         src=prototype(633,1737592)
@@ -209,7 +209,10 @@ class Drawings:
                 continue
             count+=1
             require(count<=1000,'use at most 1000 fixed objects')
-            page=num(spec.get('page',1),1,page_limit,integer=True)
+            requested=spec.get('page',1)
+            if type(requested) is int and requested>page_limit:
+                require(False,f'fixed object targets page {requested}; guarantee it with an explicit section or page break (currently {page_limit} page(s))')
+            page=num(requested,1,page_limit,integer=True)
             if spec.get('kind')=='connector':
                 from .connections import make
                 oid=make(self,spec,page)

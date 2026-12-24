@@ -23,7 +23,7 @@ Give your Mac-connected agent this repository link and ask:
 
 > Install Pages Native from https://github.com/johnnyforensic/pages-native, following its README. Verify the local Pages version and native controls, preserve any existing installation and my documents, run the public smoke tests, and open a new editable test document in Apple Pages.
 
-You need a Mac with Apple Pages Creator Studio 16.0 (build 7052.0.68 tested), Python 3.14 with Pillow, and the Swift command-line tools (`xcrun swift`). Other app versions, operating systems, and agent hosts have **not** been independently certified. The original v1 was developed and tested in Mac-backed ChatGPT/Codex. A user-reported Grok Bot beta successfully used the core workflow and created a native document. Different agent hosts and other physical Macs still need their own validation. See [practical beta notes](BETA-NOTES.md) for known caption and pagination constraints.
+You need a Mac with Apple Pages Creator Studio 16.0 (build 7052.0.68 tested), installed at `/Applications/Pages Creator Studio.app`, Python 3.14 with Pillow in the selected interpreter, and the Swift command-line tools (`xcrun swift`). Other app versions, operating systems, and agent hosts have **not** been independently certified. The original v1 was developed and tested in Mac-backed ChatGPT/Codex. A user-reported Grok Bot beta successfully used the core workflow and created a native document. Different agent hosts and other physical Macs still need their own validation. See [practical beta notes](BETA-NOTES.md) for the verified native multi-table and multi-line caption improvements and remaining pagination constraints.
 
 ## Manual setup (Mac and Codex)
 

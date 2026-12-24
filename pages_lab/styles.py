@@ -104,7 +104,7 @@ class Styles:
         existing={r.body.sub(1).string(1,'').casefold() for r in tx.d.of_kind(2022)}
         for name,spec in styles.items():
             string(name,limit=80)
-            require(name.strip()==name and name.casefold() not in existing,'duplicate or ambiguous style name')
+            require(name.strip()==name and name.casefold() not in existing,f'reserved or duplicate style name: {name}; choose a distinct name and use base to inherit a built-in style')
             existing.add(name.casefold())
             fields(spec,CHAR_OPTIONS|PARA_OPTIONS)
             base=PARAGRAPH[enum(spec.get('base','Body'),PARAGRAPH)]

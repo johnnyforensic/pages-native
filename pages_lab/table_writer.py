@@ -17,6 +17,7 @@ from .graph import source_records
 from .util import flag
 from . import table_style
 from .story import shape_story, put_story
+from .text import refs_for
 
 DRAWABLE=1734844
 ATTACHMENT=1736323
@@ -82,6 +83,56 @@ def theme(styles,model,spec,mid=MODEL):
     extra={k:v for k,v in spec.items() if k in table_style.OPTIONS}
     model,refs=table_style.apply(tx,mid,model,refs,extra)
     tx.update(mid,model,refs=refs)
+
+
+def attach_caption(styles,draw,width,value):
+    """Replace a proven empty table-caption marker with an independent native caption.
+
+    The pinned native 04-caption control establishes the object, story and
+    helper structure. Keep them in the owning table's calculation component,
+    not the document component used by ordinary picture captions.
+    """
+    tx=styles.tx
+    d=tx.d
+    r=tx.current(draw)
+    table=r.body
+    empty=table.sub(1).rid(11)
+    marker=d.objects[empty]
+    require(marker.kind==3097 and marker.payloads==(b'',) and len(marker.infos)==1
+            and not marker.infos[0].packed(5) and not marker.infos[0].packed(6)
+            and d.location[empty]==d.location[draw] and empty not in tx.consumed,
+            'unsupported or shared table-caption marker')
+    require([q.oid for q in d.objects.values() if any(empty in i.packed(5) for i in q.infos)]==[draw],
+            'table caption marker has more than one owner')
+    candidates=[k for k,m in tx.parts.items() if d.location.get(k)==d.location[draw]
+                and any(Message(row).get(1)==empty for row in m.all(11))]
+    require(len(candidates)==1,'table caption marker has no unique component identity')
+    component=candidates[0]
+    part=tx.parts[component]
+    uuid=[Message(row) for row in part.all(11) if Message(row).get(1)==empty]
+    require(len(uuid)==1 and [f.n for f in uuid[0].fields]==[1,2]
+            and [f.n for f in uuid[0].sub(2).fields]==[1,2],'unexpected table-caption identity')
+    require(not any(Message(row).get(2)==empty for p in tx.parts.values() for row in p.all(6)),
+            'external dependency on empty caption marker')
+    donor=source_records('04-caption.pages')
+    proto=donor[1737592]
+    source=proto.body
+    require(proto.kind==633 and source.get(3)==1,'unexpected native caption prototype')
+    story=shape_story(styles,[value],'Object Caption')
+    sid=tx.add(2001,story,refs_for(story),component=component,proto=donor[source.sub(1).rid(2)])
+    helper=donor[source.rid(2)]
+    hid=tx.add(634,helper.body,component=component,proto=helper)
+    cm=source.sub(1).put(2,ref(sid)).put(4,ref(sid))
+    cm=cm.within((1,1),lambda g:g.put(2,ref(draw)).within((1,),lambda x:x.put(1,point(0,0)).put(2,point(width,0))))
+    cm=cm.within((1,3,5),lambda p:p.put(2,point(width,0)))
+    caption=tx.add(633,source.put(1,cm).put(2,ref(hid)),
+                   [cm.sub(1).rid(2),sid,hid],component=component,proto=proto)
+    refs=r.infos[0].packed(5)
+    require(refs.count(empty)==1,'unmodeled caption reference')
+    tx.update(draw,table.within((1,),lambda g:g.put(11,ref(caption))),
+              refs=[caption if old==empty else old for old in refs])
+    tx.parts[component]=part.replace(11,[row for row in part.all(11) if Message(row).get(1)!=empty])
+    tx.consumed.add(empty)
 
 
 def materialize(styles,spec,max_width,max_height):
@@ -200,12 +251,15 @@ def materialize(styles,spec,max_width,max_height):
         install_overrides(tx,draw,spec['cell_styles'])
     tx.update(draw,table.within((1,1),lambda g:g.put(1,point(0,0)).put(2,point(w,h))))
     if 'caption' in spec:
-        value=string(spec['caption'],limit=2048)
+        value=string(spec['caption'],limit=2048,soft=True)
         cap=table.sub(1).rid(11)
-        cm=d.body(cap,633)
-        sid=cm.sub(1).rid(2)
-        put_story(tx,shape_story(styles,[value],'Object Caption'),sid)
-        cm=cm.within((1,1,1,1),lambda g:g.put(2,point(w,0)))
-        tx.update(cap,cm.within((1,1,3,5),lambda p:p.put(2,point(w,0))))
+        if d.objects[cap].kind==3097:
+            attach_caption(styles,draw,w,value)
+        else:
+            cm=d.body(cap,633)
+            sid=cm.sub(1).rid(2)
+            put_story(tx,shape_story(styles,[value],'Object Caption'),sid)
+            cm=cm.within((1,1,1,1),lambda g:g.put(2,point(w,0)))
+            tx.update(cap,cm.within((1,1,3,5),lambda p:p.put(2,point(w,0))))
     return aid
 

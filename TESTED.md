@@ -13,3 +13,7 @@ A clean local Git clone into an isolated home directory subsequently installed t
 Subsequent beta-feedback regression tests verify native single-table captions, multi-table caption refusal with a two-table styled-legend alternative, reserved style-name refusal, normal-capitalization style output, soft-break refusal in object captions with an ordinary paragraph alternative, and explicit-page fixed-object authoring. No rendering claim is added for the reported 350-point chart; it was a working example, not a general sizing rule.
 
 The expanded portable suite now passes 23 Python tests on the development Mac.
+
+### Native caption maintenance update
+
+The direct writer now creates distinct native captions for multiple tables with headings and accepts U+2028 soft line breaks in attached captions. An independent caption-edit session in Pages Creator Studio 16.0 verified two editable table captions and a two-line image caption in the same native document. Editing only the second caption preserved the first table and image captions. A native save, close, reopen and fresh PDF export passed the structural and rendered-content proof (one page, 37 modeled words); visual inspection confirmed every caption was legible and in the intended location. The portable suite passes **29 Python tests**, including mixed captions across eight tables, reserved-name and explicit-page diagnostics, and the retained headerless-caption and single-line object-title guards. The reported chart sizing remains layout-dependent.

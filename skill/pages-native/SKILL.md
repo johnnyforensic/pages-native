@@ -11,7 +11,7 @@ Read [the v1 scope](<../../../Pages Format Lab/V1.md>) at `$HOME/Pages Format La
 
 ## Avoid common v1 authoring pitfalls
 
-Read `BETA-NOTES.md` in the lab. Native table-caption creation is bounded to one table with header cells; for multiple or headerless tables, use explicit styled legend paragraphs or add attached captions through native Pages on a verified copy. Built-in style names are reserved; use distinct names, with a built-in base if useful, and explicitly set normal capitalization where required. Attached caption text is single-line; use ordinary paragraphs for multi-line legends. For fixed objects in flowing documents, require a guaranteed page from a section or an explicit page break. A kept heading and chart can repaginate; size and review the actual native PDF. Never silently drop a caption or infer pagination from a valid archive.
+Read `BETA-NOTES.md` in the lab. Use native captions on multiple tables with header cells; each has independent editable storage. Attached table and image/object captions accept U+2028 soft line breaks. For a headerless caption, separate paragraph formatting or custom legends, use a styled paragraph or native Pages on a verified copy. Built-in style names are reserved; choose distinct names, specify the base if appropriate, and explicitly set `caps: normal` when needed. Fixed objects in flowing documents require guaranteed pages from sections or explicit page breaks. A kept heading and chart can repaginate; size and review the actual native PDF. Never silently drop a caption or infer pagination from a valid archive.
 
 ## Choose a route
 

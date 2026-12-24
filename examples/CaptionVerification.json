@@ -1,0 +1,74 @@
+{
+  "paper": "Letter",
+  "styles": {
+    "Beta Heading": {
+      "font": "Baskerville",
+      "size": 25,
+      "color": "#263B33",
+      "bold": true,
+      "space_after": 12
+    },
+    "Beta Body": {
+      "font": "Baskerville",
+      "size": 13,
+      "space_after": 8
+    }
+  },
+  "sections": [
+    {
+      "blocks": [
+        {
+          "text": "Native caption verification",
+          "style": "Beta Heading"
+        },
+        {
+          "table": [
+            [
+              "Item",
+              "Count"
+            ],
+            [
+              "Oak",
+              3
+            ],
+            [
+              "Elm",
+              5
+            ]
+          ],
+          "width": 320,
+          "row_height": 26,
+          "caption": "First table legend"
+        },
+        {
+          "text": "Second independent grid",
+          "style": "Beta Body"
+        },
+        {
+          "table": [
+            [
+              "Item",
+              "Count"
+            ],
+            [
+              "Pine",
+              7
+            ],
+            [
+              "Birch",
+              8
+            ]
+          ],
+          "width": 320,
+          "row_height": 26,
+          "caption": "Second table legend Line two remains attached"
+        },
+        {
+          "image": "moth",
+          "width": 240,
+          "caption": "Moth illustration Second line of image caption"
+        }
+      ]
+    }
+  ]
+}
