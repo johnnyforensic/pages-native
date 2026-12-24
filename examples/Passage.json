@@ -1,0 +1,403 @@
+{
+  "mode": "layout",
+  "sections": [
+    {
+      "name": "Harbour",
+      "background": "#FBF8EF"
+    }
+  ],
+  "styles": {
+    "Small": {
+      "font": "Avenir Next",
+      "size": 10,
+      "bold": true,
+      "color": "#00705E"
+    },
+    "Large": {
+      "font": "Georgia",
+      "size": 37,
+      "color": "#173744"
+    },
+    "Label2": {
+      "font": "Georgia",
+      "size": 19,
+      "color": "#173744"
+    },
+    "Text2": {
+      "font": "Avenir Next",
+      "size": 13,
+      "color": "#234A54"
+    }
+  },
+  "objects": [
+    {
+      "kind": "textbox",
+      "box": [
+        44,
+        34,
+        480,
+        25
+      ],
+      "style": "Small",
+      "text": "NAVIGATION     /     PLATE 02"
+    },
+    {
+      "kind": "line",
+      "points": [
+        [
+          48,
+          68
+        ],
+        [
+          564,
+          68
+        ]
+      ],
+      "stroke": {
+        "color": "#218474",
+        "width": 1,
+        "pattern": "solid"
+      }
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        42,
+        82,
+        530,
+        60
+      ],
+      "style": "Large",
+      "text": "A harbour in three marks"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        43,
+        148,
+        536,
+        52
+      ],
+      "style": "Text2",
+      "text": "A line can trace a course or sound the depth. A closed boundary marks the water that must stay clear."
+    },
+    {
+      "kind": "rectangle",
+      "box": [
+        48,
+        218,
+        516,
+        285
+      ],
+      "fill": "#DDECE8"
+    },
+    {
+      "kind": "line",
+      "points": [
+        [
+          167,
+          237
+        ],
+        [
+          167,
+          483
+        ]
+      ],
+      "stroke": {
+        "color": "#6E9892",
+        "width": 1,
+        "pattern": "solid"
+      }
+    },
+    {
+      "kind": "line",
+      "points": [
+        [
+          298,
+          237
+        ],
+        [
+          298,
+          483
+        ]
+      ],
+      "stroke": {
+        "color": "#6E9892",
+        "width": 1,
+        "pattern": "solid"
+      }
+    },
+    {
+      "kind": "line",
+      "points": [
+        [
+          430,
+          237
+        ],
+        [
+          430,
+          483
+        ]
+      ],
+      "stroke": {
+        "color": "#6E9892",
+        "width": 1,
+        "pattern": "solid"
+      }
+    },
+    {
+      "kind": "line",
+      "points": [
+        [
+          65,
+          358
+        ],
+        [
+          546,
+          358
+        ]
+      ],
+      "stroke": {
+        "color": "#6E9892",
+        "width": 1,
+        "pattern": "solid"
+      }
+    },
+    {
+      "kind": "compound",
+      "box": [
+        240,
+        294,
+        114,
+        112
+      ],
+      "fill": "#12746E",
+      "contours": [
+        [
+          [
+            0.5,
+            0
+          ],
+          [
+            1,
+            0.5
+          ],
+          [
+            0.5,
+            1
+          ],
+          [
+            0,
+            0.5
+          ]
+        ],
+        [
+          [
+            0.5,
+            0.26
+          ],
+          [
+            0.26,
+            0.5
+          ],
+          [
+            0.5,
+            0.74
+          ],
+          [
+            0.74,
+            0.5
+          ]
+        ]
+      ],
+      "alt": "A green diamond marks the shallow reef."
+    },
+    {
+      "kind": "polyline",
+      "points": [
+        [
+          70,
+          395
+        ],
+        [
+          174,
+          280
+        ],
+        [
+          342,
+          256
+        ],
+        [
+          532,
+          366
+        ]
+      ],
+      "stroke": {
+        "color": "#BF532F",
+        "width": 3,
+        "pattern": "medium"
+      }
+    },
+    {
+      "kind": "curve",
+      "points": [
+        [
+          70,
+          395
+        ],
+        [
+          162,
+          534,
+          391,
+          422,
+          532,
+          366
+        ]
+      ],
+      "stroke": {
+        "color": "#103D50",
+        "width": 4,
+        "pattern": "solid"
+      }
+    },
+    {
+      "kind": "ellipse",
+      "box": [
+        63,
+        388,
+        14,
+        14
+      ],
+      "fill": "#103D50"
+    },
+    {
+      "kind": "ellipse",
+      "box": [
+        525,
+        359,
+        14,
+        14
+      ],
+      "fill": "#103D50"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        45,
+        523,
+        515,
+        35
+      ],
+      "style": "Label2",
+      "text": "Reading the chart"
+    },
+    {
+      "kind": "line",
+      "points": [
+        [
+          50,
+          594
+        ],
+        [
+          121,
+          594
+        ]
+      ],
+      "stroke": {
+        "color": "#103D50",
+        "width": 4,
+        "pattern": "solid"
+      }
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        144,
+        579,
+        403,
+        40
+      ],
+      "style": "Text2",
+      "text": "The solid course takes the deeper southern channel."
+    },
+    {
+      "kind": "line",
+      "points": [
+        [
+          50,
+          641
+        ],
+        [
+          121,
+          641
+        ]
+      ],
+      "stroke": {
+        "color": "#BF532F",
+        "width": 3,
+        "pattern": "medium"
+      }
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        144,
+        626,
+        405,
+        40
+      ],
+      "style": "Text2",
+      "text": "The dashed course passes north of the reef."
+    },
+    {
+      "kind": "diamond",
+      "box": [
+        75,
+        673,
+        23,
+        23
+      ],
+      "fill": "#12746E"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        144,
+        671,
+        405,
+        38
+      ],
+      "style": "Text2",
+      "text": "The green diamond marks the reef."
+    },
+    {
+      "kind": "line",
+      "points": [
+        [
+          48,
+          724
+        ],
+        [
+          564,
+          724
+        ]
+      ],
+      "stroke": {
+        "color": "#218474",
+        "width": 1,
+        "pattern": "solid"
+      }
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        45,
+        736,
+        520,
+        30
+      ],
+      "style": "Small",
+      "text": "ILLUSTRATIVE ROUTES     /     FICTIONAL HARBOUR"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+.env*
+private/
+scratch/
+dist/
+research/controls/flow.template
+research/controls/layout.template
+research/controls/90-mathml.pages
+research/controls/971-math-floating.pages

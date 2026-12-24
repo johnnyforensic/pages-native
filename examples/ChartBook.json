@@ -1,0 +1,2703 @@
+{
+  "mode": "layout",
+  "paper": "Letter",
+  "orientation": "landscape",
+  "sections": [
+    {
+      "name": "column"
+    },
+    {
+      "name": "stacked-column"
+    },
+    {
+      "name": "bar"
+    },
+    {
+      "name": "stacked-bar"
+    },
+    {
+      "name": "line"
+    },
+    {
+      "name": "area"
+    },
+    {
+      "name": "stacked-area"
+    },
+    {
+      "name": "radar"
+    },
+    {
+      "name": "mixed"
+    },
+    {
+      "name": "two-axis"
+    },
+    {
+      "name": "3d-column"
+    },
+    {
+      "name": "3d-stacked-column"
+    },
+    {
+      "name": "3d-bar"
+    },
+    {
+      "name": "3d-stacked-bar"
+    },
+    {
+      "name": "3d-line"
+    },
+    {
+      "name": "3d-area"
+    },
+    {
+      "name": "3d-stacked-area"
+    },
+    {
+      "name": "interactive-column"
+    },
+    {
+      "name": "interactive-bar"
+    },
+    {
+      "name": "pie"
+    },
+    {
+      "name": "donut"
+    },
+    {
+      "name": "3d-pie"
+    },
+    {
+      "name": "scatter"
+    },
+    {
+      "name": "bubble"
+    },
+    {
+      "name": "interactive-scatter"
+    },
+    {
+      "name": "interactive-bubble"
+    }
+  ],
+  "objects": [
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        48,
+        32,
+        500,
+        28
+      ],
+      "style": "Label type",
+      "text": "THE NIGHT GARDEN     /     DATA PLATE     01"
+    },
+    {
+      "page": 1,
+      "kind": "rectangle",
+      "box": [
+        52,
+        64,
+        688,
+        1
+      ],
+      "fill": "#006D68"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        48,
+        76,
+        651,
+        58
+      ],
+      "style": "Chart title",
+      "text": "Column"
+    },
+    {
+      "page": 1,
+      "kind": "chart",
+      "box": [
+        96,
+        177,
+        600,
+        290
+      ],
+      "type": "column",
+      "grid": {
+        "rows": [
+          "Early",
+          "Late"
+        ],
+        "columns": [
+          "Mint",
+          "Fennel",
+          "Sage",
+          "Thyme",
+          "Dill"
+        ],
+        "values": [
+          [
+            18,
+            29,
+            12,
+            26,
+            34
+          ],
+          [
+            21,
+            39,
+            28,
+            33,
+            24
+          ]
+        ]
+      },
+      "alt": "Counts on five timed walks through the garden."
+    },
+    {
+      "page": 1,
+      "kind": "rectangle",
+      "box": [
+        52,
+        520,
+        688,
+        1
+      ],
+      "fill": "#DDF1E6"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        48,
+        531,
+        681,
+        40
+      ],
+      "style": "Chart note",
+      "text": "A sample of five counts from the herb beds. In Pages, select the chart to inspect its data."
+    },
+    {
+      "page": 2,
+      "kind": "textbox",
+      "box": [
+        48,
+        32,
+        500,
+        28
+      ],
+      "style": "Label type",
+      "text": "THE NIGHT GARDEN     /     DATA PLATE     02"
+    },
+    {
+      "page": 2,
+      "kind": "rectangle",
+      "box": [
+        52,
+        64,
+        688,
+        1
+      ],
+      "fill": "#006D68"
+    },
+    {
+      "page": 2,
+      "kind": "textbox",
+      "box": [
+        48,
+        76,
+        651,
+        58
+      ],
+      "style": "Chart title",
+      "text": "Stacked column"
+    },
+    {
+      "page": 2,
+      "kind": "chart",
+      "box": [
+        96,
+        177,
+        600,
+        290
+      ],
+      "type": "stacked-column",
+      "grid": {
+        "rows": [
+          "Early",
+          "Late"
+        ],
+        "columns": [
+          "Mint",
+          "Fennel",
+          "Sage",
+          "Thyme",
+          "Dill"
+        ],
+        "values": [
+          [
+            18,
+            29,
+            12,
+            26,
+            34
+          ],
+          [
+            21,
+            39,
+            28,
+            33,
+            24
+          ]
+        ]
+      },
+      "alt": "Counts on five timed walks through the garden."
+    },
+    {
+      "page": 2,
+      "kind": "rectangle",
+      "box": [
+        52,
+        520,
+        688,
+        1
+      ],
+      "fill": "#DDF1E6"
+    },
+    {
+      "page": 2,
+      "kind": "textbox",
+      "box": [
+        48,
+        531,
+        681,
+        40
+      ],
+      "style": "Chart note",
+      "text": "A sample of five counts from the herb beds. In Pages, select the chart to inspect its data."
+    },
+    {
+      "page": 3,
+      "kind": "textbox",
+      "box": [
+        48,
+        32,
+        500,
+        28
+      ],
+      "style": "Label type",
+      "text": "THE NIGHT GARDEN     /     DATA PLATE     03"
+    },
+    {
+      "page": 3,
+      "kind": "rectangle",
+      "box": [
+        52,
+        64,
+        688,
+        1
+      ],
+      "fill": "#006D68"
+    },
+    {
+      "page": 3,
+      "kind": "textbox",
+      "box": [
+        48,
+        76,
+        651,
+        58
+      ],
+      "style": "Chart title",
+      "text": "Bar"
+    },
+    {
+      "page": 3,
+      "kind": "chart",
+      "box": [
+        96,
+        177,
+        600,
+        290
+      ],
+      "type": "bar",
+      "grid": {
+        "rows": [
+          "Early",
+          "Late"
+        ],
+        "columns": [
+          "Mint",
+          "Fennel",
+          "Sage",
+          "Thyme",
+          "Dill"
+        ],
+        "values": [
+          [
+            18,
+            29,
+            12,
+            26,
+            34
+          ],
+          [
+            21,
+            39,
+            28,
+            33,
+            24
+          ]
+        ]
+      },
+      "alt": "Counts on five timed walks through the garden."
+    },
+    {
+      "page": 3,
+      "kind": "rectangle",
+      "box": [
+        52,
+        520,
+        688,
+        1
+      ],
+      "fill": "#DDF1E6"
+    },
+    {
+      "page": 3,
+      "kind": "textbox",
+      "box": [
+        48,
+        531,
+        681,
+        40
+      ],
+      "style": "Chart note",
+      "text": "A sample of five counts from the herb beds. In Pages, select the chart to inspect its data."
+    },
+    {
+      "page": 4,
+      "kind": "textbox",
+      "box": [
+        48,
+        32,
+        500,
+        28
+      ],
+      "style": "Label type",
+      "text": "THE NIGHT GARDEN     /     DATA PLATE     04"
+    },
+    {
+      "page": 4,
+      "kind": "rectangle",
+      "box": [
+        52,
+        64,
+        688,
+        1
+      ],
+      "fill": "#006D68"
+    },
+    {
+      "page": 4,
+      "kind": "textbox",
+      "box": [
+        48,
+        76,
+        651,
+        58
+      ],
+      "style": "Chart title",
+      "text": "Stacked bar"
+    },
+    {
+      "page": 4,
+      "kind": "chart",
+      "box": [
+        96,
+        177,
+        600,
+        290
+      ],
+      "type": "stacked-bar",
+      "grid": {
+        "rows": [
+          "Early",
+          "Late"
+        ],
+        "columns": [
+          "Mint",
+          "Fennel",
+          "Sage",
+          "Thyme",
+          "Dill"
+        ],
+        "values": [
+          [
+            18,
+            29,
+            12,
+            26,
+            34
+          ],
+          [
+            21,
+            39,
+            28,
+            33,
+            24
+          ]
+        ]
+      },
+      "alt": "Counts on five timed walks through the garden."
+    },
+    {
+      "page": 4,
+      "kind": "rectangle",
+      "box": [
+        52,
+        520,
+        688,
+        1
+      ],
+      "fill": "#DDF1E6"
+    },
+    {
+      "page": 4,
+      "kind": "textbox",
+      "box": [
+        48,
+        531,
+        681,
+        40
+      ],
+      "style": "Chart note",
+      "text": "A sample of five counts from the herb beds. In Pages, select the chart to inspect its data."
+    },
+    {
+      "page": 5,
+      "kind": "textbox",
+      "box": [
+        48,
+        32,
+        500,
+        28
+      ],
+      "style": "Label type",
+      "text": "THE NIGHT GARDEN     /     DATA PLATE     05"
+    },
+    {
+      "page": 5,
+      "kind": "rectangle",
+      "box": [
+        52,
+        64,
+        688,
+        1
+      ],
+      "fill": "#006D68"
+    },
+    {
+      "page": 5,
+      "kind": "textbox",
+      "box": [
+        48,
+        76,
+        651,
+        58
+      ],
+      "style": "Chart title",
+      "text": "Line"
+    },
+    {
+      "page": 5,
+      "kind": "chart",
+      "box": [
+        96,
+        177,
+        600,
+        290
+      ],
+      "type": "line",
+      "grid": {
+        "rows": [
+          "Early",
+          "Late"
+        ],
+        "columns": [
+          "Mint",
+          "Fennel",
+          "Sage",
+          "Thyme",
+          "Dill"
+        ],
+        "values": [
+          [
+            18,
+            29,
+            12,
+            26,
+            34
+          ],
+          [
+            21,
+            39,
+            28,
+            33,
+            24
+          ]
+        ]
+      },
+      "alt": "Counts on five timed walks through the garden."
+    },
+    {
+      "page": 5,
+      "kind": "rectangle",
+      "box": [
+        52,
+        520,
+        688,
+        1
+      ],
+      "fill": "#DDF1E6"
+    },
+    {
+      "page": 5,
+      "kind": "textbox",
+      "box": [
+        48,
+        531,
+        681,
+        40
+      ],
+      "style": "Chart note",
+      "text": "A sample of five counts from the herb beds. In Pages, select the chart to inspect its data."
+    },
+    {
+      "page": 6,
+      "kind": "textbox",
+      "box": [
+        48,
+        32,
+        500,
+        28
+      ],
+      "style": "Label type",
+      "text": "THE NIGHT GARDEN     /     DATA PLATE     06"
+    },
+    {
+      "page": 6,
+      "kind": "rectangle",
+      "box": [
+        52,
+        64,
+        688,
+        1
+      ],
+      "fill": "#006D68"
+    },
+    {
+      "page": 6,
+      "kind": "textbox",
+      "box": [
+        48,
+        76,
+        651,
+        58
+      ],
+      "style": "Chart title",
+      "text": "Area"
+    },
+    {
+      "page": 6,
+      "kind": "chart",
+      "box": [
+        96,
+        177,
+        600,
+        290
+      ],
+      "type": "area",
+      "grid": {
+        "rows": [
+          "Early",
+          "Late"
+        ],
+        "columns": [
+          "Mint",
+          "Fennel",
+          "Sage",
+          "Thyme",
+          "Dill"
+        ],
+        "values": [
+          [
+            18,
+            29,
+            12,
+            26,
+            34
+          ],
+          [
+            21,
+            39,
+            28,
+            33,
+            24
+          ]
+        ]
+      },
+      "alt": "Counts on five timed walks through the garden."
+    },
+    {
+      "page": 6,
+      "kind": "rectangle",
+      "box": [
+        52,
+        520,
+        688,
+        1
+      ],
+      "fill": "#DDF1E6"
+    },
+    {
+      "page": 6,
+      "kind": "textbox",
+      "box": [
+        48,
+        531,
+        681,
+        40
+      ],
+      "style": "Chart note",
+      "text": "A sample of five counts from the herb beds. In Pages, select the chart to inspect its data."
+    },
+    {
+      "page": 7,
+      "kind": "textbox",
+      "box": [
+        48,
+        32,
+        500,
+        28
+      ],
+      "style": "Label type",
+      "text": "THE NIGHT GARDEN     /     DATA PLATE     07"
+    },
+    {
+      "page": 7,
+      "kind": "rectangle",
+      "box": [
+        52,
+        64,
+        688,
+        1
+      ],
+      "fill": "#006D68"
+    },
+    {
+      "page": 7,
+      "kind": "textbox",
+      "box": [
+        48,
+        76,
+        651,
+        58
+      ],
+      "style": "Chart title",
+      "text": "Stacked area"
+    },
+    {
+      "page": 7,
+      "kind": "chart",
+      "box": [
+        96,
+        177,
+        600,
+        290
+      ],
+      "type": "stacked-area",
+      "grid": {
+        "rows": [
+          "Early",
+          "Late"
+        ],
+        "columns": [
+          "Mint",
+          "Fennel",
+          "Sage",
+          "Thyme",
+          "Dill"
+        ],
+        "values": [
+          [
+            18,
+            29,
+            12,
+            26,
+            34
+          ],
+          [
+            21,
+            39,
+            28,
+            33,
+            24
+          ]
+        ]
+      },
+      "alt": "Counts on five timed walks through the garden."
+    },
+    {
+      "page": 7,
+      "kind": "rectangle",
+      "box": [
+        52,
+        520,
+        688,
+        1
+      ],
+      "fill": "#DDF1E6"
+    },
+    {
+      "page": 7,
+      "kind": "textbox",
+      "box": [
+        48,
+        531,
+        681,
+        40
+      ],
+      "style": "Chart note",
+      "text": "A sample of five counts from the herb beds. In Pages, select the chart to inspect its data."
+    },
+    {
+      "page": 8,
+      "kind": "textbox",
+      "box": [
+        48,
+        32,
+        500,
+        28
+      ],
+      "style": "Label type",
+      "text": "THE NIGHT GARDEN     /     DATA PLATE     08"
+    },
+    {
+      "page": 8,
+      "kind": "rectangle",
+      "box": [
+        52,
+        64,
+        688,
+        1
+      ],
+      "fill": "#006D68"
+    },
+    {
+      "page": 8,
+      "kind": "textbox",
+      "box": [
+        48,
+        76,
+        651,
+        58
+      ],
+      "style": "Chart title",
+      "text": "Radar"
+    },
+    {
+      "page": 8,
+      "kind": "chart",
+      "box": [
+        96,
+        177,
+        600,
+        290
+      ],
+      "type": "radar",
+      "grid": {
+        "rows": [
+          "Early",
+          "Late"
+        ],
+        "columns": [
+          "Mint",
+          "Fennel",
+          "Sage",
+          "Thyme",
+          "Dill"
+        ],
+        "values": [
+          [
+            18,
+            29,
+            12,
+            26,
+            34
+          ],
+          [
+            21,
+            39,
+            28,
+            33,
+            24
+          ]
+        ]
+      },
+      "alt": "Counts on five timed walks through the garden."
+    },
+    {
+      "page": 8,
+      "kind": "rectangle",
+      "box": [
+        52,
+        520,
+        688,
+        1
+      ],
+      "fill": "#DDF1E6"
+    },
+    {
+      "page": 8,
+      "kind": "textbox",
+      "box": [
+        48,
+        531,
+        681,
+        40
+      ],
+      "style": "Chart note",
+      "text": "A sample of five counts from the herb beds. In Pages, select the chart to inspect its data."
+    },
+    {
+      "page": 9,
+      "kind": "textbox",
+      "box": [
+        48,
+        32,
+        500,
+        28
+      ],
+      "style": "Label type",
+      "text": "THE NIGHT GARDEN     /     DATA PLATE     09"
+    },
+    {
+      "page": 9,
+      "kind": "rectangle",
+      "box": [
+        52,
+        64,
+        688,
+        1
+      ],
+      "fill": "#006D68"
+    },
+    {
+      "page": 9,
+      "kind": "textbox",
+      "box": [
+        48,
+        76,
+        651,
+        58
+      ],
+      "style": "Chart title",
+      "text": "Mixed"
+    },
+    {
+      "page": 9,
+      "kind": "chart",
+      "box": [
+        96,
+        177,
+        600,
+        290
+      ],
+      "type": "mixed",
+      "grid": {
+        "rows": [
+          "Early",
+          "Late"
+        ],
+        "columns": [
+          "Mint",
+          "Fennel",
+          "Sage",
+          "Thyme",
+          "Dill"
+        ],
+        "values": [
+          [
+            18,
+            29,
+            12,
+            26,
+            34
+          ],
+          [
+            21,
+            39,
+            28,
+            33,
+            24
+          ]
+        ]
+      },
+      "alt": "Counts on five timed walks through the garden."
+    },
+    {
+      "page": 9,
+      "kind": "rectangle",
+      "box": [
+        52,
+        520,
+        688,
+        1
+      ],
+      "fill": "#DDF1E6"
+    },
+    {
+      "page": 9,
+      "kind": "textbox",
+      "box": [
+        48,
+        531,
+        681,
+        40
+      ],
+      "style": "Chart note",
+      "text": "A sample of five counts from the herb beds. In Pages, select the chart to inspect its data."
+    },
+    {
+      "page": 10,
+      "kind": "textbox",
+      "box": [
+        48,
+        32,
+        500,
+        28
+      ],
+      "style": "Label type",
+      "text": "THE NIGHT GARDEN     /     DATA PLATE     10"
+    },
+    {
+      "page": 10,
+      "kind": "rectangle",
+      "box": [
+        52,
+        64,
+        688,
+        1
+      ],
+      "fill": "#006D68"
+    },
+    {
+      "page": 10,
+      "kind": "textbox",
+      "box": [
+        48,
+        76,
+        651,
+        58
+      ],
+      "style": "Chart title",
+      "text": "Two axes"
+    },
+    {
+      "page": 10,
+      "kind": "chart",
+      "box": [
+        96,
+        177,
+        600,
+        290
+      ],
+      "type": "two-axis",
+      "grid": {
+        "rows": [
+          "Early",
+          "Late"
+        ],
+        "columns": [
+          "Mint",
+          "Fennel",
+          "Sage",
+          "Thyme",
+          "Dill"
+        ],
+        "values": [
+          [
+            18,
+            29,
+            12,
+            26,
+            34
+          ],
+          [
+            21,
+            39,
+            28,
+            33,
+            24
+          ]
+        ]
+      },
+      "alt": "Counts on five timed walks through the garden."
+    },
+    {
+      "page": 10,
+      "kind": "rectangle",
+      "box": [
+        52,
+        520,
+        688,
+        1
+      ],
+      "fill": "#DDF1E6"
+    },
+    {
+      "page": 10,
+      "kind": "textbox",
+      "box": [
+        48,
+        531,
+        681,
+        40
+      ],
+      "style": "Chart note",
+      "text": "A sample of five counts from the herb beds. In Pages, select the chart to inspect its data."
+    },
+    {
+      "page": 11,
+      "kind": "textbox",
+      "box": [
+        48,
+        32,
+        500,
+        28
+      ],
+      "style": "Label type",
+      "text": "THE NIGHT GARDEN     /     DATA PLATE     11"
+    },
+    {
+      "page": 11,
+      "kind": "rectangle",
+      "box": [
+        52,
+        64,
+        688,
+        1
+      ],
+      "fill": "#006D68"
+    },
+    {
+      "page": 11,
+      "kind": "textbox",
+      "box": [
+        48,
+        76,
+        651,
+        58
+      ],
+      "style": "Chart title",
+      "text": "3D column"
+    },
+    {
+      "page": 11,
+      "kind": "chart",
+      "box": [
+        136,
+        190,
+        520,
+        255
+      ],
+      "type": "3d-column",
+      "grid": {
+        "rows": [
+          "Early",
+          "Late"
+        ],
+        "columns": [
+          "Mint",
+          "Fennel",
+          "Sage",
+          "Thyme",
+          "Dill"
+        ],
+        "values": [
+          [
+            18,
+            29,
+            12,
+            26,
+            34
+          ],
+          [
+            21,
+            39,
+            28,
+            33,
+            24
+          ]
+        ]
+      },
+      "alt": "Counts on five timed walks through the garden."
+    },
+    {
+      "page": 11,
+      "kind": "rectangle",
+      "box": [
+        52,
+        520,
+        688,
+        1
+      ],
+      "fill": "#DDF1E6"
+    },
+    {
+      "page": 11,
+      "kind": "textbox",
+      "box": [
+        48,
+        531,
+        681,
+        40
+      ],
+      "style": "Chart note",
+      "text": "A sample of five counts from the herb beds. In Pages, select the chart to inspect its data."
+    },
+    {
+      "page": 12,
+      "kind": "textbox",
+      "box": [
+        48,
+        32,
+        500,
+        28
+      ],
+      "style": "Label type",
+      "text": "THE NIGHT GARDEN     /     DATA PLATE     12"
+    },
+    {
+      "page": 12,
+      "kind": "rectangle",
+      "box": [
+        52,
+        64,
+        688,
+        1
+      ],
+      "fill": "#006D68"
+    },
+    {
+      "page": 12,
+      "kind": "textbox",
+      "box": [
+        48,
+        76,
+        651,
+        58
+      ],
+      "style": "Chart title",
+      "text": "3D stacked column"
+    },
+    {
+      "page": 12,
+      "kind": "chart",
+      "box": [
+        136,
+        190,
+        520,
+        255
+      ],
+      "type": "3d-stacked-column",
+      "grid": {
+        "rows": [
+          "Early",
+          "Late"
+        ],
+        "columns": [
+          "Mint",
+          "Fennel",
+          "Sage",
+          "Thyme",
+          "Dill"
+        ],
+        "values": [
+          [
+            18,
+            29,
+            12,
+            26,
+            34
+          ],
+          [
+            21,
+            39,
+            28,
+            33,
+            24
+          ]
+        ]
+      },
+      "alt": "Counts on five timed walks through the garden."
+    },
+    {
+      "page": 12,
+      "kind": "rectangle",
+      "box": [
+        52,
+        520,
+        688,
+        1
+      ],
+      "fill": "#DDF1E6"
+    },
+    {
+      "page": 12,
+      "kind": "textbox",
+      "box": [
+        48,
+        531,
+        681,
+        40
+      ],
+      "style": "Chart note",
+      "text": "A sample of five counts from the herb beds. In Pages, select the chart to inspect its data."
+    },
+    {
+      "page": 13,
+      "kind": "textbox",
+      "box": [
+        48,
+        32,
+        500,
+        28
+      ],
+      "style": "Label type",
+      "text": "THE NIGHT GARDEN     /     DATA PLATE     13"
+    },
+    {
+      "page": 13,
+      "kind": "rectangle",
+      "box": [
+        52,
+        64,
+        688,
+        1
+      ],
+      "fill": "#006D68"
+    },
+    {
+      "page": 13,
+      "kind": "textbox",
+      "box": [
+        48,
+        76,
+        651,
+        58
+      ],
+      "style": "Chart title",
+      "text": "3D bar"
+    },
+    {
+      "page": 13,
+      "kind": "chart",
+      "box": [
+        136,
+        190,
+        520,
+        255
+      ],
+      "type": "3d-bar",
+      "grid": {
+        "rows": [
+          "Early",
+          "Late"
+        ],
+        "columns": [
+          "Mint",
+          "Fennel",
+          "Sage",
+          "Thyme",
+          "Dill"
+        ],
+        "values": [
+          [
+            18,
+            29,
+            12,
+            26,
+            34
+          ],
+          [
+            21,
+            39,
+            28,
+            33,
+            24
+          ]
+        ]
+      },
+      "alt": "Counts on five timed walks through the garden."
+    },
+    {
+      "page": 13,
+      "kind": "rectangle",
+      "box": [
+        52,
+        520,
+        688,
+        1
+      ],
+      "fill": "#DDF1E6"
+    },
+    {
+      "page": 13,
+      "kind": "textbox",
+      "box": [
+        48,
+        531,
+        681,
+        40
+      ],
+      "style": "Chart note",
+      "text": "A sample of five counts from the herb beds. In Pages, select the chart to inspect its data."
+    },
+    {
+      "page": 14,
+      "kind": "textbox",
+      "box": [
+        48,
+        32,
+        500,
+        28
+      ],
+      "style": "Label type",
+      "text": "THE NIGHT GARDEN     /     DATA PLATE     14"
+    },
+    {
+      "page": 14,
+      "kind": "rectangle",
+      "box": [
+        52,
+        64,
+        688,
+        1
+      ],
+      "fill": "#006D68"
+    },
+    {
+      "page": 14,
+      "kind": "textbox",
+      "box": [
+        48,
+        76,
+        651,
+        58
+      ],
+      "style": "Chart title",
+      "text": "3D stacked bar"
+    },
+    {
+      "page": 14,
+      "kind": "chart",
+      "box": [
+        136,
+        190,
+        520,
+        255
+      ],
+      "type": "3d-stacked-bar",
+      "grid": {
+        "rows": [
+          "Early",
+          "Late"
+        ],
+        "columns": [
+          "Mint",
+          "Fennel",
+          "Sage",
+          "Thyme",
+          "Dill"
+        ],
+        "values": [
+          [
+            18,
+            29,
+            12,
+            26,
+            34
+          ],
+          [
+            21,
+            39,
+            28,
+            33,
+            24
+          ]
+        ]
+      },
+      "alt": "Counts on five timed walks through the garden."
+    },
+    {
+      "page": 14,
+      "kind": "rectangle",
+      "box": [
+        52,
+        520,
+        688,
+        1
+      ],
+      "fill": "#DDF1E6"
+    },
+    {
+      "page": 14,
+      "kind": "textbox",
+      "box": [
+        48,
+        531,
+        681,
+        40
+      ],
+      "style": "Chart note",
+      "text": "A sample of five counts from the herb beds. In Pages, select the chart to inspect its data."
+    },
+    {
+      "page": 15,
+      "kind": "textbox",
+      "box": [
+        48,
+        32,
+        500,
+        28
+      ],
+      "style": "Label type",
+      "text": "THE NIGHT GARDEN     /     DATA PLATE     15"
+    },
+    {
+      "page": 15,
+      "kind": "rectangle",
+      "box": [
+        52,
+        64,
+        688,
+        1
+      ],
+      "fill": "#006D68"
+    },
+    {
+      "page": 15,
+      "kind": "textbox",
+      "box": [
+        48,
+        76,
+        651,
+        58
+      ],
+      "style": "Chart title",
+      "text": "3D line"
+    },
+    {
+      "page": 15,
+      "kind": "chart",
+      "box": [
+        136,
+        190,
+        520,
+        255
+      ],
+      "type": "3d-line",
+      "grid": {
+        "rows": [
+          "Early",
+          "Late"
+        ],
+        "columns": [
+          "Mint",
+          "Fennel",
+          "Sage",
+          "Thyme",
+          "Dill"
+        ],
+        "values": [
+          [
+            18,
+            29,
+            12,
+            26,
+            34
+          ],
+          [
+            21,
+            39,
+            28,
+            33,
+            24
+          ]
+        ]
+      },
+      "alt": "Counts on five timed walks through the garden."
+    },
+    {
+      "page": 15,
+      "kind": "rectangle",
+      "box": [
+        52,
+        520,
+        688,
+        1
+      ],
+      "fill": "#DDF1E6"
+    },
+    {
+      "page": 15,
+      "kind": "textbox",
+      "box": [
+        48,
+        531,
+        681,
+        40
+      ],
+      "style": "Chart note",
+      "text": "A sample of five counts from the herb beds. In Pages, select the chart to inspect its data."
+    },
+    {
+      "page": 16,
+      "kind": "textbox",
+      "box": [
+        48,
+        32,
+        500,
+        28
+      ],
+      "style": "Label type",
+      "text": "THE NIGHT GARDEN     /     DATA PLATE     16"
+    },
+    {
+      "page": 16,
+      "kind": "rectangle",
+      "box": [
+        52,
+        64,
+        688,
+        1
+      ],
+      "fill": "#006D68"
+    },
+    {
+      "page": 16,
+      "kind": "textbox",
+      "box": [
+        48,
+        76,
+        651,
+        58
+      ],
+      "style": "Chart title",
+      "text": "3D area"
+    },
+    {
+      "page": 16,
+      "kind": "chart",
+      "box": [
+        136,
+        190,
+        520,
+        255
+      ],
+      "type": "3d-area",
+      "grid": {
+        "rows": [
+          "Early",
+          "Late"
+        ],
+        "columns": [
+          "Mint",
+          "Fennel",
+          "Sage",
+          "Thyme",
+          "Dill"
+        ],
+        "values": [
+          [
+            18,
+            29,
+            12,
+            26,
+            34
+          ],
+          [
+            21,
+            39,
+            28,
+            33,
+            24
+          ]
+        ]
+      },
+      "alt": "Counts on five timed walks through the garden."
+    },
+    {
+      "page": 16,
+      "kind": "rectangle",
+      "box": [
+        52,
+        520,
+        688,
+        1
+      ],
+      "fill": "#DDF1E6"
+    },
+    {
+      "page": 16,
+      "kind": "textbox",
+      "box": [
+        48,
+        531,
+        681,
+        40
+      ],
+      "style": "Chart note",
+      "text": "A sample of five counts from the herb beds. In Pages, select the chart to inspect its data."
+    },
+    {
+      "page": 17,
+      "kind": "textbox",
+      "box": [
+        48,
+        32,
+        500,
+        28
+      ],
+      "style": "Label type",
+      "text": "THE NIGHT GARDEN     /     DATA PLATE     17"
+    },
+    {
+      "page": 17,
+      "kind": "rectangle",
+      "box": [
+        52,
+        64,
+        688,
+        1
+      ],
+      "fill": "#006D68"
+    },
+    {
+      "page": 17,
+      "kind": "textbox",
+      "box": [
+        48,
+        76,
+        651,
+        58
+      ],
+      "style": "Chart title",
+      "text": "3D stacked area"
+    },
+    {
+      "page": 17,
+      "kind": "chart",
+      "box": [
+        136,
+        190,
+        520,
+        255
+      ],
+      "type": "3d-stacked-area",
+      "grid": {
+        "rows": [
+          "Early",
+          "Late"
+        ],
+        "columns": [
+          "Mint",
+          "Fennel",
+          "Sage",
+          "Thyme",
+          "Dill"
+        ],
+        "values": [
+          [
+            18,
+            29,
+            12,
+            26,
+            34
+          ],
+          [
+            21,
+            39,
+            28,
+            33,
+            24
+          ]
+        ]
+      },
+      "alt": "Counts on five timed walks through the garden."
+    },
+    {
+      "page": 17,
+      "kind": "rectangle",
+      "box": [
+        52,
+        520,
+        688,
+        1
+      ],
+      "fill": "#DDF1E6"
+    },
+    {
+      "page": 17,
+      "kind": "textbox",
+      "box": [
+        48,
+        531,
+        681,
+        40
+      ],
+      "style": "Chart note",
+      "text": "A sample of five counts from the herb beds. In Pages, select the chart to inspect its data."
+    },
+    {
+      "page": 18,
+      "kind": "textbox",
+      "box": [
+        48,
+        32,
+        500,
+        28
+      ],
+      "style": "Label type",
+      "text": "THE NIGHT GARDEN     /     DATA PLATE     18"
+    },
+    {
+      "page": 18,
+      "kind": "rectangle",
+      "box": [
+        52,
+        64,
+        688,
+        1
+      ],
+      "fill": "#006D68"
+    },
+    {
+      "page": 18,
+      "kind": "textbox",
+      "box": [
+        48,
+        76,
+        651,
+        58
+      ],
+      "style": "Chart title",
+      "text": "Interactive column"
+    },
+    {
+      "page": 18,
+      "kind": "chart",
+      "box": [
+        123,
+        180,
+        546,
+        239
+      ],
+      "type": "interactive-column",
+      "grid": {
+        "rows": [
+          "Early",
+          "Late"
+        ],
+        "columns": [
+          "Mint",
+          "Fennel",
+          "Sage",
+          "Thyme",
+          "Dill"
+        ],
+        "values": [
+          [
+            18,
+            29,
+            12,
+            26,
+            34
+          ],
+          [
+            21,
+            39,
+            28,
+            33,
+            24
+          ]
+        ]
+      },
+      "alt": "Counts on five timed walks through the garden."
+    },
+    {
+      "page": 18,
+      "kind": "rectangle",
+      "box": [
+        52,
+        520,
+        688,
+        1
+      ],
+      "fill": "#DDF1E6"
+    },
+    {
+      "page": 18,
+      "kind": "textbox",
+      "box": [
+        48,
+        531,
+        681,
+        40
+      ],
+      "style": "Chart note",
+      "text": "A sample of five counts from the herb beds. In Pages, select the chart to inspect its data."
+    },
+    {
+      "page": 19,
+      "kind": "textbox",
+      "box": [
+        48,
+        32,
+        500,
+        28
+      ],
+      "style": "Label type",
+      "text": "THE NIGHT GARDEN     /     DATA PLATE     19"
+    },
+    {
+      "page": 19,
+      "kind": "rectangle",
+      "box": [
+        52,
+        64,
+        688,
+        1
+      ],
+      "fill": "#006D68"
+    },
+    {
+      "page": 19,
+      "kind": "textbox",
+      "box": [
+        48,
+        76,
+        651,
+        58
+      ],
+      "style": "Chart title",
+      "text": "Interactive bar"
+    },
+    {
+      "page": 19,
+      "kind": "chart",
+      "box": [
+        123,
+        180,
+        546,
+        239
+      ],
+      "type": "interactive-bar",
+      "grid": {
+        "rows": [
+          "Early",
+          "Late"
+        ],
+        "columns": [
+          "Mint",
+          "Fennel",
+          "Sage",
+          "Thyme",
+          "Dill"
+        ],
+        "values": [
+          [
+            18,
+            29,
+            12,
+            26,
+            34
+          ],
+          [
+            21,
+            39,
+            28,
+            33,
+            24
+          ]
+        ]
+      },
+      "alt": "Counts on five timed walks through the garden."
+    },
+    {
+      "page": 19,
+      "kind": "rectangle",
+      "box": [
+        52,
+        520,
+        688,
+        1
+      ],
+      "fill": "#DDF1E6"
+    },
+    {
+      "page": 19,
+      "kind": "textbox",
+      "box": [
+        48,
+        531,
+        681,
+        40
+      ],
+      "style": "Chart note",
+      "text": "A sample of five counts from the herb beds. In Pages, select the chart to inspect its data."
+    },
+    {
+      "page": 20,
+      "kind": "textbox",
+      "box": [
+        48,
+        32,
+        500,
+        28
+      ],
+      "style": "Label type",
+      "text": "THE NIGHT GARDEN     /     DATA PLATE     20"
+    },
+    {
+      "page": 20,
+      "kind": "rectangle",
+      "box": [
+        52,
+        64,
+        688,
+        1
+      ],
+      "fill": "#006D68"
+    },
+    {
+      "page": 20,
+      "kind": "textbox",
+      "box": [
+        48,
+        76,
+        651,
+        58
+      ],
+      "style": "Chart title",
+      "text": "Pie"
+    },
+    {
+      "page": 20,
+      "kind": "chart",
+      "box": [
+        244,
+        182,
+        304,
+        304
+      ],
+      "type": "pie",
+      "grid": {
+        "rows": [
+          "Mint",
+          "Fennel",
+          "Sage",
+          "Thyme",
+          "Dill"
+        ],
+        "columns": [
+          "Early"
+        ],
+        "values": [
+          [
+            18
+          ],
+          [
+            29
+          ],
+          [
+            12
+          ],
+          [
+            26
+          ],
+          [
+            34
+          ]
+        ]
+      },
+      "alt": "Counts on five timed walks through the garden."
+    },
+    {
+      "page": 20,
+      "kind": "rectangle",
+      "box": [
+        52,
+        520,
+        688,
+        1
+      ],
+      "fill": "#DDF1E6"
+    },
+    {
+      "page": 20,
+      "kind": "textbox",
+      "box": [
+        48,
+        531,
+        681,
+        40
+      ],
+      "style": "Chart note",
+      "text": "A sample of five counts from the herb beds. In Pages, select the chart to inspect its data."
+    },
+    {
+      "page": 21,
+      "kind": "textbox",
+      "box": [
+        48,
+        32,
+        500,
+        28
+      ],
+      "style": "Label type",
+      "text": "THE NIGHT GARDEN     /     DATA PLATE     21"
+    },
+    {
+      "page": 21,
+      "kind": "rectangle",
+      "box": [
+        52,
+        64,
+        688,
+        1
+      ],
+      "fill": "#006D68"
+    },
+    {
+      "page": 21,
+      "kind": "textbox",
+      "box": [
+        48,
+        76,
+        651,
+        58
+      ],
+      "style": "Chart title",
+      "text": "Donut"
+    },
+    {
+      "page": 21,
+      "kind": "chart",
+      "box": [
+        244,
+        182,
+        304,
+        304
+      ],
+      "type": "donut",
+      "grid": {
+        "rows": [
+          "Mint",
+          "Fennel",
+          "Sage",
+          "Thyme",
+          "Dill"
+        ],
+        "columns": [
+          "Early"
+        ],
+        "values": [
+          [
+            18
+          ],
+          [
+            29
+          ],
+          [
+            12
+          ],
+          [
+            26
+          ],
+          [
+            34
+          ]
+        ]
+      },
+      "alt": "Counts on five timed walks through the garden."
+    },
+    {
+      "page": 21,
+      "kind": "rectangle",
+      "box": [
+        52,
+        520,
+        688,
+        1
+      ],
+      "fill": "#DDF1E6"
+    },
+    {
+      "page": 21,
+      "kind": "textbox",
+      "box": [
+        48,
+        531,
+        681,
+        40
+      ],
+      "style": "Chart note",
+      "text": "A sample of five counts from the herb beds. In Pages, select the chart to inspect its data."
+    },
+    {
+      "page": 22,
+      "kind": "textbox",
+      "box": [
+        48,
+        32,
+        500,
+        28
+      ],
+      "style": "Label type",
+      "text": "THE NIGHT GARDEN     /     DATA PLATE     22"
+    },
+    {
+      "page": 22,
+      "kind": "rectangle",
+      "box": [
+        52,
+        64,
+        688,
+        1
+      ],
+      "fill": "#006D68"
+    },
+    {
+      "page": 22,
+      "kind": "textbox",
+      "box": [
+        48,
+        76,
+        651,
+        58
+      ],
+      "style": "Chart title",
+      "text": "3D pie"
+    },
+    {
+      "page": 22,
+      "kind": "chart",
+      "box": [
+        244,
+        182,
+        304,
+        304
+      ],
+      "type": "3d-pie",
+      "grid": {
+        "rows": [
+          "Mint",
+          "Fennel",
+          "Sage",
+          "Thyme",
+          "Dill"
+        ],
+        "columns": [
+          "Early"
+        ],
+        "values": [
+          [
+            18
+          ],
+          [
+            29
+          ],
+          [
+            12
+          ],
+          [
+            26
+          ],
+          [
+            34
+          ]
+        ]
+      },
+      "alt": "Counts on five timed walks through the garden."
+    },
+    {
+      "page": 22,
+      "kind": "rectangle",
+      "box": [
+        52,
+        520,
+        688,
+        1
+      ],
+      "fill": "#DDF1E6"
+    },
+    {
+      "page": 22,
+      "kind": "textbox",
+      "box": [
+        48,
+        531,
+        681,
+        40
+      ],
+      "style": "Chart note",
+      "text": "A sample of five counts from the herb beds. In Pages, select the chart to inspect its data."
+    },
+    {
+      "page": 23,
+      "kind": "textbox",
+      "box": [
+        48,
+        32,
+        500,
+        28
+      ],
+      "style": "Label type",
+      "text": "THE NIGHT GARDEN     /     DATA PLATE     23"
+    },
+    {
+      "page": 23,
+      "kind": "rectangle",
+      "box": [
+        52,
+        64,
+        688,
+        1
+      ],
+      "fill": "#006D68"
+    },
+    {
+      "page": 23,
+      "kind": "textbox",
+      "box": [
+        48,
+        76,
+        651,
+        58
+      ],
+      "style": "Chart title",
+      "text": "Scatter"
+    },
+    {
+      "page": 23,
+      "kind": "chart",
+      "box": [
+        96,
+        177,
+        600,
+        290
+      ],
+      "type": "scatter",
+      "grid": {
+        "rows": [
+          "Time",
+          "Count"
+        ],
+        "columns": [
+          "Mint",
+          "Fennel",
+          "Sage",
+          "Thyme",
+          "Dill"
+        ],
+        "values": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            18,
+            29,
+            12,
+            26,
+            34
+          ]
+        ]
+      },
+      "alt": "Counts on five timed walks through the garden."
+    },
+    {
+      "page": 23,
+      "kind": "rectangle",
+      "box": [
+        52,
+        520,
+        688,
+        1
+      ],
+      "fill": "#DDF1E6"
+    },
+    {
+      "page": 23,
+      "kind": "textbox",
+      "box": [
+        48,
+        531,
+        681,
+        40
+      ],
+      "style": "Chart note",
+      "text": "A sample of five counts from the herb beds. In Pages, select the chart to inspect its data."
+    },
+    {
+      "page": 24,
+      "kind": "textbox",
+      "box": [
+        48,
+        32,
+        500,
+        28
+      ],
+      "style": "Label type",
+      "text": "THE NIGHT GARDEN     /     DATA PLATE     24"
+    },
+    {
+      "page": 24,
+      "kind": "rectangle",
+      "box": [
+        52,
+        64,
+        688,
+        1
+      ],
+      "fill": "#006D68"
+    },
+    {
+      "page": 24,
+      "kind": "textbox",
+      "box": [
+        48,
+        76,
+        651,
+        58
+      ],
+      "style": "Chart title",
+      "text": "Bubble"
+    },
+    {
+      "page": 24,
+      "kind": "chart",
+      "box": [
+        96,
+        177,
+        600,
+        290
+      ],
+      "type": "bubble",
+      "grid": {
+        "rows": [
+          "Time",
+          "Count",
+          "Size"
+        ],
+        "columns": [
+          "Mint",
+          "Fennel",
+          "Sage",
+          "Thyme",
+          "Dill"
+        ],
+        "values": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            18,
+            29,
+            12,
+            26,
+            34
+          ],
+          [
+            12,
+            16,
+            30,
+            20,
+            18
+          ]
+        ]
+      },
+      "alt": "Counts on five timed walks through the garden."
+    },
+    {
+      "page": 24,
+      "kind": "rectangle",
+      "box": [
+        52,
+        520,
+        688,
+        1
+      ],
+      "fill": "#DDF1E6"
+    },
+    {
+      "page": 24,
+      "kind": "textbox",
+      "box": [
+        48,
+        531,
+        681,
+        40
+      ],
+      "style": "Chart note",
+      "text": "A sample of five counts from the herb beds. In Pages, select the chart to inspect its data."
+    },
+    {
+      "page": 25,
+      "kind": "textbox",
+      "box": [
+        48,
+        32,
+        500,
+        28
+      ],
+      "style": "Label type",
+      "text": "THE NIGHT GARDEN     /     DATA PLATE     25"
+    },
+    {
+      "page": 25,
+      "kind": "rectangle",
+      "box": [
+        52,
+        64,
+        688,
+        1
+      ],
+      "fill": "#006D68"
+    },
+    {
+      "page": 25,
+      "kind": "textbox",
+      "box": [
+        48,
+        76,
+        651,
+        58
+      ],
+      "style": "Chart title",
+      "text": "Interactive scatter"
+    },
+    {
+      "page": 25,
+      "kind": "chart",
+      "box": [
+        123,
+        180,
+        546,
+        239
+      ],
+      "type": "interactive-scatter",
+      "grid": {
+        "rows": [
+          "Time",
+          "Count"
+        ],
+        "columns": [
+          "Mint",
+          "Fennel",
+          "Sage",
+          "Thyme",
+          "Dill"
+        ],
+        "values": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            18,
+            29,
+            12,
+            26,
+            34
+          ]
+        ]
+      },
+      "alt": "Counts on five timed walks through the garden."
+    },
+    {
+      "page": 25,
+      "kind": "rectangle",
+      "box": [
+        52,
+        520,
+        688,
+        1
+      ],
+      "fill": "#DDF1E6"
+    },
+    {
+      "page": 25,
+      "kind": "textbox",
+      "box": [
+        48,
+        531,
+        681,
+        40
+      ],
+      "style": "Chart note",
+      "text": "A sample of five counts from the herb beds. In Pages, select the chart to inspect its data."
+    },
+    {
+      "page": 26,
+      "kind": "textbox",
+      "box": [
+        48,
+        32,
+        500,
+        28
+      ],
+      "style": "Label type",
+      "text": "THE NIGHT GARDEN     /     DATA PLATE     26"
+    },
+    {
+      "page": 26,
+      "kind": "rectangle",
+      "box": [
+        52,
+        64,
+        688,
+        1
+      ],
+      "fill": "#006D68"
+    },
+    {
+      "page": 26,
+      "kind": "textbox",
+      "box": [
+        48,
+        76,
+        651,
+        58
+      ],
+      "style": "Chart title",
+      "text": "Interactive bubble"
+    },
+    {
+      "page": 26,
+      "kind": "chart",
+      "box": [
+        123,
+        180,
+        546,
+        239
+      ],
+      "type": "interactive-bubble",
+      "grid": {
+        "rows": [
+          "Time",
+          "Count",
+          "Size"
+        ],
+        "columns": [
+          "Mint",
+          "Fennel",
+          "Sage",
+          "Thyme",
+          "Dill"
+        ],
+        "values": [
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          [
+            18,
+            29,
+            12,
+            26,
+            34
+          ],
+          [
+            12,
+            16,
+            30,
+            20,
+            18
+          ]
+        ]
+      },
+      "alt": "Counts on five timed walks through the garden."
+    },
+    {
+      "page": 26,
+      "kind": "rectangle",
+      "box": [
+        52,
+        520,
+        688,
+        1
+      ],
+      "fill": "#DDF1E6"
+    },
+    {
+      "page": 26,
+      "kind": "textbox",
+      "box": [
+        48,
+        531,
+        681,
+        40
+      ],
+      "style": "Chart note",
+      "text": "A sample of five counts from the herb beds. In Pages, select the chart to inspect its data."
+    }
+  ],
+  "chart_palette": [
+    "#006D68",
+    "#B55232",
+    "#E29C3E",
+    "#395B7C",
+    "#68ADA8",
+    "#7B649D"
+  ],
+  "styles": {
+    "Label type": {
+      "font": "Avenir Next",
+      "bold": true,
+      "size": 11,
+      "color": "#006D68"
+    },
+    "Chart title": {
+      "font": "Georgia",
+      "size": 29,
+      "color": "#12333F"
+    },
+    "Chart note": {
+      "font": "Avenir Next",
+      "size": 13,
+      "color": "#12333F"
+    }
+  }
+}

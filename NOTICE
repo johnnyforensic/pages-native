@@ -1,0 +1,5 @@
+Pages Native is an independent project by John Irvine and Penny. It is not affiliated with or endorsed by Apple Inc., OpenAI, Anthropic or another agent provider.
+
+The original project source code is provided under the Mozilla Public License 2.0 (see LICENSE). Native synthetic control documents are authored test fixtures created with Pages, not copies of Apple's shipped template files. Their embedded synthetic artwork, media and authored content are provided for testing. Apple software, fonts, installed template files, proprietary assets and any third-party trademarks remain the property of their respective owners and are not licensed under MPL 2.0. Two local blank Apple templates must be obtained from the recipient's own installed Pages; equation environment controls are not distributed.
+
+The Declaration of Independence text in the demonstration is a public-domain United States historical document, transcribed by the National Archives. The demonstration design and synthetic assets are project examples, separate from the MPL source code.

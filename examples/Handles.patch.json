@@ -1,0 +1,77 @@
+{
+  "source_sha256": "bca93c1e41e0c2b87095ed3da0dfbbc22633fcf5dcde6c6b2516412b1d2cf1df",
+  "operations": [
+    {
+      "op": "reshape",
+      "object": 1732710,
+      "from": "2fc3f79a898ae77ce767e08efd221518832be58b2cace742eae949ef71c5161d",
+      "to": {
+        "kind": "node_path",
+        "contours": [
+          [
+            {
+              "anchor": [
+                0.5,
+                0
+              ],
+              "node_code": 3,
+              "incoming": [
+                0,
+                0
+              ],
+              "outgoing": [
+                1,
+                0
+              ]
+            },
+            {
+              "anchor": [
+                1,
+                0.5
+              ],
+              "node_code": 3,
+              "incoming": [
+                1,
+                0.21
+              ],
+              "outgoing": [
+                1,
+                0.79
+              ]
+            },
+            {
+              "anchor": [
+                0.5,
+                1
+              ],
+              "node_code": 3,
+              "incoming": [
+                1,
+                1
+              ],
+              "outgoing": [
+                0,
+                1
+              ]
+            },
+            {
+              "anchor": [
+                0,
+                0.5
+              ],
+              "node_code": 3,
+              "incoming": [
+                0,
+                0.79
+              ],
+              "outgoing": [
+                0,
+                0.21
+              ]
+            }
+          ]
+        ]
+      }
+    }
+  ]
+}

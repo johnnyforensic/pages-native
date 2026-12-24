@@ -1,0 +1,83 @@
+{
+  "pages": 1,
+  "markers": [
+    {
+      "text": "Three shades of moonlight",
+      "page": 1
+    },
+    {
+      "text": "Original",
+      "page": 1
+    },
+    {
+      "text": "Less colour",
+      "page": 1
+    },
+    {
+      "text": "More detail",
+      "page": 1
+    }
+  ],
+  "pixels": [
+    {
+      "page": 1,
+      "point": [
+        70,
+        163
+      ],
+      "color": "#122E3F"
+    },
+    {
+      "page": 1,
+      "point": [
+        70,
+        364
+      ],
+      "color": "#202D36"
+    },
+    {
+      "page": 1,
+      "point": [
+        70,
+        565
+      ],
+      "color": "#000000"
+    }
+  ],
+  "frames": true,
+  "ink": [
+    {
+      "page": 1,
+      "region": [
+        44,
+        138,
+        284,
+        170
+      ],
+      "contrast": 20,
+      "minimum": 6000
+    },
+    {
+      "page": 1,
+      "region": [
+        44,
+        339,
+        284,
+        170
+      ],
+      "contrast": 20,
+      "minimum": 6000
+    },
+    {
+      "page": 1,
+      "region": [
+        44,
+        540,
+        284,
+        170
+      ],
+      "contrast": 20,
+      "minimum": 6000
+    }
+  ]
+}

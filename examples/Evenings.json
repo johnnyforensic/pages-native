@@ -1,0 +1,193 @@
+{
+  "mode": "layout",
+  "orientation": "landscape",
+  "paper": "Letter",
+  "sections": [
+    {
+      "name": "Field notes"
+    }
+  ],
+  "styles": {
+    "Caption edge": {
+      "font": "Avenir Next",
+      "bold": true,
+      "size": 11,
+      "color": "#006D68"
+    },
+    "Chart heading": {
+      "font": "Georgia",
+      "size": 29,
+      "color": "#12333F"
+    },
+    "Chart deck": {
+      "font": "Avenir Next",
+      "size": 13,
+      "color": "#12333F"
+    },
+    "Chart note": {
+      "font": "Avenir Next",
+      "size": 11,
+      "color": "#4C616B"
+    }
+  },
+  "chart_palette": [
+    "#006D68",
+    "#B55232",
+    "#E29C3E",
+    "#395B7C",
+    "#68ADA8",
+    "#7B649D"
+  ],
+  "objects": [
+    {
+      "kind": "textbox",
+      "box": [
+        48,
+        30,
+        700,
+        26
+      ],
+      "text": "GARDEN SURVEY     /     ONE WEEK",
+      "style": "Caption edge"
+    },
+    {
+      "kind": "rectangle",
+      "box": [
+        52,
+        60,
+        688,
+        1
+      ],
+      "fill": "#006D68"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        48,
+        72,
+        688,
+        50
+      ],
+      "style": "Chart heading",
+      "text": "Visits peaked on Saturday"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        48,
+        118,
+        690,
+        30
+      ],
+      "style": "Chart deck",
+      "text": "We counted 67 visits on Saturday. Evening counts were higher every day of the week."
+    },
+    {
+      "kind": "chart",
+      "type": "line",
+      "box": [
+        96,
+        194,
+        602,
+        297
+      ],
+      "grid": {
+        "columns": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri",
+          "Sat",
+          "Sun"
+        ],
+        "rows": [
+          "Morning",
+          "Evening"
+        ],
+        "values": [
+          [
+            11,
+            16,
+            19,
+            14,
+            21,
+            25,
+            23
+          ],
+          [
+            22,
+            26,
+            31,
+            28,
+            32,
+            42,
+            34
+          ]
+        ]
+      },
+      "alt": "Daily visits to the herb beds. Evening counts exceeded morning counts on all seven days. Both counts peaked on Saturday.",
+      "format": {
+        "value_axis": {
+          "minimum": 0,
+          "maximum": 50,
+          "major_steps": 5,
+          "major_grid": {
+            "color": "#D4DFE1"
+          }
+        },
+        "category_axis": {
+          "interval": 1
+        },
+        "series": {
+          "1": {
+            "line": "curved",
+            "symbol": "circle",
+            "symbol_size": 9,
+            "labels": {
+              "visible": true,
+              "position": "below"
+            }
+          },
+          "2": {
+            "line": "curved",
+            "symbol": "diamond",
+            "symbol_size": 10,
+            "labels": {
+              "visible": true,
+              "position": "above"
+            }
+          }
+        },
+        "text": {
+          "face": "AvenirNext-DemiBold",
+          "sizes": {
+            "10": 12,
+            "12": 13
+          }
+        }
+      }
+    },
+    {
+      "kind": "rectangle",
+      "box": [
+        52,
+        534,
+        688,
+        1
+      ],
+      "fill": "#B7D6D2"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        48,
+        545,
+        690,
+        46
+      ],
+      "text": "Each count covers the same 20 minutes after sunrise or before sunset. The lines connect daily observations.",
+      "style": "Chart note"
+    }
+  ]
+}

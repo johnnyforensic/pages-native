@@ -1,0 +1,32 @@
+{
+  "pages": 1,
+  "frames": true,
+  "markers": [
+    {
+      "text": "Water along the estuary",
+      "page": 1
+    },
+    {
+      "text": "Feb 29, 2024 dawn",
+      "page": 1
+    },
+    {
+      "text": "Heights are rounded",
+      "page": 1
+    },
+    {
+      "text": "1,251 mm",
+      "page": 1
+    }
+  ],
+  "tables": [
+    {
+      "object": 1734844,
+      "page": 1,
+      "origin": [
+        72,
+        172
+      ]
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "paper": "A4",
+  "orientation": "landscape",
+  "margins": {
+    "top": 62,
+    "bottom": 61,
+    "left": 54,
+    "right": 54,
+    "header": 26,
+    "footer": 27
+  },
+  "style_menu": true,
+  "styles": {
+    "Folio": {
+      "font": "Avenir Next",
+      "size": 10,
+      "color": "#1B5D52",
+      "bold": true
+    },
+    "Sheet title": {
+      "font": "Georgia",
+      "size": 33,
+      "color": "#173B3A",
+      "space_after": 6
+    },
+    "Introduction": {
+      "font": "Georgia",
+      "size": 14.5,
+      "color": "#2E514D",
+      "space_after": 17
+    },
+    "Key row": {
+      "font": "Avenir Next",
+      "size": 12,
+      "bold": true,
+      "align": "center",
+      "color": "#FFFFFF"
+    },
+    "Crop": {
+      "font": "Avenir Next",
+      "size": 12,
+      "bold": true,
+      "color": "#174E44"
+    },
+    "Entry": {
+      "font": "Avenir Next",
+      "size": 12,
+      "color": "#193B3D",
+      "align": "center"
+    },
+    "Decision": {
+      "font": "Avenir Next",
+      "size": 10.5,
+      "bold": true,
+      "color": "#A2461A",
+      "space_before": 18,
+      "space_after": 4
+    },
+    "Decision text": {
+      "font": "Georgia",
+      "size": 14,
+      "color": "#193B3D",
+      "space_after": 5
+    }
+  },
+  "header": {
+    "style": "Folio",
+    "left": "SEED LIBRARY     /     SPRING",
+    "right": "PACKING LOG     06"
+  },
+  "footer": {
+    "style": "Folio",
+    "left": "NURSERY     /     NORTH BENCH",
+    "right": "MAY 2026     /     {page}"
+  },
+  "sections": [
+    {
+      "blocks": [
+        {
+          "style": "Sheet title",
+          "text": "Packing day at the seed library"
+        },
+        {
+          "style": "Introduction",
+          "text": "Five crops are ready for the exchange. Set aside a packet of each variety for the school garden."
+        },
+        {
+          "table": [
+            [
+              "Crop",
+              "Packed on",
+              "Time at bench",
+              "Viability",
+              "Supplies",
+              "Packets",
+              "Seeds per pack"
+            ],
+            [
+              "Broad bean",
+              {
+                "date": "2026-05-06"
+              },
+              {
+                "duration": 2940
+              },
+              0.92,
+              7.95,
+              48,
+              12
+            ],
+            [
+              "Calendula",
+              {
+                "date": "2026-05-08"
+              },
+              {
+                "duration": 4080
+              },
+              0.88,
+              6.5,
+              36,
+              25
+            ],
+            [
+              "Dill",
+              {
+                "date": "2026-05-09"
+              },
+              {
+                "duration": 2280
+              },
+              0.845,
+              4.25,
+              32,
+              40
+            ],
+            [
+              "Snap pea",
+              {
+                "date": "2026-05-12"
+              },
+              {
+                "duration": 3600
+              },
+              0.94,
+              8,
+              54,
+              15
+            ],
+            [
+              "Sunflower",
+              {
+                "date": "2026-05-13"
+              },
+              {
+                "duration": 3180
+              },
+              0.9,
+              9.75,
+              42,
+              10
+            ],
+            [
+              "Summary",
+              "May",
+              "5 sessions",
+              {
+                "formula": "AVERAGE(D2:D6)"
+              },
+              "—",
+              {
+                "formula": "SUM(F2:F6)"
+              },
+              "—"
+            ]
+          ],
+          "row_height": 34,
+          "column_widths": [
+            130,
+            106,
+            114,
+            89,
+            85,
+            83,
+            126
+          ],
+          "header_fill": "#19564C",
+          "label_fill": "#E2ECE3",
+          "stripe_fill": "#F1F6F3",
+          "cell_style": "Entry",
+          "header_style": "Key row",
+          "label_style": "Crop",
+          "formats": {
+            "B2:B6": {
+              "kind": "date",
+              "pattern": "MMM d, yyyy"
+            },
+            "C2:C6": {
+              "kind": "duration",
+              "largest": "hours",
+              "smallest": "minutes",
+              "style": "digital"
+            },
+            "D2:D7": {
+              "kind": "percentage",
+              "decimals": 1
+            },
+            "E2:E6": {
+              "kind": "currency",
+              "currency": "USD"
+            },
+            "F2:F7": {
+              "kind": "number",
+              "decimals": 0
+            }
+          }
+        },
+        {
+          "style": "Decision",
+          "text": "BEFORE THE EXCHANGE"
+        },
+        {
+          "style": "Decision text",
+          "text": "Run a second germination test on the dill. It was the only crop below 85% in the first trial."
+        },
+        {
+          "style": "Decision text",
+          "text": "The summary shows mean viability across crops and the total number of packets."
+        }
+      ]
+    }
+  ]
+}

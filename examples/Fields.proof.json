@@ -1,0 +1,31 @@
+{
+  "pages": 2,
+  "markers": [
+    {
+      "text": "Wednesday, May 12, 2027",
+      "page": 1
+    },
+    {
+      "text": "First Name",
+      "page": 1
+    },
+    {
+      "text": "Home Address",
+      "page": 1
+    },
+    {
+      "text": "Work Address",
+      "page": 1
+    },
+    {
+      "page": 2,
+      "text": "Packing list"
+    }
+  ],
+  "destinations": [
+    {
+      "page": 1,
+      "to": 2
+    }
+  ]
+}

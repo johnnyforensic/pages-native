@@ -1,0 +1,352 @@
+{
+  "mode": "layout",
+  "sections": [
+    {
+      "name": "Afterlight",
+      "background": "#FBF7EF"
+    }
+  ],
+  "styles": {
+    "Eyebrow": {
+      "font": "Avenir Next",
+      "size": 10,
+      "bold": true,
+      "color": "#00726E"
+    },
+    "Sun": {
+      "font": "Georgia",
+      "size": 38,
+      "color": "#122F3F"
+    },
+    "Intro": {
+      "font": "Avenir Next",
+      "size": 13,
+      "color": "#315164"
+    },
+    "Label2": {
+      "font": "Georgia",
+      "size": 14,
+      "italic": true,
+      "align": "center",
+      "color": "#122F3F"
+    },
+    "Note": {
+      "font": "Avenir Next",
+      "size": 12,
+      "color": "#12333F"
+    },
+    "Term": {
+      "font": "Avenir Next",
+      "size": 11,
+      "bold": true,
+      "align": "center",
+      "color": "#FFFBEA"
+    }
+  },
+  "objects": [
+    {
+      "kind": "textbox",
+      "box": [
+        48,
+        36,
+        515,
+        25
+      ],
+      "style": "Eyebrow",
+      "text": "DUSK STUDIES      /      PLATE 04"
+    },
+    {
+      "kind": "rectangle",
+      "box": [
+        52,
+        67,
+        508,
+        1.2
+      ],
+      "fill": "#21746C"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        46,
+        78,
+        525,
+        65
+      ],
+      "style": "Sun",
+      "text": "Afterlight"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        48,
+        134,
+        522,
+        55
+      ],
+      "style": "Intro",
+      "text": "Watch one patch of sky from the orchard gate. Trace its color at ten-minute intervals, then compare the light on the leaves."
+    },
+    {
+      "kind": "rectangle",
+      "box": [
+        54,
+        209,
+        154,
+        95
+      ],
+      "fill": {
+        "type": "linear",
+        "angle": 270,
+        "stops": [
+          {
+            "position": 0,
+            "color": "#B6474D"
+          },
+          {
+            "position": 1,
+            "color": "#FFC872"
+          }
+        ]
+      },
+      "effects": {
+        "shadow": {
+          "type": "drop",
+          "blur": 7,
+          "offset": 4,
+          "color": "#704D3F",
+          "opacity": 0.38
+        }
+      },
+      "alt": "Coral sky over apricot light"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        54,
+        320,
+        154,
+        34
+      ],
+      "style": "Label2",
+      "text": "Sunset"
+    },
+    {
+      "kind": "rectangle",
+      "box": [
+        228,
+        209,
+        154,
+        95
+      ],
+      "fill": {
+        "type": "linear",
+        "angle": 315,
+        "stops": [
+          {
+            "position": 0,
+            "color": "#F1C77E"
+          },
+          {
+            "position": 0.5,
+            "color": "#6DBDAC",
+            "midpoint": 0.7
+          },
+          {
+            "position": 1,
+            "color": "#135565"
+          }
+        ]
+      },
+      "effects": {
+        "shadow": {
+          "type": "contact"
+        },
+        "stroke": {
+          "width": 2,
+          "color": "#006966"
+        },
+        "opacity": 0.92
+      },
+      "alt": "Gold, jade and teal bands"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        228,
+        320,
+        154,
+        34
+      ],
+      "style": "Label2",
+      "text": "Ten minutes"
+    },
+    {
+      "kind": "rectangle",
+      "box": [
+        402,
+        209,
+        154,
+        95
+      ],
+      "fill": {
+        "type": "radial",
+        "angle": 315,
+        "stops": [
+          {
+            "color": "#3F7DA3",
+            "position": 0,
+            "midpoint": 0.55
+          },
+          {
+            "color": "#162C4B",
+            "position": 1
+          }
+        ]
+      },
+      "effects": {
+        "shadow": {
+          "type": "curved"
+        },
+        "stroke": {
+          "width": 2,
+          "color": "#E29F56",
+          "pattern": "medium"
+        }
+      },
+      "alt": "Pale blue center surrounded by indigo"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        402,
+        320,
+        154,
+        34
+      ],
+      "style": "Label2",
+      "text": "Twenty minutes"
+    },
+    {
+      "kind": "rectangle",
+      "box": [
+        52,
+        377,
+        508,
+        1.2
+      ],
+      "fill": "#A0B9AE"
+    },
+    {
+      "kind": "image",
+      "asset": "dawn",
+      "box": [
+        55,
+        435,
+        292,
+        175.2
+      ],
+      "title": "Luna moth at dusk",
+      "caption": "The wing edge catches the last light.",
+      "alt": "A green moth spreads its wings between two flower spikes.",
+      "effects": {
+        "stroke": {
+          "width": 1.5,
+          "color": "#006966"
+        },
+        "shadow": {
+          "type": "drop",
+          "offset": 3,
+          "blur": 6,
+          "opacity": 0.2
+        }
+      }
+    },
+    {
+      "kind": "path",
+      "box": [
+        402,
+        433,
+        119,
+        84
+      ],
+      "points": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          0.42,
+          0.38,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0.67,
+          0.52,
+          1,
+          0,
+          1
+        ]
+      ],
+      "fill": {
+        "type": "linear",
+        "angle": 270,
+        "stops": [
+          {
+            "position": 0,
+            "color": "#15887E"
+          },
+          {
+            "position": 1,
+            "color": "#114758"
+          }
+        ]
+      },
+      "effects": {
+        "reflection": 0.34
+      },
+      "angle": 19,
+      "flip_horizontal": true,
+      "alt": "A teal leaf with a faint reflection"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        370,
+        579,
+        191,
+        91
+      ],
+      "style": "Note",
+      "text": "Turn a leaf over. Watch how its two surfaces reflect the same sky."
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        54,
+        679,
+        504,
+        43
+      ],
+      "style": "Term",
+      "text": "Return at dawn and repeat the three observations.",
+      "vertical": "center",
+      "insets": 6,
+      "fill": "#114758"
+    },
+    {
+      "kind": "rectangle",
+      "box": [
+        52,
+        747,
+        508,
+        1.2
+      ],
+      "fill": "#21746C"
+    }
+  ]
+}

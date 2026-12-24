@@ -1,0 +1,110 @@
+{
+  "column": [
+    1,
+    "017668117f69ae2b48c64d85957ff881b166cee74a467378ab63f9e29a0f27d4"
+  ],
+  "stacked-column": [
+    6,
+    "b10402902b797db1a6fdf0063a119e89ccd164c112afd96de8f0b06164a0664b"
+  ],
+  "bar": [
+    2,
+    "d6a002203e3c7306128298ec17a20af0621b54a09efa7053cfd2376896a6563b"
+  ],
+  "stacked-bar": [
+    7,
+    "08c19a14ac9b8ab8897f9cdc0d7292190a415a9488cc0964d4e5516448ecda96"
+  ],
+  "line": [
+    3,
+    "6d831f31f2a781ca0c5d8d0814cff4fbed32289f6d7dfe9c280e9a94ecd4385b"
+  ],
+  "area": [
+    4,
+    "d9fae4c76397a548b221160c1c1e347ba5e8a81056f816f69f5188ad6aa242b3"
+  ],
+  "stacked-area": [
+    8,
+    "76d55783d7a4a1337767e894e3a8fc9092691583a91fb7b32cf92c99095569cd"
+  ],
+  "radar": [
+    27,
+    "1e6c76a0d6d246987d1a25e7a1aa11bfd0068f11fe4c45a927bd3b54c0b00871"
+  ],
+  "mixed": [
+    10,
+    "243b18349254ca2587b1e539172d5e93ab3812aadb28189491fc10b0cccf6191"
+  ],
+  "two-axis": [
+    11,
+    "3bf03d310f6a6e8d439387a3c5ef40102290b7422b08d58672a6bd70c36ec360"
+  ],
+  "3d-column": [
+    12,
+    "30aae4962fd9b76afbc79c70b851a016568a3d7455333c15ee8a98821d2a2072"
+  ],
+  "3d-stacked-column": [
+    17,
+    "1247c607ea3023d751eedeff01a5973a2609079a6b4214a32ad4b1fe8174df92"
+  ],
+  "3d-bar": [
+    13,
+    "59fa1edc892855709fd1eeac56c5a1688aef138150968ba9ff99d1fbd2c585ed"
+  ],
+  "3d-stacked-bar": [
+    18,
+    "f6f82b4bf6a46cd83f9252df03a0bcefe79f9fcf5b4586bdbf590f3cc8f7d2e0"
+  ],
+  "3d-line": [
+    14,
+    "c0b7a057c2960e2adfcefcd0b4eabe1998898d21514295d895d62eb522b5bc80"
+  ],
+  "3d-area": [
+    15,
+    "d059a8b74a36b20267286e62cbc2d9251762c562eff851836761ff191322f57f"
+  ],
+  "3d-stacked-area": [
+    19,
+    "115595142e5c28d7c982380737a37fe12415c3d9edf27190c1a1bbe05a10033d"
+  ],
+  "interactive-column": [
+    20,
+    "527a9ebf33547dbb5b8cc1392707c55b8c80cb9b88dc310097ca42e3d20a7582"
+  ],
+  "interactive-bar": [
+    21,
+    "e627321e4bf7273bb520accbc7a5f69066e15314942233322a99ef31de6cea8a"
+  ],
+  "pie": [
+    5,
+    "99f6fbd291690e3235a05035a04586964d8ae4e1a6d5f3342dc5e03d3656d397"
+  ],
+  "donut": [
+    25,
+    "a9f4445280029787d8a69c51ccdff4344d4ca15a61f70fb922c54b3fa3599ac3"
+  ],
+  "3d-pie": [
+    16,
+    "219a6d8c7b2f7e8103ca39dbeb4b19d89175d5abe6a305cb84982bce9f7bd060"
+  ],
+  "scatter": [
+    9,
+    "a38eaa0c58507d7a24138c9a1ded8685233f32e43d82c361a33570403c4f0ccf"
+  ],
+  "bubble": [
+    22,
+    "e5e557809efca73ebf5eeede278a6e9b111c0264a8126eb18dacd8a7450c16ff"
+  ],
+  "interactive-scatter": [
+    23,
+    "c18b1636649d0acd4ea81a6ec49d8d41292df65aedf94a4b2f0633d5df8e2c91"
+  ],
+  "interactive-bubble": [
+    24,
+    "252b8f94aeb11d0c77a554e3251e8c27b090442b28fecc43361a3e97bda77ff4"
+  ],
+  "interactive-bubble-next": [
+    24,
+    "f2ec82084b9b198a6a71a01ece4b36decb4fea7836c005a608fe704816141968"
+  ]
+}

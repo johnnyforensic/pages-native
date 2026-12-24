@@ -1,0 +1,61 @@
+{
+  "pages": 4,
+  "markers": [
+    {
+      "page": 1,
+      "text": "Night routes",
+      "font": "Georgia",
+      "size": 41,
+      "color": "#123F42",
+      "region": [
+        87,
+        88,
+        459,
+        116
+      ],
+      "align": "left"
+    },
+    {
+      "page": 2,
+      "text": "A route to repeat",
+      "font": "Georgia",
+      "size": 41,
+      "color": "#123F42",
+      "region": [
+        59,
+        88,
+        463,
+        116
+      ],
+      "align": "left"
+    },
+    {
+      "page": 3,
+      "text": "The eastern gate",
+      "font": "Georgia",
+      "size": 41,
+      "color": "#123F42",
+      "region": [
+        87,
+        88,
+        459,
+        116
+      ],
+      "align": "left"
+    },
+    {
+      "page": 4,
+      "text": "Along the wall",
+      "font": "Georgia",
+      "size": 41,
+      "color": "#123F42",
+      "region": [
+        59,
+        88,
+        463,
+        116
+      ],
+      "align": "left"
+    }
+  ]
+}

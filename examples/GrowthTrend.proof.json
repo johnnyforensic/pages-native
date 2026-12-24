@@ -1,0 +1,42 @@
+{
+  "pages": 1,
+  "frames": true,
+  "markers": [
+    {
+      "text": "Visits more than doubled",
+      "page": 1
+    },
+    {
+      "text": "Week 1 Week 2 Week 3 Week 4 Week 5 Week 6",
+      "page": 1
+    },
+    {
+      "text": "y = 2.8571x + 12",
+      "page": 1
+    },
+    {
+      "text": "R² = 0.8503",
+      "page": 1
+    },
+    {
+      "text": "two weekly dips",
+      "page": 1
+    },
+    {
+      "text": "20-minute window",
+      "page": 1
+    }
+  ],
+  "ink": [
+    {
+      "page": 1,
+      "region": [
+        97,
+        183,
+        606,
+        307
+      ],
+      "minimum": 40000
+    }
+  ]
+}

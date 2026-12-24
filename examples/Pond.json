@@ -1,0 +1,253 @@
+{
+  "paper": "Letter",
+  "margins": {
+    "top": 68,
+    "bottom": 69,
+    "left": 62,
+    "right": 62,
+    "header": 29,
+    "footer": 33
+  },
+  "style_menu": true,
+  "styles": {
+    "Folio": {
+      "font": "Avenir Next",
+      "size": 9.5,
+      "bold": true,
+      "color": "#176065"
+    },
+    "Title line": {
+      "font": "Georgia",
+      "size": 36,
+      "color": "#133D47",
+      "space_after": 9
+    },
+    "Lede": {
+      "font": "Georgia",
+      "size": 14.5,
+      "color": "#295360",
+      "space_after": 19
+    },
+    "Column title": {
+      "font": "Avenir Next",
+      "size": 11,
+      "bold": true,
+      "color": "#FFFFFF",
+      "align": "center"
+    },
+    "Location": {
+      "font": "Avenir Next",
+      "size": 11.5,
+      "bold": true,
+      "color": "#194152"
+    },
+    "Observation": {
+      "font": "Avenir Next",
+      "size": 11.5,
+      "color": "#214353",
+      "align": "center"
+    },
+    "Note": {
+      "font": "Avenir Next",
+      "size": 10,
+      "bold": true,
+      "color": "#9D4616",
+      "space_before": 18,
+      "space_after": 5
+    },
+    "Reading": {
+      "font": "Georgia",
+      "size": 13.5,
+      "color": "#214353",
+      "space_after": 8
+    }
+  },
+  "header": {
+    "style": "Folio",
+    "left": "WILLOW POND     /     FIELD NOTES",
+    "right": "SURVEY   08"
+  },
+  "footer": {
+    "style": "Folio",
+    "left": "BIRD CLUB      •      PRACTICE DATA",
+    "right": "JUNE     /     {page}"
+  },
+  "sections": [
+    {
+      "blocks": [
+        {
+          "style": "Title line",
+          "text": "The first hour of light"
+        },
+        {
+          "style": "Lede",
+          "text": "Six teams walked the pond at dawn. Each team counted swallows over the water and recorded the wind at its own lookout."
+        },
+        {
+          "table": [
+            [
+              "Lookout",
+              "Start",
+              "Birds",
+              "Wind",
+              "View"
+            ],
+            [
+              "Mill steps",
+              "05:30",
+              8,
+              "Still",
+              "Open"
+            ],
+            [
+              "North gate",
+              "05:40",
+              13,
+              "Breezy",
+              "Open"
+            ],
+            [
+              "Alder bend",
+              "05:50",
+              16,
+              "Still",
+              "Reeds"
+            ],
+            [
+              "Stone pier",
+              "06:00",
+              22,
+              "Breezy",
+              "Open"
+            ],
+            [
+              "Old bridge",
+              "06:10",
+              5,
+              "Still",
+              "Reeds"
+            ],
+            [
+              "Orchard",
+              "06:20",
+              12,
+              "Still",
+              "Open"
+            ],
+            [
+              "Total",
+              "60 min",
+              {
+                "formula": "SUM(C2:C7)"
+              },
+              "—",
+              "—"
+            ]
+          ],
+          "row_height": 35,
+          "column_widths": [
+            134,
+            86,
+            79,
+            101,
+            88
+          ],
+          "header_fill": "#184654",
+          "label_fill": "#E1EFEC",
+          "stripe_fill": "#F3F7F6",
+          "header_style": "Column title",
+          "label_style": "Location",
+          "cell_style": "Observation",
+          "cell_styles": {
+            "A1:E1": {
+              "vertical": "middle",
+              "inset": 6
+            },
+            "A2:A7": {
+              "vertical": "middle",
+              "inset": 8
+            },
+            "B2:B7": {
+              "vertical": "middle",
+              "font": "Menlo",
+              "size": 10.5,
+              "color": "#335466",
+              "align": "center"
+            },
+            "C2:C7": {
+              "vertical": "middle",
+              "align": "center",
+              "size": 13,
+              "bold": true
+            },
+            "D2:D7": {
+              "vertical": "middle",
+              "align": "center"
+            },
+            "E2:E7": {
+              "vertical": "middle",
+              "align": "center",
+              "italic": true
+            },
+            "A8:E8": {
+              "vertical": "middle",
+              "inset": 7,
+              "color": "#184654",
+              "bold": true,
+              "fill": {
+                "type": "linear",
+                "angle": 0,
+                "stops": [
+                  {
+                    "position": 0,
+                    "color": "#B4DAD4"
+                  },
+                  {
+                    "position": 1,
+                    "color": "#CDE7DB"
+                  }
+                ]
+              }
+            }
+          },
+          "highlighting": {
+            "C2:C7": [
+              {
+                "when": "ge",
+                "value": 16,
+                "fill": "#FFE0AB",
+                "color": "#77310C",
+                "bold": true
+              }
+            ],
+            "E2:E7": [
+              {
+                "when": "text_is",
+                "value": "Reeds",
+                "fill": "#D5E6F1",
+                "color": "#184466",
+                "italic": true
+              }
+            ]
+          }
+        },
+        {
+          "style": "Note",
+          "text": "WHERE TO RETURN"
+        },
+        {
+          "style": "Reading",
+          "text": "Amber marks a count of 16 or more. Blue marks a view through reeds. Visit Alder bend first on the next walk and pair it with an open lookout."
+        },
+        {
+          "style": "Note",
+          "text": "HOW TO READ THE TOTAL"
+        },
+        {
+          "style": "Reading",
+          "text": "The total counts sightings. A bird that crossed between lookouts may appear more than once."
+        }
+      ]
+    }
+  ]
+}

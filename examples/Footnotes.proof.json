@@ -1,0 +1,49 @@
+{
+  "pages": 2,
+  "markers": [
+    {
+      "page": 1,
+      "text": "Avoid places",
+      "region": [
+        72,
+        650,
+        400,
+        100
+      ]
+    },
+    {
+      "page": 1,
+      "text": "Note the time",
+      "region": [
+        72,
+        650,
+        400,
+        100
+      ]
+    },
+    {
+      "page": 2,
+      "text": "The same bat",
+      "region": [
+        72,
+        650,
+        400,
+        100
+      ]
+    }
+  ],
+  "note_pages": [
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      2
+    ]
+  ]
+}

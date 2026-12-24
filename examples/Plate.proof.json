@@ -1,0 +1,23 @@
+{
+  "pages": 3,
+  "frames": true,
+  "reference_pages": [
+    1,
+    1,
+    2
+  ],
+  "markers": [
+    {
+      "text": "Luna moth",
+      "page": 1
+    },
+    {
+      "text": "Luna moth",
+      "page": 2
+    },
+    {
+      "text": "The same visitor",
+      "page": 3
+    }
+  ]
+}

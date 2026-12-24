@@ -1,0 +1,43 @@
+{
+  "pages": 1,
+  "frames": true,
+  "markers": [
+    {
+      "text": "Colors after dark",
+      "page": 1
+    },
+    {
+      "text": "A study in light",
+      "page": 1
+    },
+    {
+      "text": "Which details stand out?",
+      "page": 1
+    },
+    {
+      "text": "ALL THREE IMAGES.",
+      "page": 1
+    },
+    {
+      "text": "Dusk. A luna moth spreads its wings.",
+      "page": 1
+    }
+  ],
+  "absent": [
+    "Dawn. Sunlight catches the wing tips.",
+    "Midnight. The Moon lights the garden.",
+    "Three views of a garden after sunset."
+  ],
+  "ink": [
+    {
+      "page": 1,
+      "region": [
+        48,
+        224,
+        516,
+        309.6
+      ],
+      "minimum": 85000
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "pages": 1,
+  "frames": true,
+  "markers": [
+    {
+      "text": "Visits peaked on Saturday",
+      "page": 1
+    },
+    {
+      "text": "67 visits",
+      "page": 1
+    },
+    {
+      "text": "Morning",
+      "page": 1
+    },
+    {
+      "text": "Evening",
+      "page": 1,
+      "occurrence": 2
+    },
+    {
+      "text": "Mon Tue Wed Thu Fri Sat Sun",
+      "page": 1
+    },
+    {
+      "text": "42",
+      "page": 1
+    },
+    {
+      "text": "11",
+      "page": 1
+    },
+    {
+      "text": "25",
+      "page": 1
+    },
+    {
+      "text": "daily observations",
+      "page": 1
+    }
+  ],
+  "ink": [
+    {
+      "page": 1,
+      "region": [
+        96,
+        194,
+        602,
+        297
+      ],
+      "minimum": 3500
+    }
+  ]
+}

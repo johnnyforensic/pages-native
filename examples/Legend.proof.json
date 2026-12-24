@@ -1,0 +1,140 @@
+{
+  "pages": 1,
+  "markers": [
+    {
+      "text": "The shape of a moth",
+      "page": 1,
+      "font": "Georgia",
+      "size": 40,
+      "color": "#183548",
+      "region": [
+        60,
+        70,
+        470,
+        60
+      ],
+      "align": "left"
+    },
+    {
+      "text": "A key for the sketch",
+      "page": 1
+    },
+    {
+      "text": "Before you leave",
+      "page": 1
+    },
+    {
+      "page": 1,
+      "text": "Outline",
+      "region": [
+        82,
+        457,
+        60,
+        23
+      ],
+      "align": "left"
+    },
+    {
+      "page": 1,
+      "text": "Detail",
+      "region": [
+        82,
+        484,
+        60,
+        23
+      ],
+      "align": "left"
+    },
+    {
+      "page": 1,
+      "text": "Scale",
+      "region": [
+        82,
+        511,
+        60,
+        23
+      ],
+      "align": "left"
+    },
+    {
+      "page": 1,
+      "text": "Trace each wing",
+      "region": [
+        156,
+        457,
+        268,
+        23
+      ],
+      "align": "left"
+    },
+    {
+      "page": 1,
+      "text": "Add the eyespots",
+      "region": [
+        156,
+        484,
+        268,
+        23
+      ],
+      "align": "left"
+    },
+    {
+      "page": 1,
+      "text": "Draw a familiar",
+      "region": [
+        156,
+        511,
+        268,
+        23
+      ],
+      "align": "left"
+    }
+  ],
+  "pixels": [
+    {
+      "page": 1,
+      "point": [
+        65,
+        467
+      ],
+      "color": "#147568"
+    },
+    {
+      "page": 1,
+      "point": [
+        65,
+        494
+      ],
+      "color": "#AC4E2F"
+    },
+    {
+      "page": 1,
+      "point": [
+        65,
+        521
+      ],
+      "color": "#1A3E53"
+    },
+    {
+      "page": 1,
+      "point": [
+        400,
+        695
+      ],
+      "color": "#FBF9F2"
+    }
+  ],
+  "frames": true,
+  "ink": [
+    {
+      "page": 1,
+      "region": [
+        312,
+        215,
+        240,
+        144
+      ],
+      "minimum": 20000
+    }
+  ]
+}

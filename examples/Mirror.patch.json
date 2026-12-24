@@ -1,0 +1,17 @@
+{
+  "source_sha256": "a7e7dc8262c30941744729b84937f97ed840b4fbe23f8629607c62c2808371ce",
+  "operations": [
+    {
+      "op": "clip",
+      "object": 1732679,
+      "sha256": "e2e13dc342854c20eea5fcbbe5130f402ecbcd557092377dadb851d3da7a3f78",
+      "asset": "mirror"
+    },
+    {
+      "op": "clip",
+      "object": 1732707,
+      "sha256": "96fd4e0d47bf68e5e7591d2138c96c5f580c0e94d9800b79777c2c22d87d809d",
+      "asset": "echo"
+    }
+  ]
+}

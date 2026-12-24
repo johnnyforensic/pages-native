@@ -1,0 +1,73 @@
+{
+  "source_sha256": "20bf5bff577f7094a039174d4bac57e27e0fff32d137bedf08e380a58087e440",
+  "operations": [
+    {
+      "op": "replace",
+      "storage": 1732712,
+      "old": "Luna moth at dusk",
+      "new": "First light"
+    },
+    {
+      "op": "replace",
+      "storage": 1732715,
+      "old": "The wing edge catches the last light.",
+      "new": "Look for fine lines along each wing."
+    },
+    {
+      "op": "appearance",
+      "object": 1732681,
+      "style": 1732679,
+      "sha256": "8c0d29fd7c9322fe04c0f1186d6a24713172e15bc31f11f9969f404b1f4dc671",
+      "fill": {
+        "type": "linear",
+        "angle": 270,
+        "stops": [
+          {
+            "position": 0,
+            "color": "#407C8A"
+          },
+          {
+            "position": 1,
+            "color": "#F9BDB6"
+          }
+        ]
+      },
+      "effects": {
+        "opacity": 0.86,
+        "shadow": null
+      }
+    },
+    {
+      "op": "appearance",
+      "object": 1732711,
+      "style": 1732718,
+      "sha256": "c0d1d4989dd060d2f11c40fecc0d943ba30e42b40a20f9bfbf472573f073e521",
+      "effects": {
+        "opacity": 0.89,
+        "stroke": {
+          "color": "#174756",
+          "width": 2,
+          "pattern": "medium"
+        }
+      }
+    },
+    {
+      "op": "transform",
+      "object": 1732721,
+      "from": {
+        "angle": 19,
+        "flip_horizontal": true
+      },
+      "to": {
+        "angle": 339,
+        "flip_horizontal": false
+      }
+    },
+    {
+      "op": "lock",
+      "object": 1732721,
+      "from": false,
+      "to": true
+    }
+  ]
+}

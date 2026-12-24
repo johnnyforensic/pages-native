@@ -1,0 +1,34 @@
+{
+  "pages": 1,
+  "frames": true,
+  "markers": [
+    {
+      "text": "A cluster in three dimensions",
+      "page": 1
+    },
+    {
+      "text": "Five crystals share a base.",
+      "page": 1
+    },
+    {
+      "text": "Find the fifth point",
+      "page": 1
+    },
+    {
+      "text": "Select the model in Pages.",
+      "page": 1
+    }
+  ],
+  "ink": [
+    {
+      "page": 1,
+      "region": [
+        155,
+        201,
+        300,
+        360
+      ],
+      "minimum": 31000
+    }
+  ]
+}

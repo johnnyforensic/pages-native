@@ -1,0 +1,108 @@
+{
+  "styles": {
+    "Table title": {
+      "font": "Georgia",
+      "size": 28,
+      "color": "#173A32",
+      "space_after": 13
+    },
+    "Introduction": {
+      "font": "Avenir Next",
+      "size": 12,
+      "color": "#243C36",
+      "line_spacing": 1.2,
+      "space_after": 16
+    },
+    "Heading cell": {
+      "font": "Avenir Next",
+      "size": 12,
+      "color": "#FFFFFF",
+      "bold": true
+    },
+    "Section cell": {
+      "font": "Avenir Next",
+      "size": 12,
+      "color": "#1C594C",
+      "bold": true
+    },
+    "Field cell": {
+      "font": "Avenir Next",
+      "size": 12,
+      "color": "#134B44"
+    }
+  },
+  "sections": [
+    {
+      "blocks": [
+        {
+          "style": "Table title",
+          "text": "A week at the market"
+        },
+        {
+          "style": "Introduction",
+          "text": "Count the number of trays at each stall. A blank means the team left before the final count."
+        },
+        {
+          "table": [
+            [
+              "Stall",
+              "Monday",
+              "Friday",
+              "Saturday"
+            ],
+            [
+              "North gate",
+              26,
+              32,
+              28
+            ],
+            [
+              "Moss Lane",
+              14,
+              18,
+              null
+            ],
+            [
+              "Hill Orchard",
+              19,
+              25,
+              34
+            ],
+            [
+              "Station",
+              5,
+              13,
+              15
+            ],
+            [
+              "Old Mill",
+              14,
+              22,
+              21
+            ]
+          ],
+          "column_widths": [
+            140,
+            96,
+            96,
+            110
+          ],
+          "row_heights": [
+            36,
+            32,
+            32,
+            32,
+            32,
+            32
+          ],
+          "header_style": "Heading cell",
+          "label_style": "Section cell",
+          "cell_style": "Field cell",
+          "header_fill": "#13584A",
+          "stripe_fill": "#E5F4E9",
+          "caption": "Field notes, week 18. All figures are tray counts."
+        }
+      ]
+    }
+  ]
+}

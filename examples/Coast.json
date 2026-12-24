@@ -1,0 +1,311 @@
+{
+  "mode": "layout",
+  "sections": [
+    {
+      "name": "PostScript",
+      "background": "#FBF8EF"
+    }
+  ],
+  "styles": {
+    "Small": {
+      "font": "Avenir Next",
+      "size": 10,
+      "bold": true,
+      "color": "#00705E"
+    },
+    "Large": {
+      "font": "Georgia",
+      "size": 37,
+      "color": "#173744"
+    },
+    "Label2": {
+      "font": "Georgia",
+      "size": 19,
+      "color": "#173744"
+    },
+    "Text2": {
+      "font": "Avenir Next",
+      "size": 13,
+      "color": "#234A54"
+    },
+    "Study 1": {
+      "font": {
+        "postscript": "AvenirNext-Heavy"
+      },
+      "size": 29,
+      "color": "#1D4152"
+    },
+    "Study 2": {
+      "font": {
+        "postscript": "HoeflerText-Italic"
+      },
+      "size": 29,
+      "color": "#94452D"
+    },
+    "Study 3": {
+      "font": {
+        "postscript": "BodoniSvtyTwoITCTT-Book"
+      },
+      "size": 29,
+      "color": "#00695F"
+    },
+    "Study 4": {
+      "font": {
+        "postscript": "AmericanTypewriter"
+      },
+      "size": 29,
+      "color": "#1D4152"
+    },
+    "Study 5": {
+      "font": {
+        "postscript": "DINAlternate-Bold"
+      },
+      "size": 29,
+      "color": "#94452D"
+    },
+    "Study 6": {
+      "font": {
+        "postscript": "PingFangSC-Regular"
+      },
+      "size": 29,
+      "color": "#00695F"
+    }
+  },
+  "objects": [
+    {
+      "kind": "textbox",
+      "box": [
+        44,
+        27,
+        521,
+        24
+      ],
+      "style": "Small",
+      "text": "WORKING ALPHABETS      /      SIX FACES"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        42,
+        62,
+        535,
+        62
+      ],
+      "style": "Large",
+      "text": "Letterforms at the coast"
+    },
+    {
+      "kind": "rectangle",
+      "box": [
+        47,
+        144,
+        519,
+        1
+      ],
+      "fill": "#9DB0A7"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        43,
+        153,
+        520,
+        25
+      ],
+      "style": "Small",
+      "text": "01     /     AvenirNext-Heavy"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        42,
+        179,
+        527,
+        55
+      ],
+      "style": "Study 1",
+      "text": "Across the headland"
+    },
+    {
+      "kind": "rectangle",
+      "box": [
+        47,
+        241,
+        519,
+        1
+      ],
+      "fill": "#9DB0A7"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        43,
+        250,
+        520,
+        25
+      ],
+      "style": "Small",
+      "text": "02     /     HoeflerText-Italic"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        42,
+        276,
+        527,
+        55
+      ],
+      "style": "Study 2",
+      "text": "A curve of white foam"
+    },
+    {
+      "kind": "rectangle",
+      "box": [
+        47,
+        338,
+        519,
+        1
+      ],
+      "fill": "#9DB0A7"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        43,
+        347,
+        520,
+        25
+      ],
+      "style": "Small",
+      "text": "03     /     BodoniSvtyTwoITCTT-Book"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        42,
+        373,
+        527,
+        55
+      ],
+      "style": "Study 3",
+      "text": "Sea glass in the sand"
+    },
+    {
+      "kind": "rectangle",
+      "box": [
+        47,
+        435,
+        519,
+        1
+      ],
+      "fill": "#9DB0A7"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        43,
+        444,
+        520,
+        25
+      ],
+      "style": "Small",
+      "text": "04     /     AmericanTypewriter"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        42,
+        470,
+        527,
+        55
+      ],
+      "style": "Study 4",
+      "text": "Low tide, 06.30"
+    },
+    {
+      "kind": "rectangle",
+      "box": [
+        47,
+        532,
+        519,
+        1
+      ],
+      "fill": "#9DB0A7"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        43,
+        541,
+        520,
+        25
+      ],
+      "style": "Small",
+      "text": "05     /     DINAlternate-Bold"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        42,
+        567,
+        527,
+        55
+      ],
+      "style": "Study 5",
+      "text": "NORTH BY EAST"
+    },
+    {
+      "kind": "rectangle",
+      "box": [
+        47,
+        629,
+        519,
+        1
+      ],
+      "fill": "#9DB0A7"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        43,
+        638,
+        520,
+        25
+      ],
+      "style": "Small",
+      "text": "06     /     PingFangSC-Regular"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        42,
+        664,
+        527,
+        55
+      ],
+      "style": "Study 6",
+      "text": "静静的海湾"
+    },
+    {
+      "kind": "rectangle",
+      "box": [
+        47,
+        726,
+        519,
+        1
+      ],
+      "fill": "#9DB0A7"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        43,
+        738,
+        520,
+        27
+      ],
+      "style": "Small",
+      "text": "TYPE ARCHIVE     /     COASTAL STUDIES"
+    }
+  ]
+}

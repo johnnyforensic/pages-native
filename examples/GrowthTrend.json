@@ -1,0 +1,190 @@
+{
+  "mode": "layout",
+  "orientation": "landscape",
+  "paper": "Letter",
+  "sections": [
+    {
+      "name": "Field notes"
+    }
+  ],
+  "styles": {
+    "Caption edge": {
+      "font": "Avenir Next",
+      "bold": true,
+      "size": 11,
+      "color": "#006D68"
+    },
+    "Chart heading": {
+      "font": "Georgia",
+      "size": 29,
+      "color": "#12333F"
+    },
+    "Chart deck": {
+      "font": "Avenir Next",
+      "size": 13,
+      "color": "#12333F"
+    },
+    "Chart note": {
+      "font": "Avenir Next",
+      "size": 11,
+      "color": "#4C616B"
+    }
+  },
+  "chart_palette": [
+    "#006D68",
+    "#B55232",
+    "#E29C3E",
+    "#395B7C",
+    "#68ADA8",
+    "#7B649D"
+  ],
+  "objects": [
+    {
+      "kind": "textbox",
+      "box": [
+        48,
+        30,
+        700,
+        26
+      ],
+      "text": "GARDEN SURVEY     /     SIX SATURDAYS",
+      "style": "Caption edge"
+    },
+    {
+      "kind": "rectangle",
+      "box": [
+        52,
+        60,
+        688,
+        1
+      ],
+      "fill": "#006D68"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        48,
+        72,
+        688,
+        50
+      ],
+      "style": "Chart heading",
+      "text": "Visits more than doubled in six weeks"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        48,
+        118,
+        690,
+        30
+      ],
+      "style": "Chart deck",
+      "text": "The count climbed from 14 to 30. The fitted line shows the overall rise despite two weekly dips."
+    },
+    {
+      "kind": "chart",
+      "type": "column",
+      "box": [
+        97,
+        183,
+        606,
+        307
+      ],
+      "grid": {
+        "rows": [
+          "Visits"
+        ],
+        "columns": [
+          "Week 1",
+          "Week 2",
+          "Week 3",
+          "Week 4",
+          "Week 5",
+          "Week 6"
+        ],
+        "values": [
+          [
+            14,
+            20,
+            18,
+            26,
+            24,
+            30
+          ]
+        ]
+      },
+      "alt": "Saturday morning visits increased from 14 to 30 over six weekly observations. The trendline slopes upward despite two dips.",
+      "format": {
+        "legend": false,
+        "corner_radius": 20,
+        "column_gap": 18,
+        "group_gap": 90,
+        "outside_corners": true,
+        "background": {
+          "type": "linear",
+          "angle": 270,
+          "stops": [
+            {
+              "position": 0,
+              "color": "#FFFFFF"
+            },
+            {
+              "position": 1,
+              "color": "#EDF5F4"
+            }
+          ]
+        },
+        "value_axis": {
+          "minimum": 0,
+          "maximum": 40,
+          "major_steps": 4,
+          "major_grid": {
+            "color": "#BECFD1"
+          }
+        },
+        "text": {
+          "face": "AvenirNext-DemiBold",
+          "sizes": {
+            "10": 12,
+            "12": 13.3
+          }
+        },
+        "series": {
+          "all": {
+            "trendline": {
+              "type": "linear",
+              "equation": true,
+              "r_squared": true
+            },
+            "labels": {
+              "visible": true,
+              "position": "middle"
+            }
+          }
+        }
+      }
+    },
+    {
+      "kind": "rectangle",
+      "box": [
+        52,
+        534,
+        688,
+        1
+      ],
+      "fill": "#B7D6D2"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        48,
+        545,
+        690,
+        46
+      ],
+      "text": "Each bar shows visits in a 20-minute window. The fitted line uses weeks 1 through 6 as its x values.",
+      "style": "Chart note"
+    }
+  ]
+}

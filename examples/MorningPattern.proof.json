@@ -1,0 +1,94 @@
+{
+  "pages": 1,
+  "markers": [
+    {
+      "text": "A moth in the pattern",
+      "page": 1
+    },
+    {
+      "text": "STRETCHED PRINT",
+      "page": 1
+    }
+  ],
+  "pixels": [
+    {
+      "page": 1,
+      "point": [
+        120,
+        255
+      ],
+      "color": "#0C665F"
+    },
+    {
+      "page": 1,
+      "point": [
+        264,
+        255
+      ],
+      "color": "#0C665F"
+    },
+    {
+      "page": 1,
+      "point": [
+        408,
+        255
+      ],
+      "color": "#0C665F"
+    },
+    {
+      "page": 1,
+      "point": [
+        90,
+        606
+      ],
+      "color": "#F0B381"
+    },
+    {
+      "page": 1,
+      "point": [
+        315,
+        530
+      ],
+      "color": "#F0B381"
+    },
+    {
+      "page": 1,
+      "point": [
+        289,
+        570
+      ],
+      "color": "#F0B381"
+    },
+    {
+      "page": 1,
+      "point": [
+        141,
+        569
+      ],
+      "color": "#FFF4D7"
+    }
+  ],
+  "frames": true,
+  "ink": [
+    {
+      "page": 1,
+      "region": [
+        65,
+        502,
+        152,
+        152
+      ],
+      "minimum": 10000
+    },
+    {
+      "page": 1,
+      "region": [
+        284,
+        503,
+        278,
+        148
+      ],
+      "minimum": 10000
+    }
+  ]
+}

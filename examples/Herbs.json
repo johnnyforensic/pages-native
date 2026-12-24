@@ -1,0 +1,333 @@
+{
+  "mode": "layout",
+  "paper": "Letter",
+  "orientation": "landscape",
+  "sections": [
+    {
+      "name": "Counts"
+    },
+    {
+      "name": "Change"
+    }
+  ],
+  "objects": [
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        48,
+        30,
+        700,
+        26
+      ],
+      "style": "Section kicker",
+      "text": "GARDEN SURVEY     /     HERB BEDS                                               FIELD OBSERVATIONS     01"
+    },
+    {
+      "page": 1,
+      "kind": "rectangle",
+      "box": [
+        52,
+        60,
+        688,
+        1
+      ],
+      "fill": "#006D68"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        48,
+        72,
+        688,
+        50
+      ],
+      "style": "Plate heading",
+      "text": "Fennel draws the most visitors"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        48,
+        118,
+        690,
+        30
+      ],
+      "style": "Figure summary",
+      "text": "Fennel led the evening count with 39 visits. Dill led the morning count with 34."
+    },
+    {
+      "page": 1,
+      "kind": "rectangle",
+      "box": [
+        52,
+        520,
+        688,
+        1
+      ],
+      "fill": "#B7D6D2"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        48,
+        533,
+        690,
+        46
+      ],
+      "style": "Figure note",
+      "text": "Each bar represents a 30-minute count. The mean covers all ten counts in this illustrative survey of five herb beds."
+    },
+    {
+      "kind": "chart",
+      "type": "column",
+      "box": [
+        80,
+        199,
+        632,
+        285
+      ],
+      "grid": {
+        "rows": [
+          "Morning",
+          "Evening"
+        ],
+        "columns": [
+          "Mint",
+          "Fennel",
+          "Sage",
+          "Thyme",
+          "Dill"
+        ],
+        "values": [
+          [
+            18,
+            29,
+            12,
+            26,
+            34
+          ],
+          [
+            21,
+            39,
+            28,
+            33,
+            24
+          ]
+        ]
+      },
+      "alt": "Counts from the garden survey",
+      "page": 1,
+      "format": {
+        "legend": true,
+        "corner_radius": 40,
+        "outside_corners": true,
+        "column_gap": 20,
+        "group_gap": 55,
+        "value_axis": {
+          "title": "Visits per half hour",
+          "show_title": true,
+          "minimum": 0,
+          "maximum": 50,
+          "major_steps": 5,
+          "line": true,
+          "major_grid": {
+            "color": "#CCDCDA",
+            "width": 0.5
+          },
+          "ticks": "outside"
+        },
+        "category_axis": {
+          "interval": 1
+        },
+        "references": [
+          {
+            "type": "average",
+            "name": "Mean",
+            "show_value": true
+          }
+        ],
+        "series": {
+          "all": {
+            "labels": {
+              "visible": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "page": 2,
+      "kind": "textbox",
+      "box": [
+        48,
+        30,
+        700,
+        26
+      ],
+      "style": "Section kicker",
+      "text": "GARDEN SURVEY     /     HERB BEDS                                               FIELD OBSERVATIONS     02"
+    },
+    {
+      "page": 2,
+      "kind": "rectangle",
+      "box": [
+        52,
+        60,
+        688,
+        1
+      ],
+      "fill": "#006D68"
+    },
+    {
+      "page": 2,
+      "kind": "textbox",
+      "box": [
+        48,
+        72,
+        688,
+        50
+      ],
+      "style": "Plate heading",
+      "text": "The largest increase came at sage"
+    },
+    {
+      "page": 2,
+      "kind": "textbox",
+      "box": [
+        48,
+        118,
+        690,
+        30
+      ],
+      "style": "Figure summary",
+      "text": "Sage rose from 12 to 28 visits, a gain of 16. Dill was the only bed to draw fewer evening visitors."
+    },
+    {
+      "page": 2,
+      "kind": "rectangle",
+      "box": [
+        52,
+        520,
+        688,
+        1
+      ],
+      "fill": "#B7D6D2"
+    },
+    {
+      "page": 2,
+      "kind": "textbox",
+      "box": [
+        48,
+        533,
+        690,
+        46
+      ],
+      "style": "Figure note",
+      "text": "Each bar shows the evening count minus the morning count. Whiskers mark a counting tolerance of two visits on either side."
+    },
+    {
+      "kind": "chart",
+      "type": "column",
+      "box": [
+        80,
+        200,
+        632,
+        283
+      ],
+      "grid": {
+        "rows": [
+          "Change"
+        ],
+        "columns": [
+          "Mint",
+          "Fennel",
+          "Sage",
+          "Thyme",
+          "Dill"
+        ],
+        "values": [
+          [
+            3,
+            10,
+            16,
+            7,
+            -10
+          ]
+        ]
+      },
+      "alt": "Evening minus morning visits for the five beds",
+      "page": 2,
+      "format": {
+        "legend": false,
+        "show_title": true,
+        "title": "Change in visits",
+        "border": {
+          "visible": true,
+          "width": 1,
+          "color": "#CDDCD7"
+        },
+        "background": "#F3F8F5",
+        "corner_radius": 20,
+        "outside_corners": true,
+        "value_axis": {
+          "title": "Visits gained or lost",
+          "show_title": true,
+          "maximum": 25,
+          "minimum": -15,
+          "major_steps": 8,
+          "major_grid": {
+            "pattern": "dot",
+            "color": "#B2C7C6"
+          }
+        },
+        "category_axis": {
+          "interval": 1
+        },
+        "series": {
+          "all": {
+            "error_bars": {
+              "direction": "both",
+              "fixed": 2,
+              "auto_fit": true
+            }
+          }
+        }
+      }
+    }
+  ],
+  "styles": {
+    "Section kicker": {
+      "font": "Avenir Next",
+      "bold": true,
+      "size": 11,
+      "color": "#006D68"
+    },
+    "Plate heading": {
+      "font": "Georgia",
+      "size": 29,
+      "color": "#12333F"
+    },
+    "Figure summary": {
+      "font": "Avenir Next",
+      "size": 13,
+      "color": "#12333F"
+    },
+    "Figure note": {
+      "font": "Avenir Next",
+      "size": 11,
+      "color": "#4C616B"
+    }
+  },
+  "chart_palette": [
+    "#006D68",
+    "#B55232",
+    "#E29C3E",
+    "#395B7C",
+    "#68ADA8",
+    "#7B649D"
+  ]
+}

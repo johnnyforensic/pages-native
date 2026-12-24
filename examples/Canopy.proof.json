@@ -1,0 +1,82 @@
+{
+  "pages": 1,
+  "markers": [
+    {
+      "text": "Fennel led both observations",
+      "page": 1
+    },
+    {
+      "text": "reached 39",
+      "page": 1
+    },
+    {
+      "text": "Mint",
+      "page": 1
+    },
+    {
+      "text": "Sage",
+      "page": 1
+    },
+    {
+      "text": "Thyme",
+      "page": 1
+    },
+    {
+      "text": "Morning",
+      "page": 1
+    },
+    {
+      "text": "Evening",
+      "page": 1
+    },
+    {
+      "text": "The four rings mark 10",
+      "page": 1
+    },
+    {
+      "text": "Counts are illustrative.",
+      "page": 1
+    },
+    {
+      "page": 1,
+      "text": "Fennel",
+      "occurrence": 2
+    },
+    {
+      "page": 1,
+      "text": "Dill",
+      "occurrence": 2
+    }
+  ],
+  "ink": [
+    {
+      "page": 1,
+      "region": [
+        257,
+        195,
+        280,
+        294
+      ],
+      "minimum": 3100
+    }
+  ],
+  "clearance": [
+    {
+      "markers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "minimum": 2
+    }
+  ],
+  "frames": true
+}

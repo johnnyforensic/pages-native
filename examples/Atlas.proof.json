@@ -1,0 +1,140 @@
+{
+  "pages": 2,
+  "frames": true,
+  "markers": [
+    {
+      "page": 1,
+      "text": "Luna moth",
+      "region": [
+        456,
+        90,
+        345,
+        60
+      ],
+      "font": "Georgia",
+      "size": 41,
+      "color": "#12333F",
+      "align": "left"
+    },
+    {
+      "page": 1,
+      "text": "Actias luna",
+      "region": [
+        456,
+        155,
+        250,
+        27
+      ],
+      "font": "Georgia-Italic",
+      "size": 17,
+      "color": "#006D68",
+      "align": "left"
+    },
+    {
+      "page": 1,
+      "text": "Wing edge",
+      "region": [
+        505,
+        222,
+        268,
+        36
+      ],
+      "font": "AvenirNext-Bold",
+      "size": 15,
+      "color": "#006D68",
+      "align": "left"
+    },
+    {
+      "page": 1,
+      "text": "Hindwing tails",
+      "region": [
+        505,
+        440,
+        270,
+        36
+      ],
+      "font": "AvenirNext-Bold",
+      "size": 15,
+      "color": "#006D68",
+      "align": "left"
+    },
+    {
+      "page": 2,
+      "text": "Morning light",
+      "region": [
+        456,
+        90,
+        345,
+        60
+      ],
+      "font": "Georgia",
+      "size": 41,
+      "color": "#FFFCEE",
+      "align": "left"
+    },
+    {
+      "page": 2,
+      "text": "Change the angle",
+      "region": [
+        505,
+        222,
+        268,
+        36
+      ],
+      "font": "AvenirNext-Bold",
+      "size": 15,
+      "color": "#9AD7BD",
+      "align": "left"
+    }
+  ],
+  "pixels": [
+    {
+      "page": 1,
+      "point": [
+        10,
+        10
+      ],
+      "color": "#FAF6EA"
+    },
+    {
+      "page": 1,
+      "point": [
+        49,
+        130
+      ],
+      "color": "#122F3F"
+    },
+    {
+      "page": 1,
+      "point": [
+        470,
+        234
+      ],
+      "color": "#006D68"
+    },
+    {
+      "page": 2,
+      "point": [
+        10,
+        10
+      ],
+      "color": "#122F3F"
+    },
+    {
+      "page": 2,
+      "point": [
+        50,
+        120
+      ],
+      "color": "#F0B381"
+    },
+    {
+      "page": 2,
+      "point": [
+        484,
+        250
+      ],
+      "color": "#FFB84E"
+    }
+  ]
+}

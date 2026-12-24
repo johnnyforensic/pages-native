@@ -1,0 +1,68 @@
+{
+  "pages": 1,
+  "frames": true,
+  "markers": [
+    {
+      "text": "Afterlight",
+      "page": 1
+    },
+    {
+      "text": "Turn a leaf over",
+      "page": 1
+    },
+    {
+      "text": "Return at dawn",
+      "page": 1
+    },
+    {
+      "text": "First light",
+      "page": 1
+    },
+    {
+      "text": "Look for fine lines along each wing.",
+      "page": 1
+    },
+    {
+      "text": "Twenty minutes",
+      "page": 1
+    }
+  ],
+  "pixels": [
+    {
+      "page": 1,
+      "point": [
+        285,
+        241
+      ],
+      "color": "#99C3A6",
+      "tolerance": 7
+    },
+    {
+      "page": 1,
+      "point": [
+        372,
+        294
+      ],
+      "color": "#3C7B81",
+      "tolerance": 7
+    },
+    {
+      "page": 1,
+      "point": [
+        478,
+        257
+      ],
+      "color": "#3F7CA2",
+      "tolerance": 7
+    },
+    {
+      "page": 1,
+      "point": [
+        410,
+        221
+      ],
+      "color": "#1E3B5B",
+      "tolerance": 7
+    }
+  ]
+}

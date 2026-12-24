@@ -1,0 +1,13 @@
+{
+  "source_sha256": "82939b0707a0dc75f0ea6008ded9a8063662a1e4ef4e8b761e3be25c59c17528",
+  "operations": [
+    {
+      "op": "formula",
+      "object": 1734844,
+      "row": 5,
+      "column": 3,
+      "old": "=AVERAGE(C2:C4)",
+      "new": "=SUM(C3:C4)"
+    }
+  ]
+}

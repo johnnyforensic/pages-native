@@ -1,0 +1,35 @@
+{
+  "sections": [
+    {
+      "blocks": [
+        {
+          "style": "Title",
+          "text": "Field index"
+        },
+        {
+          "contents": 1
+        },
+        {
+          "text": "A map of five paths through the garden.",
+          "break_before": "page"
+        },
+        {
+          "style": "Heading",
+          "text": "First light"
+        },
+        "Count the buds along the eastern fence.",
+        {
+          "style": "Heading 2",
+          "text": "A second count"
+        },
+        "Leave the wilted flowers on the stem.",
+        {
+          "style": "Heading",
+          "text": "Nightfall",
+          "break_before": "page"
+        },
+        "After dark, check the same five paths."
+      ]
+    }
+  ]
+}

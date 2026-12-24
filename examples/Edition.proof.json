@@ -1,0 +1,365 @@
+{
+  "pages": 3,
+  "frames": true,
+  "markers": [
+    {
+      "page": 1,
+      "text": "FIELD JOURNAL",
+      "region": [
+        72,
+        26,
+        105,
+        19
+      ],
+      "font": "AvenirNext-Bold",
+      "size": 9,
+      "color": "#006D68",
+      "align": "left"
+    },
+    {
+      "page": 1,
+      "text": "The garden log",
+      "region": [
+        72,
+        90,
+        468,
+        52
+      ],
+      "font": "Georgia",
+      "size": 42,
+      "color": "#12333F",
+      "align": "left"
+    },
+    {
+      "page": 1,
+      "text": "Fig. 1 The visitor at sunrise.",
+      "region": [
+        72,
+        486,
+        468,
+        20
+      ],
+      "font": "HelveticaNeue-Light",
+      "size": 12,
+      "color": "#000000",
+      "align": "center"
+    },
+    {
+      "page": 1,
+      "text": "A landing at dusk",
+      "region": [
+        72,
+        519,
+        468,
+        42
+      ],
+      "font": "AvenirNext-Bold",
+      "size": 15,
+      "color": "#006D68",
+      "align": "left"
+    },
+    {
+      "page": 1,
+      "text": "seven visits",
+      "region": [
+        380,
+        543,
+        128,
+        36
+      ],
+      "font": "Georgia-Bold",
+      "size": 13,
+      "color": "#006D68"
+    },
+    {
+      "page": 1,
+      "text": "possible luna",
+      "region": [
+        80,
+        590,
+        230,
+        45
+      ],
+      "font": "Georgia-Italic",
+      "size": 12,
+      "color": "#12333F"
+    },
+    {
+      "page": 1,
+      "text": "A visit begins",
+      "region": [
+        79,
+        695,
+        122,
+        33
+      ],
+      "font": "HelveticaNeue",
+      "size": 11,
+      "color": "#000000",
+      "align": "left"
+    },
+    {
+      "page": 2,
+      "text": "A count by lantern light",
+      "region": [
+        72,
+        89,
+        468,
+        44
+      ],
+      "font": "Georgia",
+      "size": 32,
+      "color": "#12333F",
+      "align": "left"
+    },
+    {
+      "page": 2,
+      "text": "After dark",
+      "region": [
+        404.5,
+        195,
+        135.5,
+        24
+      ],
+      "font": "AvenirNext-Bold",
+      "size": 11,
+      "color": "#FFFCEE",
+      "align": "center"
+    },
+    {
+      "page": 2,
+      "text": "Table 1 Four timed watches in one evening.",
+      "region": [
+        72,
+        354,
+        468,
+        24
+      ],
+      "font": "HelveticaNeue-Light",
+      "size": 12,
+      "color": "#000000",
+      "align": "center"
+    },
+    {
+      "page": 2,
+      "text": "For the next watch",
+      "region": [
+        81,
+        510,
+        300,
+        26
+      ],
+      "font": "AvenirNext-Bold",
+      "size": 12,
+      "color": "#12333F",
+      "align": "left"
+    },
+    {
+      "page": 2,
+      "text": "field index",
+      "region": [
+        95,
+        620,
+        160,
+        26
+      ],
+      "font": "Georgia",
+      "size": 12,
+      "color": "#12333F",
+      "align": "left"
+    },
+    {
+      "page": 3,
+      "text": "A second look",
+      "region": [
+        72,
+        90,
+        215,
+        32
+      ],
+      "font": "Georgia",
+      "size": 25,
+      "color": "#006D68",
+      "align": "left"
+    },
+    {
+      "page": 3,
+      "text": "The last mark",
+      "region": [
+        321,
+        90,
+        215,
+        32
+      ],
+      "font": "Georgia",
+      "size": 25,
+      "color": "#006D68",
+      "align": "left"
+    },
+    {
+      "page": 3,
+      "text": "Foreshortening",
+      "region": [
+        156.8,
+        449,
+        128,
+        20
+      ],
+      "font": "Georgia",
+      "size": 12.5,
+      "color": "#12333F",
+      "align": "left"
+    },
+    {
+      "page": 1,
+      "text": "We drew the same moth",
+      "region": [
+        72,
+        505,
+        290,
+        26
+      ],
+      "font": "Georgia",
+      "size": 12,
+      "color": "#12333F",
+      "align": "left"
+    },
+    {
+      "page": 1,
+      "text": "brown moth",
+      "region": [
+        106.2,
+        573,
+        150,
+        25
+      ],
+      "font": "Georgia-Italic",
+      "size": 13,
+      "color": "#AD4A29",
+      "align": "left"
+    },
+    {
+      "page": 1,
+      "text": "a pale shape",
+      "region": [
+        102.2,
+        601,
+        122,
+        25
+      ],
+      "font": "Georgia-Bold",
+      "size": 12,
+      "color": "#006D68",
+      "align": "left"
+    },
+    {
+      "page": 2,
+      "text": "Mint (return)",
+      "region": [
+        76,
+        315,
+        100,
+        24
+      ],
+      "font": "AvenirNext-Bold",
+      "size": 11,
+      "color": "#006D68",
+      "align": "left"
+    },
+    {
+      "page": 2,
+      "text": "Time (min)",
+      "region": [
+        305,
+        195,
+        100,
+        24
+      ],
+      "font": "AvenirNext-Bold",
+      "size": 11,
+      "color": "#FFFCEE",
+      "align": "center"
+    }
+  ],
+  "pixels": [
+    {
+      "page": 1,
+      "point": [
+        24,
+        40
+      ],
+      "color": "#FFFDF7"
+    },
+    {
+      "page": 1,
+      "point": [
+        495,
+        86
+      ],
+      "color": "#AD4A29"
+    },
+    {
+      "page": 1,
+      "point": [
+        518,
+        85
+      ],
+      "color": "#FFB84E"
+    },
+    {
+      "page": 1,
+      "point": [
+        520,
+        210
+      ],
+      "color": "#F0B381"
+    },
+    {
+      "page": 2,
+      "point": [
+        84,
+        204
+      ],
+      "color": "#006D68"
+    },
+    {
+      "page": 2,
+      "point": [
+        341,
+        278
+      ],
+      "color": "#EDF6F2"
+    },
+    {
+      "page": 2,
+      "point": [
+        370,
+        525
+      ],
+      "color": "#DDF1E6"
+    },
+    {
+      "page": 3,
+      "point": [
+        505,
+        300
+      ],
+      "color": "#FFFDF7"
+    }
+  ],
+  "tables": [
+    {
+      "object": 1734844,
+      "page": 2,
+      "origin": [
+        72,
+        196
+      ]
+    }
+  ],
+  "absent": [
+    "The night garden",
+    "GARDEN JOURNAL",
+    "Minutes"
+  ]
+}

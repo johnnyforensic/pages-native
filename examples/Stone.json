@@ -1,0 +1,152 @@
+{
+  "mode": "layout",
+  "sections": [
+    {
+      "name": "Cabinet",
+      "background": "#FBF8EF"
+    }
+  ],
+  "styles": {
+    "Kicker": {
+      "font": "Avenir Next",
+      "size": 10,
+      "bold": true,
+      "color": "#006863"
+    },
+    "Title2": {
+      "font": "Georgia",
+      "size": 39,
+      "color": "#122F3F"
+    },
+    "Lead": {
+      "font": "Avenir Next",
+      "size": 14,
+      "color": "#2A4353"
+    },
+    "Sub": {
+      "font": "Georgia",
+      "size": 20,
+      "color": "#154E55"
+    },
+    "Body2": {
+      "font": "Avenir Next",
+      "size": 12,
+      "color": "#233C47"
+    },
+    "Credit": {
+      "font": "Georgia",
+      "size": 11,
+      "italic": true,
+      "color": "#3C5A67"
+    },
+    "Mid": {
+      "font": "Georgia",
+      "size": 38,
+      "color": "#122F3F",
+      "align": "center"
+    },
+    "Line": {
+      "font": "Avenir Next",
+      "size": 13,
+      "color": "#2E5463",
+      "align": "center"
+    }
+  },
+  "objects": [
+    {
+      "kind": "textbox",
+      "box": [
+        44,
+        34,
+        520,
+        24
+      ],
+      "style": "Kicker",
+      "text": "MINERAL CABINET      /      STUDY  01"
+    },
+    {
+      "kind": "rectangle",
+      "box": [
+        48,
+        64,
+        516,
+        1
+      ],
+      "fill": "#16706D"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        44,
+        78,
+        524,
+        63
+      ],
+      "style": "Mid",
+      "text": "A cluster in three dimensions"
+    },
+    {
+      "kind": "model3d",
+      "source": {
+        "asset": "quartz",
+        "object": 1732754,
+        "sha256": "837601705115148200026acd75b9784d9a3b7271bf7c4cd7050999bbe400e163",
+        "rotation": [
+          0,
+          0,
+          0
+        ]
+      },
+      "box": [
+        84,
+        202,
+        444,
+        356
+      ],
+      "alt": "A tall teal point surrounded by four shorter crystals in green, blue and amber."
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        44,
+        582,
+        524,
+        38
+      ],
+      "style": "Line",
+      "text": "Five crystals share a base. Two of the shorter points are amber."
+    },
+    {
+      "kind": "rectangle",
+      "box": [
+        48,
+        636,
+        516,
+        1
+      ],
+      "fill": "#90AFA9"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        44,
+        650,
+        520,
+        37
+      ],
+      "style": "Sub",
+      "text": "Find the fifth point"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        44,
+        696,
+        521,
+        62
+      ],
+      "style": "Body2",
+      "text": "Select the model in Pages. In the 3D Object inspector, turn the cluster on its Y axis. Follow the blue crystal as it passes behind the taller points."
+    }
+  ]
+}

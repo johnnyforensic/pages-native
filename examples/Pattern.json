@@ -1,0 +1,203 @@
+{
+  "mode": "layout",
+  "sections": [
+    {
+      "name": "Pattern",
+      "background": "#FBF8EF"
+    }
+  ],
+  "styles": {
+    "Small": {
+      "font": "Avenir Next",
+      "size": 10,
+      "bold": true,
+      "color": "#00705E"
+    },
+    "Large": {
+      "font": "Georgia",
+      "size": 37,
+      "color": "#173744"
+    },
+    "Label2": {
+      "font": "Georgia",
+      "size": 19,
+      "color": "#173744"
+    },
+    "Text2": {
+      "font": "Avenir Next",
+      "size": 13,
+      "color": "#234A54"
+    }
+  },
+  "objects": [
+    {
+      "kind": "textbox",
+      "box": [
+        44,
+        35,
+        525,
+        30
+      ],
+      "style": "Small",
+      "text": "FABRIC AND PAPER      /      PATTERN FILE     04"
+    },
+    {
+      "kind": "line",
+      "points": [
+        [
+          48,
+          68
+        ],
+        [
+          564,
+          68
+        ]
+      ],
+      "stroke": {
+        "color": "#218474",
+        "width": 1
+      }
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        42,
+        82,
+        535,
+        68
+      ],
+      "style": "Large",
+      "text": "A moth in the pattern"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        42,
+        148,
+        528,
+        47
+      ],
+      "style": "Text2",
+      "text": "Three treatments of a wing study, with a repeating compass stamp to test the spacing of the print."
+    },
+    {
+      "kind": "rounded",
+      "box": [
+        48,
+        222,
+        516,
+        220
+      ],
+      "parameters": {
+        "radius": 16
+      },
+      "fill": {
+        "type": "image",
+        "asset": "compass",
+        "mode": "tile",
+        "tint": {
+          "color": "#116B62",
+          "opacity": 0.4
+        },
+        "auxiliary_color": "#426D66"
+      },
+      "alt": "Compass stamps on a green wash."
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        42,
+        449,
+        511,
+        30
+      ],
+      "style": "Small",
+      "text": "01    /    THE REPEATING STAMP"
+    },
+    {
+      "kind": "ellipse",
+      "box": [
+        64,
+        501,
+        154,
+        154
+      ],
+      "fill": {
+        "type": "image",
+        "asset": "night",
+        "mode": "fill",
+        "auxiliary_color": "#426D66"
+      },
+      "alt": "Detail of a moth in a round medallion."
+    },
+    {
+      "kind": "rounded",
+      "box": [
+        282,
+        501,
+        282,
+        154
+      ],
+      "parameters": {
+        "radius": 15
+      },
+      "fill": {
+        "type": "image",
+        "asset": "night",
+        "mode": "stretch",
+        "auxiliary_color": "#426D66"
+      },
+      "alt": "The same moth spread across a rectangular print."
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        43,
+        669,
+        200,
+        42
+      ],
+      "style": "Small",
+      "text": "02    /    ROUND DETAIL"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        278,
+        669,
+        284,
+        39
+      ],
+      "style": "Small",
+      "text": "03    /    STRETCHED PRINT"
+    },
+    {
+      "kind": "line",
+      "points": [
+        [
+          48,
+          719
+        ],
+        [
+          564,
+          719
+        ]
+      ],
+      "stroke": {
+        "color": "#218474",
+        "width": 1
+      }
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        42,
+        731,
+        535,
+        30
+      ],
+      "style": "Small",
+      "text": "DRAWING ARCHIVE      /      LUNA MOTH"
+    }
+  ]
+}

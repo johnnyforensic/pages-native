@@ -1,0 +1,188 @@
+{
+  "pages": 3,
+  "frames": true,
+  "markers": [
+    {
+      "page": 1,
+      "text": "A different kind of map",
+      "region": [
+        78,
+        99,
+        440,
+        49
+      ],
+      "font": "Georgia-Bold",
+      "size": 36,
+      "color": "#12333F",
+      "align": "left"
+    },
+    {
+      "page": 1,
+      "text": "Start where the visitor starts",
+      "region": [
+        78,
+        344,
+        240,
+        30
+      ],
+      "font": "AvenirNext-Bold",
+      "size": 16,
+      "color": "#006D68",
+      "align": "left"
+    },
+    {
+      "page": 1,
+      "text": "We left a minute",
+      "region": [
+        85,
+        748,
+        156,
+        21
+      ],
+      "font": "HelveticaNeue",
+      "size": 11,
+      "color": "#000000",
+      "align": "left"
+    },
+    {
+      "page": 2,
+      "text": "A second pass after sunset",
+      "region": [
+        78,
+        166,
+        260,
+        30
+      ],
+      "font": "AvenirNext-Bold",
+      "size": 16,
+      "color": "#006D68",
+      "align": "left"
+    },
+    {
+      "page": 2,
+      "text": "The gap in the ironwork",
+      "region": [
+        100,
+        390,
+        280,
+        27
+      ],
+      "font": "Georgia-Italic",
+      "size": 16,
+      "color": "#006D68",
+      "align": "left"
+    },
+    {
+      "page": 2,
+      "text": "One instruction per fold",
+      "region": [
+        78,
+        577,
+        260,
+        30
+      ],
+      "font": "AvenirNext-Bold",
+      "size": 16,
+      "color": "#006D68",
+      "align": "left"
+    },
+    {
+      "page": 3,
+      "text": "Put the map in another hand",
+      "region": [
+        78,
+        182,
+        260,
+        30
+      ],
+      "font": "AvenirNext-Bold",
+      "size": 16,
+      "color": "#006D68",
+      "align": "left"
+    },
+    {
+      "page": 3,
+      "text": "From the step",
+      "region": [
+        85,
+        748,
+        156,
+        21
+      ],
+      "font": "HelveticaNeue",
+      "size": 11,
+      "color": "#000000",
+      "align": "left"
+    },
+    {
+      "page": 1,
+      "text": "FIELD ESSAYS",
+      "region": [
+        78,
+        26,
+        439,
+        21
+      ],
+      "font": "AvenirNext-Bold",
+      "size": 9,
+      "color": "#006D68",
+      "align": "center"
+    },
+    {
+      "page": 2,
+      "text": "FIELD ESSAYS",
+      "region": [
+        78,
+        26,
+        439,
+        21
+      ],
+      "font": "AvenirNext-Bold",
+      "size": 9,
+      "color": "#006D68",
+      "align": "center"
+    },
+    {
+      "page": 3,
+      "text": "FIELD ESSAYS",
+      "region": [
+        78,
+        26,
+        439,
+        21
+      ],
+      "font": "AvenirNext-Bold",
+      "size": 9,
+      "color": "#006D68",
+      "align": "center"
+    },
+    {
+      "page": 2,
+      "text": "2",
+      "region": [
+        78,
+        794,
+        439,
+        20
+      ],
+      "font": "AvenirNext-Regular",
+      "size": 9,
+      "color": "#12333F",
+      "align": "center"
+    },
+    {
+      "page": 3,
+      "text": "3",
+      "region": [
+        78,
+        794,
+        439,
+        20
+      ],
+      "font": "AvenirNext-Regular",
+      "size": 9,
+      "color": "#12333F",
+      "align": "center"
+    }
+  ]
+}

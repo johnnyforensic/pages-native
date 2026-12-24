@@ -1,0 +1,683 @@
+{
+  "mode": "layout",
+  "paper": "A4",
+  "orientation": "landscape",
+  "styles": {
+    "Flag": {
+      "font": "Avenir Next",
+      "size": 10,
+      "color": "#006D68",
+      "bold": true
+    },
+    "Tag dark": {
+      "font": "Avenir Next",
+      "size": 10,
+      "color": "#12333F",
+      "bold": true
+    },
+    "Tag light": {
+      "font": "Avenir Next",
+      "size": 10,
+      "color": "#9AD7BD",
+      "bold": true
+    },
+    "Name": {
+      "font": "Georgia",
+      "size": 41,
+      "color": "#12333F"
+    },
+    "Name light": {
+      "font": "Georgia",
+      "size": 41,
+      "color": "#FFFCEE"
+    },
+    "Latin": {
+      "font": "Georgia",
+      "size": 17,
+      "color": "#006D68",
+      "italic": true
+    },
+    "Time light": {
+      "font": "Georgia",
+      "size": 17,
+      "color": "#9AD7BD",
+      "italic": true
+    },
+    "Small ivory": {
+      "font": "Avenir Next",
+      "size": 12,
+      "color": "#FFFCEE"
+    },
+    "Small ink": {
+      "font": "Avenir Next",
+      "size": 12,
+      "color": "#12333F"
+    },
+    "Inside headline": {
+      "font": "Georgia",
+      "size": 23,
+      "color": "#FFFCEE"
+    },
+    "Inside dark": {
+      "font": "Georgia",
+      "size": 23,
+      "color": "#12333F"
+    },
+    "Index light": {
+      "font": "Avenir Next",
+      "size": 11,
+      "color": "#9AD7BD",
+      "bold": true,
+      "align": "right"
+    },
+    "Index dark": {
+      "font": "Avenir Next",
+      "size": 11,
+      "color": "#006D68",
+      "bold": true,
+      "align": "right"
+    },
+    "Number": {
+      "font": "Avenir Next",
+      "size": 11,
+      "color": "#FFFCEE",
+      "bold": true,
+      "align": "center"
+    },
+    "Lemon": {
+      "font": "Avenir Next",
+      "size": 11,
+      "color": "#12333F",
+      "bold": true,
+      "align": "center"
+    },
+    "Body dark": {
+      "font": "Avenir Next",
+      "size": 13,
+      "color": "#12333F"
+    },
+    "Body light": {
+      "font": "Avenir Next",
+      "size": 13,
+      "color": "#FFFCEE"
+    },
+    "Aspect": {
+      "font": "Avenir Next",
+      "size": 15,
+      "color": "#006D68",
+      "bold": true
+    },
+    "Aspect light": {
+      "font": "Avenir Next",
+      "size": 15,
+      "color": "#9AD7BD",
+      "bold": true
+    }
+  },
+  "sections": [
+    {
+      "name": "Night",
+      "background": "#FAF6EA"
+    },
+    {
+      "name": "Day",
+      "background": "#122F3F"
+    }
+  ],
+  "objects": [
+    {
+      "page": 1,
+      "kind": "rectangle",
+      "box": [
+        34,
+        35,
+        383,
+        524
+      ],
+      "fill": "#122F3F"
+    },
+    {
+      "page": 1,
+      "kind": "image",
+      "asset": "night",
+      "box": [
+        34,
+        85,
+        383,
+        229.8
+      ],
+      "alt": "Green moth with amber eyespots in moonlight."
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        51,
+        49,
+        335,
+        24
+      ],
+      "style": "Tag light",
+      "text": "PLATE    01      /      MOONLIGHT"
+    },
+    {
+      "page": 1,
+      "kind": "rectangle",
+      "box": [
+        56,
+        342,
+        339,
+        1
+      ],
+      "fill": "#9AD7BD"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        52,
+        362,
+        343,
+        48
+      ],
+      "style": "Inside headline",
+      "text": "Seen at the sheet"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        52,
+        412,
+        329,
+        84
+      ],
+      "style": "Small ivory",
+      "text": "At a distance, the wings made one broad triangle. The two long tails were the last detail to come into view."
+    },
+    {
+      "page": 1,
+      "kind": "polygon",
+      "box": [
+        56,
+        510,
+        10,
+        10
+      ],
+      "fill": "#FFB84E",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0.5
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        74,
+        502,
+        287,
+        28
+      ],
+      "style": "Small ivory",
+      "text": "Turn for the morning sketch"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        452,
+        31,
+        280,
+        32
+      ],
+      "style": "Flag",
+      "text": "FIELD ATLAS      /      SILK MOTHS"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        725,
+        31,
+        82,
+        32
+      ],
+      "style": "Index dark",
+      "text": "01    /    02"
+    },
+    {
+      "page": 1,
+      "kind": "rectangle",
+      "box": [
+        456,
+        67,
+        347,
+        1
+      ],
+      "fill": "#006D68"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        452,
+        90,
+        361,
+        71
+      ],
+      "style": "Name",
+      "text": "Luna moth"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        452,
+        155,
+        353,
+        40
+      ],
+      "style": "Latin",
+      "text": "Actias luna"
+    },
+    {
+      "page": 1,
+      "kind": "ellipse",
+      "box": [
+        456,
+        229,
+        32,
+        32
+      ],
+      "fill": "#006D68",
+      "text": "1",
+      "style": "Number"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        501,
+        224,
+        310,
+        31
+      ],
+      "style": "Aspect",
+      "text": "Wing edge"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        501,
+        253,
+        299,
+        70
+      ],
+      "style": "Body dark",
+      "text": "Look for a narrow dark line that runs from the shoulder to the tip."
+    },
+    {
+      "page": 1,
+      "kind": "ellipse",
+      "box": [
+        456,
+        338,
+        32,
+        32
+      ],
+      "fill": "#006D68",
+      "text": "2",
+      "style": "Number"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        501,
+        333,
+        310,
+        31
+      ],
+      "style": "Aspect",
+      "text": "Eyespots"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        501,
+        362,
+        299,
+        70
+      ],
+      "style": "Body dark",
+      "text": "Four small circles interrupt the green surface. Each has a pale center."
+    },
+    {
+      "page": 1,
+      "kind": "ellipse",
+      "box": [
+        456,
+        447,
+        32,
+        32
+      ],
+      "fill": "#006D68",
+      "text": "3",
+      "style": "Number"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        501,
+        442,
+        310,
+        31
+      ],
+      "style": "Aspect",
+      "text": "Hindwing tails"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        501,
+        471,
+        299,
+        70
+      ],
+      "style": "Body dark",
+      "text": "Trace the two narrow curves trailing behind the body."
+    },
+    {
+      "page": 2,
+      "kind": "rectangle",
+      "box": [
+        34,
+        35,
+        383,
+        524
+      ],
+      "fill": "#F1B37D"
+    },
+    {
+      "page": 2,
+      "kind": "image",
+      "asset": "dawn",
+      "box": [
+        34,
+        85,
+        383,
+        229.8
+      ],
+      "alt": "Green moth against warm daylight."
+    },
+    {
+      "page": 2,
+      "kind": "textbox",
+      "box": [
+        51,
+        49,
+        335,
+        24
+      ],
+      "style": "Tag dark",
+      "text": "PLATE    02      /      DAYLIGHT"
+    },
+    {
+      "page": 2,
+      "kind": "rectangle",
+      "box": [
+        56,
+        342,
+        339,
+        1
+      ],
+      "fill": "#12333F"
+    },
+    {
+      "page": 2,
+      "kind": "textbox",
+      "box": [
+        52,
+        362,
+        343,
+        48
+      ],
+      "style": "Inside dark",
+      "text": "The same visitor"
+    },
+    {
+      "page": 2,
+      "kind": "textbox",
+      "box": [
+        52,
+        412,
+        329,
+        84
+      ],
+      "style": "Small ink",
+      "text": "At first light, the greens looked cooler. The pale spots almost disappeared against the cloth."
+    },
+    {
+      "page": 2,
+      "kind": "polygon",
+      "box": [
+        56,
+        510,
+        10,
+        10
+      ],
+      "fill": "#12333F",
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0.5
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "kind": "textbox",
+      "box": [
+        74,
+        502,
+        287,
+        28
+      ],
+      "style": "Small ink",
+      "text": "Compare the night sketch"
+    },
+    {
+      "page": 2,
+      "kind": "textbox",
+      "box": [
+        452,
+        31,
+        280,
+        32
+      ],
+      "style": "Tag light",
+      "text": "FIELD ATLAS      /      SILK MOTHS"
+    },
+    {
+      "page": 2,
+      "kind": "textbox",
+      "box": [
+        725,
+        31,
+        82,
+        32
+      ],
+      "style": "Index light",
+      "text": "02    /    02"
+    },
+    {
+      "page": 2,
+      "kind": "rectangle",
+      "box": [
+        456,
+        67,
+        347,
+        1
+      ],
+      "fill": "#9AD7BD"
+    },
+    {
+      "page": 2,
+      "kind": "textbox",
+      "box": [
+        452,
+        90,
+        361,
+        71
+      ],
+      "style": "Name light",
+      "text": "Morning light"
+    },
+    {
+      "page": 2,
+      "kind": "textbox",
+      "box": [
+        452,
+        155,
+        353,
+        40
+      ],
+      "style": "Time light",
+      "text": "Notes from the east hedge"
+    },
+    {
+      "page": 2,
+      "kind": "ellipse",
+      "box": [
+        456,
+        229,
+        32,
+        32
+      ],
+      "fill": "#FFB84E",
+      "text": "1",
+      "style": "Lemon"
+    },
+    {
+      "page": 2,
+      "kind": "textbox",
+      "box": [
+        501,
+        224,
+        310,
+        31
+      ],
+      "style": "Aspect light",
+      "text": "Change the angle"
+    },
+    {
+      "page": 2,
+      "kind": "textbox",
+      "box": [
+        501,
+        253,
+        299,
+        70
+      ],
+      "style": "Body light",
+      "text": "Step to one side of the cloth. A folded wing can hide an entire eyespot."
+    },
+    {
+      "page": 2,
+      "kind": "ellipse",
+      "box": [
+        456,
+        338,
+        32,
+        32
+      ],
+      "fill": "#FFB84E",
+      "text": "2",
+      "style": "Lemon"
+    },
+    {
+      "page": 2,
+      "kind": "textbox",
+      "box": [
+        501,
+        333,
+        310,
+        31
+      ],
+      "style": "Aspect light",
+      "text": "Compare the tips"
+    },
+    {
+      "page": 2,
+      "kind": "textbox",
+      "box": [
+        501,
+        362,
+        299,
+        70
+      ],
+      "style": "Body light",
+      "text": "Draw each tail separately before joining the two halves of the sketch."
+    },
+    {
+      "page": 2,
+      "kind": "ellipse",
+      "box": [
+        456,
+        447,
+        32,
+        32
+      ],
+      "fill": "#FFB84E",
+      "text": "3",
+      "style": "Lemon"
+    },
+    {
+      "page": 2,
+      "kind": "textbox",
+      "box": [
+        501,
+        442,
+        310,
+        31
+      ],
+      "style": "Aspect light",
+      "text": "Record the light"
+    },
+    {
+      "page": 2,
+      "kind": "textbox",
+      "box": [
+        501,
+        471,
+        299,
+        70
+      ],
+      "style": "Body light",
+      "text": "Add a color swatch from the sheet itself. It tells you how warm the light was."
+    }
+  ]
+}

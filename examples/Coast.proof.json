@@ -1,0 +1,84 @@
+{
+  "pages": 1,
+  "frames": true,
+  "markers": [
+    {
+      "font": "AvenirNext-Heavy",
+      "text": "Across the headland",
+      "size": 29,
+      "page": 1,
+      "color": "#1D4152",
+      "region": [
+        42,
+        179,
+        527,
+        55
+      ]
+    },
+    {
+      "font": "HoeflerText-Italic",
+      "text": "A curve of white foam",
+      "size": 29,
+      "page": 1,
+      "color": "#94452D",
+      "region": [
+        42,
+        276,
+        527,
+        55
+      ]
+    },
+    {
+      "font": "BodoniSvtyTwoITCTT-Book",
+      "text": "Sea glass in the sand",
+      "size": 29,
+      "page": 1,
+      "color": "#00695F",
+      "region": [
+        42,
+        373,
+        527,
+        55
+      ]
+    },
+    {
+      "font": "AmericanTypewriter",
+      "text": "Low tide, 06.30",
+      "size": 29,
+      "page": 1,
+      "color": "#1D4152",
+      "region": [
+        42,
+        470,
+        527,
+        55
+      ]
+    },
+    {
+      "font": "DINAlternate-Bold",
+      "text": "NORTH BY EAST",
+      "size": 29,
+      "page": 1,
+      "color": "#94452D",
+      "region": [
+        42,
+        567,
+        527,
+        55
+      ]
+    },
+    {
+      "font": "PingFangSC-Regular",
+      "text": "静静的海湾",
+      "size": 29,
+      "page": 1,
+      "color": "#00695F",
+      "region": [
+        42,
+        664,
+        527,
+        55
+      ]
+    }
+  ]
+}

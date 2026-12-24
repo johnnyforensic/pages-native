@@ -1,0 +1,76 @@
+{
+  "pages": 1,
+  "frames": true,
+  "markers": [
+    {
+      "text": "A month of moonlight",
+      "page": 1
+    },
+    {
+      "text": "Waxing crescent",
+      "page": 1
+    },
+    {
+      "text": "Full Moon",
+      "page": 1
+    },
+    {
+      "text": "Waning crescent",
+      "page": 1
+    },
+    {
+      "text": "Follow the bright edge",
+      "page": 1
+    }
+  ],
+  "pixels": [
+    {
+      "page": 1,
+      "point": [
+        171,
+        342
+      ],
+      "color": "#FFDE84"
+    },
+    {
+      "page": 1,
+      "point": [
+        306,
+        328
+      ],
+      "color": "#FFDE84"
+    },
+    {
+      "page": 1,
+      "point": [
+        443,
+        342
+      ],
+      "color": "#FFDE84"
+    },
+    {
+      "page": 1,
+      "point": [
+        124,
+        331
+      ],
+      "color": "#18384D"
+    },
+    {
+      "page": 1,
+      "point": [
+        480,
+        342
+      ],
+      "color": "#18384D"
+    },
+    {
+      "page": 1,
+      "point": [
+        233,
+        252
+      ],
+      "color": "#102638"
+    }
+  ]
+}

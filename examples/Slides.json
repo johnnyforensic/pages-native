@@ -1,0 +1,58 @@
+{
+  "sections": [
+    {
+      "blocks": [
+        {
+          "text": "Light along the path",
+          "style": "Title"
+        },
+        {
+          "text": "Open this pair of illustrations in Pages to compare the two backgrounds.",
+          "style": "Read"
+        },
+        {
+          "gallery": [
+            {
+              "asset": "dawn",
+              "caption": "Dawn. Sunlight catches the wing tips.",
+              "alt": "The same green moth against a bright peach sky."
+            },
+            {
+              "asset": "dusk",
+              "caption": "Dusk. A luna moth spreads its wings.",
+              "alt": "A green luna moth against a deep blue sky."
+            }
+          ],
+          "width": 450,
+          "height": 270,
+          "captions": "shared",
+          "shared": "One set of wings, two skies."
+        },
+        {
+          "style": "Head",
+          "text": "A second look"
+        },
+        {
+          "text": "Follow the edge of each wing, from its pointed tip to the long tail.",
+          "style": "Read"
+        }
+      ]
+    }
+  ],
+  "styles": {
+    "Read": {
+      "font": "Georgia",
+      "size": 13,
+      "color": "#233C47",
+      "space_after": 12
+    },
+    "Head": {
+      "font": "Avenir Next",
+      "size": 24,
+      "bold": true,
+      "color": "#154E55",
+      "space_before": 16,
+      "space_after": 5
+    }
+  }
+}

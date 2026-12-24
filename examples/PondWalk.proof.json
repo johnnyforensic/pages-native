@@ -1,0 +1,32 @@
+{
+  "pages": 3,
+  "markers": [
+    {
+      "page": 1,
+      "font": "Georgia",
+      "size": 30,
+      "color": "#153C40",
+      "text": "A walk at sunset"
+    },
+    {
+      "page": 2,
+      "font": "Georgia",
+      "size": 30,
+      "color": "#153C40",
+      "text": "At the edge"
+    },
+    {
+      "page": 3,
+      "font": "Georgia",
+      "size": 30,
+      "color": "#153C40",
+      "text": "By the pond"
+    }
+  ],
+  "destinations": [
+    {
+      "page": 1,
+      "to": 3
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "mode": "layout",
+  "sections": [
+    {
+      "name": "Moonlight",
+      "background": "#F7F4EC"
+    }
+  ],
+  "styles": {
+    "Kicker": {
+      "font": "Avenir Next",
+      "size": 10,
+      "bold": true,
+      "color": "#006863"
+    },
+    "Title2": {
+      "font": "Georgia",
+      "size": 39,
+      "color": "#122F3F"
+    },
+    "Lead": {
+      "font": "Avenir Next",
+      "size": 14,
+      "color": "#2A4353"
+    },
+    "Sub": {
+      "font": "Georgia",
+      "size": 20,
+      "color": "#154E55"
+    },
+    "Body2": {
+      "font": "Avenir Next",
+      "size": 12,
+      "color": "#233C47"
+    },
+    "Credit": {
+      "font": "Georgia",
+      "size": 11,
+      "italic": true,
+      "color": "#3C5A67"
+    }
+  },
+  "objects": [
+    {
+      "kind": "textbox",
+      "box": [
+        44,
+        34,
+        520,
+        24
+      ],
+      "style": "Kicker",
+      "text": "MOON JOURNAL       /       MOTION STUDY  01"
+    },
+    {
+      "kind": "rectangle",
+      "box": [
+        48,
+        64,
+        516,
+        1
+      ],
+      "fill": "#16706D"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        42,
+        74,
+        520,
+        64
+      ],
+      "style": "Title2",
+      "text": "The moving edge"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        44,
+        134,
+        524,
+        55
+      ],
+      "style": "Lead",
+      "text": "A month of changing light in four seconds. Watch the boundary between day and night cross the face of the Moon."
+    },
+    {
+      "kind": "movie",
+      "box": [
+        48,
+        200,
+        516,
+        290.25
+      ],
+      "asset": "motion",
+      "alt": "A shaded lunar disk moves from a crescent to full and back against a starry sky.",
+      "playback": {
+        "volume": 0,
+        "poster": 2.5,
+        "repeat": "loop"
+      }
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        44,
+        497,
+        522,
+        34
+      ],
+      "style": "Credit",
+      "text": "The terminator is the line between the sunlit side and the dark side."
+    },
+    {
+      "kind": "rectangle",
+      "box": [
+        48,
+        542,
+        516,
+        1
+      ],
+      "fill": "#90AFA9"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        44,
+        555,
+        266,
+        40
+      ],
+      "style": "Sub",
+      "text": "Look twice"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        44,
+        595,
+        266,
+        106
+      ],
+      "style": "Body2",
+      "text": "On the first pass, follow the curved edge. On the next, watch the speckled surface. The light moves across the same features."
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        326,
+        555,
+        235,
+        40
+      ],
+      "style": "Sub",
+      "text": "Listen for the fade"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        326,
+        595,
+        232,
+        96
+      ],
+      "style": "Body2",
+      "text": "The chime lasts about as long as one cycle. Play it separately to hear the three tones fade."
+    },
+    {
+      "kind": "audio",
+      "point": [
+        360,
+        695
+      ],
+      "asset": "bell",
+      "alt": "Three tones ring together and fade over four seconds.",
+      "playback": {
+        "volume": 0.25
+      }
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        44,
+        727,
+        522,
+        29
+      ],
+      "style": "Kicker",
+      "text": "OPEN IN PAGES TO PLAY THE MOVIE OR THE CHIME."
+    }
+  ]
+}

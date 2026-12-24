@@ -1,0 +1,520 @@
+{
+  "pages": 2,
+  "frames": true,
+  "markers": [
+    {
+      "text": "Through a window",
+      "page": 1
+    },
+    {
+      "text": "Shape studies",
+      "page": 2
+    },
+    {
+      "page": 1,
+      "text": "Rectangle",
+      "region": [
+        46,
+        269,
+        160,
+        27
+      ]
+    },
+    {
+      "page": 1,
+      "text": "Rounded rectangle",
+      "region": [
+        226,
+        269,
+        160,
+        27
+      ]
+    },
+    {
+      "page": 1,
+      "text": "Oval",
+      "region": [
+        406,
+        269,
+        160,
+        27
+      ]
+    },
+    {
+      "page": 1,
+      "text": "Triangle",
+      "region": [
+        46,
+        415,
+        160,
+        27
+      ]
+    },
+    {
+      "page": 1,
+      "text": "Right triangle",
+      "region": [
+        226,
+        415,
+        160,
+        27
+      ]
+    },
+    {
+      "page": 1,
+      "text": "Diamond",
+      "region": [
+        406,
+        415,
+        160,
+        27
+      ]
+    },
+    {
+      "page": 1,
+      "text": "Arrow",
+      "region": [
+        46,
+        561,
+        160,
+        27
+      ]
+    },
+    {
+      "page": 1,
+      "text": "Double arrow",
+      "region": [
+        226,
+        561,
+        160,
+        27
+      ]
+    },
+    {
+      "page": 1,
+      "text": "Star",
+      "region": [
+        406,
+        561,
+        160,
+        27
+      ]
+    },
+    {
+      "page": 1,
+      "text": "Quote bubble",
+      "region": [
+        46,
+        707,
+        160,
+        27
+      ]
+    },
+    {
+      "page": 1,
+      "text": "Callout",
+      "region": [
+        226,
+        707,
+        160,
+        27
+      ]
+    },
+    {
+      "page": 1,
+      "text": "Polygon",
+      "region": [
+        406,
+        707,
+        160,
+        27
+      ]
+    },
+    {
+      "page": 2,
+      "text": "Rectangle",
+      "region": [
+        46,
+        269,
+        160,
+        27
+      ]
+    },
+    {
+      "page": 2,
+      "text": "Rounded rectangle",
+      "region": [
+        226,
+        269,
+        160,
+        27
+      ]
+    },
+    {
+      "page": 2,
+      "text": "Oval",
+      "region": [
+        406,
+        269,
+        160,
+        27
+      ]
+    },
+    {
+      "page": 2,
+      "text": "Triangle",
+      "region": [
+        46,
+        415,
+        160,
+        27
+      ]
+    },
+    {
+      "page": 2,
+      "text": "Right triangle",
+      "region": [
+        226,
+        415,
+        160,
+        27
+      ]
+    },
+    {
+      "page": 2,
+      "text": "Diamond",
+      "region": [
+        406,
+        415,
+        160,
+        27
+      ]
+    },
+    {
+      "page": 2,
+      "text": "Arrow",
+      "region": [
+        46,
+        561,
+        160,
+        27
+      ]
+    },
+    {
+      "page": 2,
+      "text": "Double arrow",
+      "region": [
+        226,
+        561,
+        160,
+        27
+      ]
+    },
+    {
+      "page": 2,
+      "text": "Star",
+      "region": [
+        406,
+        561,
+        160,
+        27
+      ]
+    },
+    {
+      "page": 2,
+      "text": "Quote bubble",
+      "region": [
+        46,
+        707,
+        160,
+        27
+      ]
+    },
+    {
+      "page": 2,
+      "text": "Callout",
+      "region": [
+        226,
+        707,
+        160,
+        27
+      ]
+    },
+    {
+      "page": 2,
+      "text": "Polygon",
+      "region": [
+        406,
+        707,
+        160,
+        27
+      ]
+    }
+  ],
+  "ink": [
+    {
+      "page": 1,
+      "region": [
+        46,
+        167,
+        160,
+        96
+      ],
+      "minimum": 900,
+      "contrast": 20
+    },
+    {
+      "page": 1,
+      "region": [
+        226,
+        167,
+        160,
+        96
+      ],
+      "minimum": 900,
+      "contrast": 20
+    },
+    {
+      "page": 1,
+      "region": [
+        406,
+        167,
+        160,
+        96
+      ],
+      "minimum": 900,
+      "contrast": 20
+    },
+    {
+      "page": 1,
+      "region": [
+        46,
+        313,
+        160,
+        96
+      ],
+      "minimum": 900,
+      "contrast": 20
+    },
+    {
+      "page": 1,
+      "region": [
+        226,
+        313,
+        160,
+        96
+      ],
+      "minimum": 900,
+      "contrast": 20
+    },
+    {
+      "page": 1,
+      "region": [
+        406,
+        313,
+        160,
+        96
+      ],
+      "minimum": 900,
+      "contrast": 20
+    },
+    {
+      "page": 1,
+      "region": [
+        46,
+        459,
+        160,
+        96
+      ],
+      "minimum": 900,
+      "contrast": 20
+    },
+    {
+      "page": 1,
+      "region": [
+        226,
+        459,
+        160,
+        96
+      ],
+      "minimum": 900,
+      "contrast": 20
+    },
+    {
+      "page": 1,
+      "region": [
+        406,
+        459,
+        160,
+        96
+      ],
+      "minimum": 900,
+      "contrast": 20
+    },
+    {
+      "page": 1,
+      "region": [
+        46,
+        605,
+        160,
+        96
+      ],
+      "minimum": 900,
+      "contrast": 20
+    },
+    {
+      "page": 1,
+      "region": [
+        226,
+        605,
+        160,
+        96
+      ],
+      "minimum": 900,
+      "contrast": 20
+    },
+    {
+      "page": 1,
+      "region": [
+        406,
+        605,
+        160,
+        96
+      ],
+      "minimum": 900,
+      "contrast": 20
+    },
+    {
+      "page": 2,
+      "region": [
+        46,
+        167,
+        160,
+        96
+      ],
+      "minimum": 900,
+      "contrast": 20
+    },
+    {
+      "page": 2,
+      "region": [
+        226,
+        167,
+        160,
+        96
+      ],
+      "minimum": 900,
+      "contrast": 20
+    },
+    {
+      "page": 2,
+      "region": [
+        406,
+        167,
+        160,
+        96
+      ],
+      "minimum": 900,
+      "contrast": 20
+    },
+    {
+      "page": 2,
+      "region": [
+        46,
+        313,
+        160,
+        96
+      ],
+      "minimum": 900,
+      "contrast": 20
+    },
+    {
+      "page": 2,
+      "region": [
+        226,
+        313,
+        160,
+        96
+      ],
+      "minimum": 900,
+      "contrast": 20
+    },
+    {
+      "page": 2,
+      "region": [
+        406,
+        313,
+        160,
+        96
+      ],
+      "minimum": 900,
+      "contrast": 20
+    },
+    {
+      "page": 2,
+      "region": [
+        46,
+        459,
+        160,
+        96
+      ],
+      "minimum": 900,
+      "contrast": 20
+    },
+    {
+      "page": 2,
+      "region": [
+        226,
+        459,
+        160,
+        96
+      ],
+      "minimum": 900,
+      "contrast": 20
+    },
+    {
+      "page": 2,
+      "region": [
+        406,
+        459,
+        160,
+        96
+      ],
+      "minimum": 900,
+      "contrast": 20
+    },
+    {
+      "page": 2,
+      "region": [
+        46,
+        605,
+        160,
+        96
+      ],
+      "minimum": 900,
+      "contrast": 20
+    },
+    {
+      "page": 2,
+      "region": [
+        226,
+        605,
+        160,
+        96
+      ],
+      "minimum": 900,
+      "contrast": 20
+    },
+    {
+      "page": 2,
+      "region": [
+        406,
+        605,
+        160,
+        96
+      ],
+      "minimum": 900,
+      "contrast": 20
+    }
+  ]
+}

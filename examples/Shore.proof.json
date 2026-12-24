@@ -1,0 +1,171 @@
+{
+  "pages": 2,
+  "frames": true,
+  "markers": [
+    {
+      "page": 1,
+      "text": "The line the sea",
+      "region": [
+        60,
+        77,
+        292,
+        44
+      ],
+      "align": "left",
+      "font": "Georgia",
+      "size": 32
+    },
+    {
+      "page": 1,
+      "text": "leaves behind",
+      "region": [
+        60,
+        115,
+        292,
+        45
+      ],
+      "align": "left",
+      "font": "Georgia",
+      "size": 32
+    },
+    {
+      "page": 1,
+      "text": "IN YOUR POCKET",
+      "region": [
+        388,
+        78,
+        164,
+        25
+      ],
+      "align": "left"
+    },
+    {
+      "page": 1,
+      "text": "WHERE TO LOOK",
+      "region": [
+        388,
+        223,
+        164,
+        23
+      ],
+      "align": "left"
+    },
+    {
+      "page": 1,
+      "text": "found it.",
+      "region": [
+        388,
+        632,
+        164,
+        35
+      ],
+      "align": "left"
+    },
+    {
+      "page": 2,
+      "text": "Reading the drift",
+      "region": [
+        60,
+        77,
+        492,
+        45
+      ],
+      "align": "left",
+      "font": "Georgia",
+      "size": 32
+    },
+    {
+      "page": 2,
+      "text": "Dune path",
+      "region": [
+        60,
+        286,
+        155,
+        31
+      ],
+      "align": "left"
+    },
+    {
+      "page": 2,
+      "text": "31.5",
+      "region": [
+        277,
+        286,
+        42,
+        31
+      ]
+    },
+    {
+      "page": 2,
+      "text": "Exposed point",
+      "region": [
+        60,
+        373,
+        163,
+        32
+      ],
+      "align": "left"
+    },
+    {
+      "page": 2,
+      "text": "TRY IT AGAIN",
+      "region": [
+        60,
+        500,
+        155,
+        25
+      ],
+      "align": "left"
+    },
+    {
+      "page": 2,
+      "text": "toward the water.",
+      "region": [
+        206,
+        594,
+        195,
+        35
+      ]
+    }
+  ],
+  "pixels": [
+    {
+      "page": 1,
+      "point": [
+        18,
+        198
+      ],
+      "color": "#FBFAF4"
+    },
+    {
+      "page": 2,
+      "point": [
+        209,
+        259
+      ],
+      "color": "#0D625D"
+    }
+  ],
+  "ink": [
+    {
+      "page": 1,
+      "region": [
+        389,
+        217,
+        163,
+        5
+      ],
+      "minimum": 80
+    },
+    {
+      "page": 2,
+      "region": [
+        67,
+        426,
+        7,
+        54
+      ],
+      "minimum": 73
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "pages": 1,
+  "markers": [
+    {
+      "text": "A week at the market",
+      "page": 1
+    },
+    {
+      "text": "Count the number of trays",
+      "page": 1
+    },
+    {
+      "text": "Field notes, week 18",
+      "page": 1
+    }
+  ],
+  "tables": [
+    {
+      "object": 1734844,
+      "page": 1,
+      "origin": [
+        72,
+        172
+      ]
+    }
+  ]
+}

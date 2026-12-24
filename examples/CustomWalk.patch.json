@@ -1,0 +1,23 @@
+{
+  "source_sha256": "5e0a16f27e97b4d4ff4eea2f8a19a668f5f1fd1be8c9d23fddd29cddbb115068",
+  "operations": [
+    {
+      "op": "page_size",
+      "from": {
+        "paper": "Trade Paperback",
+        "orientation": "portrait",
+        "size": [
+          396,
+          612
+        ]
+      },
+      "to": {
+        "paper": [
+          432,
+          612
+        ],
+        "orientation": "landscape"
+      }
+    }
+  ]
+}

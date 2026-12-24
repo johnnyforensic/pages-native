@@ -1,0 +1,37 @@
+{
+  "pages": 3,
+  "contents": true,
+  "markers": [
+    {
+      "page": 1,
+      "text": "First light",
+      "font": "AvenirNext-Bold",
+      "color": "#285574",
+      "size": 16
+    },
+    {
+      "text": "A second count",
+      "page": 1
+    },
+    {
+      "page": 1,
+      "text": "Nightfall",
+      "color": "#285574",
+      "size": 16
+    }
+  ],
+  "destinations": [
+    {
+      "page": 1,
+      "to": 2
+    },
+    {
+      "page": 1,
+      "to": 2
+    },
+    {
+      "page": 1,
+      "to": 3
+    }
+  ]
+}

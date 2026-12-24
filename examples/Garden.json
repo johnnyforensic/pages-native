@@ -1,0 +1,503 @@
+{
+  "mode": "flow",
+  "paper": "Letter",
+  "orientation": "portrait",
+  "styles": {
+    "Folio": {
+      "font": "Avenir Next",
+      "size": 9,
+      "color": "#006D68",
+      "bold": true,
+      "base": "Header & Footer"
+    },
+    "Page count": {
+      "font": "Avenir Next",
+      "size": 9,
+      "color": "#12333F",
+      "base": "Header & Footer"
+    },
+    "Act": {
+      "font": "Avenir Next",
+      "size": 10,
+      "color": "#AD4A29",
+      "bold": true,
+      "space_after": 6,
+      "keep_with_next": true
+    },
+    "Cover line": {
+      "font": "Georgia",
+      "size": 42,
+      "color": "#12333F",
+      "space_after": 7,
+      "keep_with_next": true
+    },
+    "Lede": {
+      "font": "Georgia",
+      "size": 15,
+      "color": "#12333F",
+      "italic": true,
+      "space_after": 14
+    },
+    "Main": {
+      "font": "Georgia",
+      "size": 12,
+      "color": "#12333F",
+      "space_after": 9
+    },
+    "After art": {
+      "font": "Avenir Next",
+      "size": 15,
+      "color": "#006D68",
+      "bold": true,
+      "space_before": 14,
+      "space_after": 5,
+      "keep_with_next": true
+    },
+    "Chapter": {
+      "font": "Georgia",
+      "size": 32,
+      "color": "#12333F",
+      "space_after": 10,
+      "keep_with_next": true
+    },
+    "List item": {
+      "font": "Avenir Next",
+      "size": 13,
+      "color": "#12333F",
+      "space_after": 8
+    },
+    "Column label": {
+      "font": "Avenir Next",
+      "size": 11,
+      "color": "#FFFCEE",
+      "bold": true,
+      "align": "center"
+    },
+    "Row label": {
+      "font": "Avenir Next",
+      "size": 11,
+      "color": "#006D68",
+      "bold": true
+    },
+    "Data point": {
+      "font": "Avenir Next",
+      "size": 11,
+      "color": "#12333F",
+      "align": "center"
+    },
+    "Table line": {
+      "font": "Avenir Next",
+      "size": 11,
+      "color": "#12333F",
+      "space_before": 6,
+      "space_after": 6
+    },
+    "Stripe": {
+      "font": "Avenir Next",
+      "size": 12,
+      "color": "#12333F",
+      "fill": "#DDF1E6",
+      "bold": true,
+      "space_before": 9,
+      "space_after": 12
+    },
+    "Small field": {
+      "font": "Georgia",
+      "size": 12.5,
+      "color": "#12333F",
+      "space_after": 13
+    },
+    "Small heading": {
+      "font": "Georgia",
+      "size": 25,
+      "color": "#006D68",
+      "space_after": 14,
+      "keep_with_next": true
+    },
+    "Sign": {
+      "font": "Avenir Next",
+      "size": 10,
+      "color": "#AD4A29",
+      "bold": true,
+      "space_before": 16,
+      "space_after": 9,
+      "keep_with_next": true
+    },
+    "Tally": {
+      "font": "Georgia",
+      "size": 13,
+      "color": "#12333F",
+      "space_after": 12
+    },
+    "Postscript": {
+      "font": "Georgia",
+      "size": 12,
+      "color": "#12333F",
+      "space_before": 12,
+      "space_after": 9
+    }
+  },
+  "character_styles": {
+    "Observation": {
+      "bold": true,
+      "color": "#006D68"
+    },
+    "Tentative": {
+      "italic": true
+    }
+  },
+  "margins": {
+    "left": 72,
+    "right": 72,
+    "top": 72,
+    "bottom": 72,
+    "header": 29,
+    "footer": 30
+  },
+  "header": {
+    "left": "GARDEN JOURNAL",
+    "right": "SUMMER     /     07",
+    "style": "Folio"
+  },
+  "footer": {
+    "left": "EVENING RECORDS",
+    "right": "{page}   /   {pages}",
+    "style": "Page count"
+  },
+  "sections": [
+    {
+      "name": "Garden study",
+      "blocks": [
+        {
+          "style": "Act",
+          "text": "FIELD STUDY     /     01"
+        },
+        {
+          "style": "Cover line",
+          "text": "The night garden"
+        },
+        {
+          "style": "Lede",
+          "text": "An evening at the white sheet, from the first open flower to the last pale pair of wings."
+        },
+        {
+          "image": "night",
+          "width": 468,
+          "alt": "Green moth with long tails against a moonlit garden.",
+          "caption": "Fig. 1    A pale visitor above the fennel bed."
+        },
+        {
+          "style": "After art",
+          "text": "A landing at dusk"
+        },
+        {
+          "style": "Main",
+          "runs": [
+            "By the time the light reached the lower leaves, we had counted ",
+            {
+              "text": "seven visits",
+              "character_style": "Observation"
+            },
+            ". A small brown moth came back twice. We put a mark beside each landing",
+            {
+              "note": "A visit begins when an insect settles and ends when it leaves the sheet."
+            },
+            "."
+          ]
+        },
+        {
+          "style": "Main",
+          "runs": [
+            "Then a pale shape floated out of the hedge. Its tails drew two wavering lines in the air. We wrote ",
+            {
+              "text": "possible luna",
+              "character_style": "Tentative"
+            },
+            " in the margin and waited for it to settle."
+          ]
+        },
+        {
+          "style": "Act",
+          "text": "FIELD STUDY     /     02",
+          "break_before": "page"
+        },
+        {
+          "style": "Chapter",
+          "text": "A count by lantern light"
+        },
+        {
+          "style": "Tally",
+          "text": "We placed the lantern midway between three beds. One observer counted landings while a second kept time. We switched places after the second count and returned to the mint at the end of the watch."
+        },
+        {
+          "table": [
+            [
+              "Bed",
+              "Visits",
+              "Minutes",
+              "After dark"
+            ],
+            [
+              "Mint",
+              7,
+              10,
+              false
+            ],
+            [
+              "Fennel",
+              11,
+              12.5,
+              true
+            ],
+            [
+              "Sage",
+              4,
+              10,
+              true
+            ],
+            [
+              "Mint",
+              3,
+              5,
+              true
+            ]
+          ],
+          "caption": "Table 1    Four timed watches in one evening.",
+          "row_height": 30,
+          "column_widths": [
+            135,
+            98,
+            100,
+            135
+          ],
+          "style": "Table line",
+          "header_fill": "#006D68",
+          "label_fill": "#DDF1E6",
+          "stripe_fill": "#EDF6F2",
+          "label_style": "Row label",
+          "header_style": "Column label",
+          "cell_style": "Data point"
+        },
+        {
+          "style": "After art",
+          "text": "What the tally leaves out"
+        },
+        {
+          "style": "Tally",
+          "text": "The two mint entries belong to the same patch. Our second watch lasted half as long as the first, and clouds covered the moon. We kept the rows separate."
+        },
+        {
+          "style": "Tally",
+          "text": "At the fennel bed, a single moth made three trips between the same two stems. We counted each return. Eleven visits could easily come from a handful of insects."
+        },
+        {
+          "style": "Stripe",
+          "text": "   For the next watch"
+        },
+        {
+          "style": "List item",
+          "text": "Mark a single stem with cotton thread.",
+          "list": "bullet"
+        },
+        {
+          "style": "List item",
+          "text": "Keep the sheet in the same place for both counts.",
+          "list": "bullet"
+        },
+        {
+          "style": "List item",
+          "text": "Write down the wind direction before changing beds.",
+          "list": "bullet"
+        },
+        {
+          "style": "Postscript",
+          "runs": [
+            "The ",
+            {
+              "text": "field index",
+              "link": "https://example.org/night-garden"
+            },
+            " groups the sketches by time. The last two sketches show how light changed our view of the same pair of wings."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sketch notes",
+      "columns": 2,
+      "gap": 0.065,
+      "blocks": [
+        {
+          "style": "Act",
+          "text": "FIELD STUDY     /     03"
+        },
+        {
+          "style": "Small heading",
+          "text": "A second look"
+        },
+        {
+          "style": "Small field",
+          "text": "At the gate, the pale visitor looked almost white. By the time we reached the sheet, we could see a green wing and a dark edge. The same drawing needed two colors."
+        },
+        {
+          "style": "Sign",
+          "text": "DRAW FROM LIFE"
+        },
+        {
+          "style": "List item",
+          "text": "Start with the outer edge of one wing.",
+          "list": "numbered"
+        },
+        {
+          "style": "List item",
+          "text": "Place the two spots before adding veins.",
+          "list": "numbered"
+        },
+        {
+          "style": "List item",
+          "text": "Leave room for the tails.",
+          "list": "numbered"
+        },
+        {
+          "style": "Small field",
+          "text": "We compared the spots against a folded paper ruler. The gap between them was about the width of a thumb."
+        },
+        {
+          "style": "Sign",
+          "text": "A NOTE IN PENCIL"
+        },
+        {
+          "style": "Small field",
+          "runs": [
+            "The first sketch has one tail shorter than the other. ",
+            {
+              "text": "Foreshortening",
+              "highlight": "#FFE4A9"
+            },
+            " could explain it. The second sketch shows both tails clearly."
+          ]
+        },
+        {
+          "style": "Small field",
+          "text": "We kept both drawings. A small arrow at the top of each page shows where the lantern stood."
+        },
+        {
+          "style": "Act",
+          "text": "FIELD STUDY     /     04",
+          "break_before": "column"
+        },
+        {
+          "style": "Small heading",
+          "text": "The last mark"
+        },
+        {
+          "style": "Small field",
+          "text": "We turned off the lantern. The moth stayed on the cloth. A breeze lifted the bottom edge, and for a moment the entire sheet seemed to breathe."
+        },
+        {
+          "style": "Sign",
+          "text": "RETURN AT DAWN"
+        },
+        {
+          "style": "Small field",
+          "text": "The next morning we found a fine line of pollen along the crease. The drawing had a matching streak across the left wing."
+        },
+        {
+          "style": "Small field",
+          "text": "There was no way to tell which visitor left the pollen. We wrote the observation on a fresh line and put a question mark beside it."
+        },
+        {
+          "style": "Small field",
+          "text": "The mark came away on a slip of dark paper. In daylight it looked as yellow as the fennel."
+        },
+        {
+          "style": "Sign",
+          "text": "HANDOVER"
+        },
+        {
+          "style": "Small field",
+          "runs": [
+            "The final entry reads ",
+            {
+              "text": "leave the cloth folded inward",
+              "character_style": "Tentative"
+            },
+            ". That kept the pollen in place until the afternoon team arrived."
+          ]
+        },
+        {
+          "style": "Small field",
+          "text": "We put the pencil back in the hinge of the notebook and walked home along the dry side of the hedge."
+        }
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "page": 1,
+      "kind": "rectangle",
+      "box": [
+        72,
+        52,
+        468,
+        1
+      ],
+      "fill": "#006D68"
+    },
+    {
+      "page": 1,
+      "kind": "ellipse",
+      "box": [
+        516,
+        76,
+        21,
+        21
+      ],
+      "fill": "#FFB84E"
+    },
+    {
+      "page": 1,
+      "kind": "ellipse",
+      "box": [
+        500,
+        81,
+        10,
+        10
+      ],
+      "fill": "#006D68"
+    },
+    {
+      "page": 2,
+      "kind": "rectangle",
+      "box": [
+        72,
+        52,
+        468,
+        1
+      ],
+      "fill": "#006D68"
+    },
+    {
+      "page": 3,
+      "kind": "rectangle",
+      "box": [
+        72,
+        52,
+        468,
+        1
+      ],
+      "fill": "#006D68"
+    },
+    {
+      "page": 3,
+      "kind": "rectangle",
+      "box": [
+        305.5,
+        75,
+        1,
+        535
+      ],
+      "fill": "#C5D7D1"
+    }
+  ]
+}

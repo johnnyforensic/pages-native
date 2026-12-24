@@ -1,0 +1,51 @@
+{
+  "notes": {
+    "placement": "document",
+    "format": "roman",
+    "restart": "continuous",
+    "spacing": 11
+  },
+  "sections": [
+    {
+      "blocks": [
+        {
+          "style": "Title",
+          "text": "Counting bats"
+        },
+        {
+          "runs": [
+            "Find an open clearing",
+            {
+              "note": "Avoid places near street lights."
+            },
+            " with a view of the horizon."
+          ]
+        },
+        {
+          "runs": [
+            "Begin at dusk.",
+            {
+              "note": "Note the time of the last sunset."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "style": "Heading",
+          "text": "Recording results"
+        },
+        {
+          "runs": [
+            "Count passes rather than individuals.",
+            {
+              "note": "The same bat may pass several times."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

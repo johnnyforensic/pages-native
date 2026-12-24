@@ -1,0 +1,106 @@
+{
+  "pages": 3,
+  "frames": true,
+  "markers": [
+    {
+      "page": 1,
+      "text": "Before moonrise",
+      "region": [
+        54,
+        103,
+        507,
+        64
+      ],
+      "font": "Georgia",
+      "size": 40,
+      "color": "#123F42",
+      "align": "left"
+    },
+    {
+      "page": 2,
+      "text": "The next morning",
+      "region": [
+        54,
+        103,
+        507,
+        64
+      ],
+      "font": "Georgia",
+      "size": 40,
+      "color": "#123F42",
+      "align": "left"
+    },
+    {
+      "page": 3,
+      "text": "Field observation",
+      "region": [
+        54,
+        103,
+        507,
+        64
+      ],
+      "font": "Georgia",
+      "size": 40,
+      "color": "#123F42",
+      "align": "left"
+    }
+  ],
+  "pixels": [
+    {
+      "page": 1,
+      "point": [
+        19,
+        23
+      ],
+      "color": "#E9F2EE"
+    },
+    {
+      "page": 2,
+      "point": [
+        19,
+        23
+      ],
+      "color": "#FFF5E7"
+    },
+    {
+      "page": 3,
+      "point": [
+        19,
+        23
+      ],
+      "color": "#E9F2EE"
+    }
+  ],
+  "ink": [
+    {
+      "page": 1,
+      "region": [
+        54,
+        190,
+        504,
+        302
+      ],
+      "minimum": 85000
+    },
+    {
+      "page": 2,
+      "region": [
+        54,
+        190,
+        504,
+        302
+      ],
+      "minimum": 85000
+    },
+    {
+      "page": 3,
+      "region": [
+        54,
+        190,
+        504,
+        302
+      ],
+      "minimum": 85000
+    }
+  ]
+}

@@ -1,0 +1,1511 @@
+{
+  "mode": "layout",
+  "paper": "Letter",
+  "styles": {
+    "Label line": {
+      "font": "Avenir Next",
+      "size": 10,
+      "color": "#006D68",
+      "bold": true
+    },
+    "Family": {
+      "font": "Avenir Next",
+      "size": 11,
+      "color": "#12333F",
+      "bold": true
+    },
+    "Catalogue": {
+      "font": "Georgia",
+      "size": 29,
+      "color": "#12333F"
+    },
+    "Face 0": {
+      "font": "Arial",
+      "size": 14,
+      "color": "#12333F",
+      "bold": false,
+      "italic": false
+    },
+    "Face 1": {
+      "font": "Arial",
+      "size": 14,
+      "color": "#12333F",
+      "bold": true,
+      "italic": false
+    },
+    "Face 2": {
+      "font": "Arial",
+      "size": 14,
+      "color": "#12333F",
+      "bold": false,
+      "italic": true
+    },
+    "Face 3": {
+      "font": "Arial",
+      "size": 14,
+      "color": "#12333F",
+      "bold": true,
+      "italic": true
+    },
+    "Face 4": {
+      "font": "Avenir Next",
+      "size": 14,
+      "color": "#12333F",
+      "bold": false,
+      "italic": false
+    },
+    "Face 5": {
+      "font": "Avenir Next",
+      "size": 14,
+      "color": "#12333F",
+      "bold": true,
+      "italic": false
+    },
+    "Face 6": {
+      "font": "Avenir Next",
+      "size": 14,
+      "color": "#12333F",
+      "bold": false,
+      "italic": true
+    },
+    "Face 7": {
+      "font": "Avenir Next",
+      "size": 14,
+      "color": "#12333F",
+      "bold": true,
+      "italic": true
+    },
+    "Face 8": {
+      "font": "Baskerville",
+      "size": 14,
+      "color": "#12333F",
+      "bold": false,
+      "italic": false
+    },
+    "Face 9": {
+      "font": "Baskerville",
+      "size": 14,
+      "color": "#12333F",
+      "bold": true,
+      "italic": false
+    },
+    "Face 10": {
+      "font": "Baskerville",
+      "size": 14,
+      "color": "#12333F",
+      "bold": false,
+      "italic": true
+    },
+    "Face 11": {
+      "font": "Baskerville",
+      "size": 14,
+      "color": "#12333F",
+      "bold": true,
+      "italic": true
+    },
+    "Face 12": {
+      "font": "Courier New",
+      "size": 14,
+      "color": "#12333F",
+      "bold": false,
+      "italic": false
+    },
+    "Face 13": {
+      "font": "Courier New",
+      "size": 14,
+      "color": "#12333F",
+      "bold": true,
+      "italic": false
+    },
+    "Face 14": {
+      "font": "Courier New",
+      "size": 14,
+      "color": "#12333F",
+      "bold": false,
+      "italic": true
+    },
+    "Face 15": {
+      "font": "Courier New",
+      "size": 14,
+      "color": "#12333F",
+      "bold": true,
+      "italic": true
+    },
+    "Face 16": {
+      "font": "Georgia",
+      "size": 14,
+      "color": "#12333F",
+      "bold": false,
+      "italic": false
+    },
+    "Face 17": {
+      "font": "Georgia",
+      "size": 14,
+      "color": "#12333F",
+      "bold": true,
+      "italic": false
+    },
+    "Face 18": {
+      "font": "Georgia",
+      "size": 14,
+      "color": "#12333F",
+      "bold": false,
+      "italic": true
+    },
+    "Face 19": {
+      "font": "Georgia",
+      "size": 14,
+      "color": "#12333F",
+      "bold": true,
+      "italic": true
+    },
+    "Face 20": {
+      "font": "Gill Sans",
+      "size": 14,
+      "color": "#12333F",
+      "bold": false,
+      "italic": false
+    },
+    "Face 21": {
+      "font": "Gill Sans",
+      "size": 14,
+      "color": "#12333F",
+      "bold": true,
+      "italic": false
+    },
+    "Face 22": {
+      "font": "Gill Sans",
+      "size": 14,
+      "color": "#12333F",
+      "bold": false,
+      "italic": true
+    },
+    "Face 23": {
+      "font": "Gill Sans",
+      "size": 14,
+      "color": "#12333F",
+      "bold": true,
+      "italic": true
+    },
+    "Face 24": {
+      "font": "Helvetica Neue",
+      "size": 14,
+      "color": "#12333F",
+      "bold": false,
+      "italic": false
+    },
+    "Face 25": {
+      "font": "Helvetica Neue",
+      "size": 14,
+      "color": "#12333F",
+      "bold": true,
+      "italic": false
+    },
+    "Face 26": {
+      "font": "Helvetica Neue",
+      "size": 14,
+      "color": "#12333F",
+      "bold": false,
+      "italic": true
+    },
+    "Face 27": {
+      "font": "Helvetica Neue",
+      "size": 14,
+      "color": "#12333F",
+      "bold": true,
+      "italic": true
+    },
+    "Face 28": {
+      "font": "Iowan Old Style",
+      "size": 14,
+      "color": "#12333F",
+      "bold": false,
+      "italic": false
+    },
+    "Face 29": {
+      "font": "Iowan Old Style",
+      "size": 14,
+      "color": "#12333F",
+      "bold": true,
+      "italic": false
+    },
+    "Face 30": {
+      "font": "Iowan Old Style",
+      "size": 14,
+      "color": "#12333F",
+      "bold": false,
+      "italic": true
+    },
+    "Face 31": {
+      "font": "Iowan Old Style",
+      "size": 14,
+      "color": "#12333F",
+      "bold": true,
+      "italic": true
+    },
+    "Face 32": {
+      "font": "Menlo",
+      "size": 14,
+      "color": "#12333F",
+      "bold": false,
+      "italic": false
+    },
+    "Face 33": {
+      "font": "Menlo",
+      "size": 14,
+      "color": "#12333F",
+      "bold": true,
+      "italic": false
+    },
+    "Face 34": {
+      "font": "Menlo",
+      "size": 14,
+      "color": "#12333F",
+      "bold": false,
+      "italic": true
+    },
+    "Face 35": {
+      "font": "Menlo",
+      "size": 14,
+      "color": "#12333F",
+      "bold": true,
+      "italic": true
+    },
+    "Face 36": {
+      "font": "Optima",
+      "size": 14,
+      "color": "#12333F",
+      "bold": false,
+      "italic": false
+    },
+    "Face 37": {
+      "font": "Optima",
+      "size": 14,
+      "color": "#12333F",
+      "bold": true,
+      "italic": false
+    },
+    "Face 38": {
+      "font": "Optima",
+      "size": 14,
+      "color": "#12333F",
+      "bold": false,
+      "italic": true
+    },
+    "Face 39": {
+      "font": "Optima",
+      "size": 14,
+      "color": "#12333F",
+      "bold": true,
+      "italic": true
+    },
+    "Face 40": {
+      "font": "Palatino",
+      "size": 14,
+      "color": "#12333F",
+      "bold": false,
+      "italic": false
+    },
+    "Face 41": {
+      "font": "Palatino",
+      "size": 14,
+      "color": "#12333F",
+      "bold": true,
+      "italic": false
+    },
+    "Face 42": {
+      "font": "Palatino",
+      "size": 14,
+      "color": "#12333F",
+      "bold": false,
+      "italic": true
+    },
+    "Face 43": {
+      "font": "Palatino",
+      "size": 14,
+      "color": "#12333F",
+      "bold": true,
+      "italic": true
+    },
+    "Face 44": {
+      "font": "Times New Roman",
+      "size": 14,
+      "color": "#12333F",
+      "bold": false,
+      "italic": false
+    },
+    "Face 45": {
+      "font": "Times New Roman",
+      "size": 14,
+      "color": "#12333F",
+      "bold": true,
+      "italic": false
+    },
+    "Face 46": {
+      "font": "Times New Roman",
+      "size": 14,
+      "color": "#12333F",
+      "bold": false,
+      "italic": true
+    },
+    "Face 47": {
+      "font": "Times New Roman",
+      "size": 14,
+      "color": "#12333F",
+      "bold": true,
+      "italic": true
+    },
+    "Face 48": {
+      "font": "Trebuchet MS",
+      "size": 14,
+      "color": "#12333F",
+      "bold": false,
+      "italic": false
+    },
+    "Face 49": {
+      "font": "Trebuchet MS",
+      "size": 14,
+      "color": "#12333F",
+      "bold": true,
+      "italic": false
+    },
+    "Face 50": {
+      "font": "Trebuchet MS",
+      "size": 14,
+      "color": "#12333F",
+      "bold": false,
+      "italic": true
+    },
+    "Face 51": {
+      "font": "Trebuchet MS",
+      "size": 14,
+      "color": "#12333F",
+      "bold": true,
+      "italic": true
+    },
+    "Face 52": {
+      "font": "Verdana",
+      "size": 14,
+      "color": "#12333F",
+      "bold": false,
+      "italic": false
+    },
+    "Face 53": {
+      "font": "Verdana",
+      "size": 14,
+      "color": "#12333F",
+      "bold": true,
+      "italic": false
+    },
+    "Face 54": {
+      "font": "Verdana",
+      "size": 14,
+      "color": "#12333F",
+      "bold": false,
+      "italic": true
+    },
+    "Face 55": {
+      "font": "Verdana",
+      "size": 14,
+      "color": "#12333F",
+      "bold": true,
+      "italic": true
+    }
+  },
+  "sections": [
+    {
+      "name": "Type"
+    }
+  ],
+  "objects": [
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        36,
+        32,
+        531,
+        55
+      ],
+      "style": "Catalogue",
+      "text": "Four faces of each family"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        36,
+        82,
+        525,
+        25
+      ],
+      "style": "Label line",
+      "text": "APPLE PAGES     /     TYPE SPECIMEN     /     FOURTEEN FAMILIES"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        184,
+        119,
+        97,
+        26
+      ],
+      "style": "Label line",
+      "text": "ROMAN"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        283,
+        119,
+        97,
+        26
+      ],
+      "style": "Label line",
+      "text": "BOLD"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        382,
+        119,
+        97,
+        26
+      ],
+      "style": "Label line",
+      "text": "ITALIC"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        481,
+        119,
+        97,
+        26
+      ],
+      "style": "Label line",
+      "text": "BOLD ITALIC"
+    },
+    {
+      "page": 1,
+      "kind": "rectangle",
+      "box": [
+        40,
+        144,
+        532,
+        0.75
+      ],
+      "fill": "#C2D5D1"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        36,
+        151,
+        143,
+        28
+      ],
+      "style": "Family",
+      "text": "Arial"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        184,
+        150,
+        105,
+        32
+      ],
+      "style": "Face 0",
+      "text": "Fern 01"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        283,
+        150,
+        105,
+        32
+      ],
+      "style": "Face 1",
+      "text": "Seed 01"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        382,
+        150,
+        105,
+        32
+      ],
+      "style": "Face 2",
+      "text": "Leaf 01"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        481,
+        150,
+        105,
+        32
+      ],
+      "style": "Face 3",
+      "text": "Vine 01"
+    },
+    {
+      "page": 1,
+      "kind": "rectangle",
+      "box": [
+        40,
+        185,
+        532,
+        0.75
+      ],
+      "fill": "#C2D5D1"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        36,
+        192,
+        143,
+        28
+      ],
+      "style": "Family",
+      "text": "Avenir Next"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        184,
+        191,
+        105,
+        32
+      ],
+      "style": "Face 4",
+      "text": "Fern 02"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        283,
+        191,
+        105,
+        32
+      ],
+      "style": "Face 5",
+      "text": "Seed 02"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        382,
+        191,
+        105,
+        32
+      ],
+      "style": "Face 6",
+      "text": "Leaf 02"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        481,
+        191,
+        105,
+        32
+      ],
+      "style": "Face 7",
+      "text": "Vine 02"
+    },
+    {
+      "page": 1,
+      "kind": "rectangle",
+      "box": [
+        40,
+        226,
+        532,
+        0.75
+      ],
+      "fill": "#C2D5D1"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        36,
+        233,
+        143,
+        28
+      ],
+      "style": "Family",
+      "text": "Baskerville"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        184,
+        232,
+        105,
+        32
+      ],
+      "style": "Face 8",
+      "text": "Fern 03"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        283,
+        232,
+        105,
+        32
+      ],
+      "style": "Face 9",
+      "text": "Seed 03"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        382,
+        232,
+        105,
+        32
+      ],
+      "style": "Face 10",
+      "text": "Leaf 03"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        481,
+        232,
+        105,
+        32
+      ],
+      "style": "Face 11",
+      "text": "Vine 03"
+    },
+    {
+      "page": 1,
+      "kind": "rectangle",
+      "box": [
+        40,
+        267,
+        532,
+        0.75
+      ],
+      "fill": "#C2D5D1"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        36,
+        274,
+        143,
+        28
+      ],
+      "style": "Family",
+      "text": "Courier New"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        184,
+        273,
+        105,
+        32
+      ],
+      "style": "Face 12",
+      "text": "Fern 04"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        283,
+        273,
+        105,
+        32
+      ],
+      "style": "Face 13",
+      "text": "Seed 04"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        382,
+        273,
+        105,
+        32
+      ],
+      "style": "Face 14",
+      "text": "Leaf 04"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        481,
+        273,
+        105,
+        32
+      ],
+      "style": "Face 15",
+      "text": "Vine 04"
+    },
+    {
+      "page": 1,
+      "kind": "rectangle",
+      "box": [
+        40,
+        308,
+        532,
+        0.75
+      ],
+      "fill": "#C2D5D1"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        36,
+        315,
+        143,
+        28
+      ],
+      "style": "Family",
+      "text": "Georgia"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        184,
+        314,
+        105,
+        32
+      ],
+      "style": "Face 16",
+      "text": "Fern 05"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        283,
+        314,
+        105,
+        32
+      ],
+      "style": "Face 17",
+      "text": "Seed 05"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        382,
+        314,
+        105,
+        32
+      ],
+      "style": "Face 18",
+      "text": "Leaf 05"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        481,
+        314,
+        105,
+        32
+      ],
+      "style": "Face 19",
+      "text": "Vine 05"
+    },
+    {
+      "page": 1,
+      "kind": "rectangle",
+      "box": [
+        40,
+        349,
+        532,
+        0.75
+      ],
+      "fill": "#C2D5D1"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        36,
+        356,
+        143,
+        28
+      ],
+      "style": "Family",
+      "text": "Gill Sans"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        184,
+        355,
+        105,
+        32
+      ],
+      "style": "Face 20",
+      "text": "Fern 06"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        283,
+        355,
+        105,
+        32
+      ],
+      "style": "Face 21",
+      "text": "Seed 06"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        382,
+        355,
+        105,
+        32
+      ],
+      "style": "Face 22",
+      "text": "Leaf 06"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        481,
+        355,
+        105,
+        32
+      ],
+      "style": "Face 23",
+      "text": "Vine 06"
+    },
+    {
+      "page": 1,
+      "kind": "rectangle",
+      "box": [
+        40,
+        390,
+        532,
+        0.75
+      ],
+      "fill": "#C2D5D1"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        36,
+        397,
+        143,
+        28
+      ],
+      "style": "Family",
+      "text": "Helvetica Neue"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        184,
+        396,
+        105,
+        32
+      ],
+      "style": "Face 24",
+      "text": "Fern 07"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        283,
+        396,
+        105,
+        32
+      ],
+      "style": "Face 25",
+      "text": "Seed 07"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        382,
+        396,
+        105,
+        32
+      ],
+      "style": "Face 26",
+      "text": "Leaf 07"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        481,
+        396,
+        105,
+        32
+      ],
+      "style": "Face 27",
+      "text": "Vine 07"
+    },
+    {
+      "page": 1,
+      "kind": "rectangle",
+      "box": [
+        40,
+        431,
+        532,
+        0.75
+      ],
+      "fill": "#C2D5D1"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        36,
+        438,
+        143,
+        28
+      ],
+      "style": "Family",
+      "text": "Iowan Old Style"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        184,
+        437,
+        105,
+        32
+      ],
+      "style": "Face 28",
+      "text": "Fern 08"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        283,
+        437,
+        105,
+        32
+      ],
+      "style": "Face 29",
+      "text": "Seed 08"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        382,
+        437,
+        105,
+        32
+      ],
+      "style": "Face 30",
+      "text": "Leaf 08"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        481,
+        437,
+        105,
+        32
+      ],
+      "style": "Face 31",
+      "text": "Vine 08"
+    },
+    {
+      "page": 1,
+      "kind": "rectangle",
+      "box": [
+        40,
+        472,
+        532,
+        0.75
+      ],
+      "fill": "#C2D5D1"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        36,
+        479,
+        143,
+        28
+      ],
+      "style": "Family",
+      "text": "Menlo"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        184,
+        478,
+        105,
+        32
+      ],
+      "style": "Face 32",
+      "text": "Fern 09"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        283,
+        478,
+        105,
+        32
+      ],
+      "style": "Face 33",
+      "text": "Seed 09"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        382,
+        478,
+        105,
+        32
+      ],
+      "style": "Face 34",
+      "text": "Leaf 09"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        481,
+        478,
+        105,
+        32
+      ],
+      "style": "Face 35",
+      "text": "Vine 09"
+    },
+    {
+      "page": 1,
+      "kind": "rectangle",
+      "box": [
+        40,
+        513,
+        532,
+        0.75
+      ],
+      "fill": "#C2D5D1"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        36,
+        520,
+        143,
+        28
+      ],
+      "style": "Family",
+      "text": "Optima"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        184,
+        519,
+        105,
+        32
+      ],
+      "style": "Face 36",
+      "text": "Fern 10"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        283,
+        519,
+        105,
+        32
+      ],
+      "style": "Face 37",
+      "text": "Seed 10"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        382,
+        519,
+        105,
+        32
+      ],
+      "style": "Face 38",
+      "text": "Leaf 10"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        481,
+        519,
+        105,
+        32
+      ],
+      "style": "Face 39",
+      "text": "Vine 10"
+    },
+    {
+      "page": 1,
+      "kind": "rectangle",
+      "box": [
+        40,
+        554,
+        532,
+        0.75
+      ],
+      "fill": "#C2D5D1"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        36,
+        561,
+        143,
+        28
+      ],
+      "style": "Family",
+      "text": "Palatino"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        184,
+        560,
+        105,
+        32
+      ],
+      "style": "Face 40",
+      "text": "Fern 11"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        283,
+        560,
+        105,
+        32
+      ],
+      "style": "Face 41",
+      "text": "Seed 11"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        382,
+        560,
+        105,
+        32
+      ],
+      "style": "Face 42",
+      "text": "Leaf 11"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        481,
+        560,
+        105,
+        32
+      ],
+      "style": "Face 43",
+      "text": "Vine 11"
+    },
+    {
+      "page": 1,
+      "kind": "rectangle",
+      "box": [
+        40,
+        595,
+        532,
+        0.75
+      ],
+      "fill": "#C2D5D1"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        36,
+        602,
+        143,
+        28
+      ],
+      "style": "Family",
+      "text": "Times New Roman"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        184,
+        601,
+        105,
+        32
+      ],
+      "style": "Face 44",
+      "text": "Fern 12"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        283,
+        601,
+        105,
+        32
+      ],
+      "style": "Face 45",
+      "text": "Seed 12"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        382,
+        601,
+        105,
+        32
+      ],
+      "style": "Face 46",
+      "text": "Leaf 12"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        481,
+        601,
+        105,
+        32
+      ],
+      "style": "Face 47",
+      "text": "Vine 12"
+    },
+    {
+      "page": 1,
+      "kind": "rectangle",
+      "box": [
+        40,
+        636,
+        532,
+        0.75
+      ],
+      "fill": "#C2D5D1"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        36,
+        643,
+        143,
+        28
+      ],
+      "style": "Family",
+      "text": "Trebuchet MS"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        184,
+        642,
+        105,
+        32
+      ],
+      "style": "Face 48",
+      "text": "Fern 13"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        283,
+        642,
+        105,
+        32
+      ],
+      "style": "Face 49",
+      "text": "Seed 13"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        382,
+        642,
+        105,
+        32
+      ],
+      "style": "Face 50",
+      "text": "Leaf 13"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        481,
+        642,
+        105,
+        32
+      ],
+      "style": "Face 51",
+      "text": "Vine 13"
+    },
+    {
+      "page": 1,
+      "kind": "rectangle",
+      "box": [
+        40,
+        677,
+        532,
+        0.75
+      ],
+      "fill": "#C2D5D1"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        36,
+        684,
+        143,
+        28
+      ],
+      "style": "Family",
+      "text": "Verdana"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        184,
+        683,
+        105,
+        32
+      ],
+      "style": "Face 52",
+      "text": "Fern 14"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        283,
+        683,
+        105,
+        32
+      ],
+      "style": "Face 53",
+      "text": "Seed 14"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        382,
+        683,
+        105,
+        32
+      ],
+      "style": "Face 54",
+      "text": "Leaf 14"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        481,
+        683,
+        105,
+        32
+      ],
+      "style": "Face 55",
+      "text": "Vine 14"
+    },
+    {
+      "page": 1,
+      "kind": "rectangle",
+      "box": [
+        40,
+        723,
+        532,
+        1
+      ],
+      "fill": "#006D68"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        36,
+        730,
+        500,
+        25
+      ],
+      "style": "Label line",
+      "text": "REGULAR, BOLD, ITALIC AND BOLD ITALIC     /     14 PT"
+    }
+  ]
+}

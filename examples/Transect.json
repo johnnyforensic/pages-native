@@ -1,0 +1,262 @@
+{
+  "styles": {
+    "Table title": {
+      "font": "Georgia",
+      "size": 28,
+      "color": "#173A32",
+      "space_after": 13
+    },
+    "Introduction": {
+      "font": "Avenir Next",
+      "size": 12,
+      "color": "#243C36",
+      "line_spacing": 1.2,
+      "space_after": 16
+    },
+    "Heading cell": {
+      "font": "Avenir Next",
+      "size": 12,
+      "color": "#FFFFFF",
+      "bold": true
+    },
+    "Section cell": {
+      "font": "Avenir Next",
+      "size": 12,
+      "color": "#1C594C",
+      "bold": true
+    },
+    "Field cell": {
+      "font": "Avenir Next",
+      "size": 12,
+      "color": "#134B44"
+    }
+  },
+  "sections": [
+    {
+      "blocks": [
+        {
+          "style": "Table title",
+          "text": "Winter transect log"
+        },
+        {
+          "table": [
+            [
+              "Route",
+              "Station",
+              "Birds",
+              "Birds",
+              "Change"
+            ],
+            [
+              "Zone",
+              "Point",
+              "Dawn",
+              "Dusk",
+              "Net"
+            ],
+            [
+              "Elm",
+              "Point 01",
+              16,
+              14,
+              -2
+            ],
+            [
+              "Elm",
+              "Point 02",
+              29,
+              31,
+              2
+            ],
+            [
+              "Elm",
+              "Point 03",
+              15,
+              10,
+              -5
+            ],
+            [
+              "Elm",
+              "Point 04",
+              28,
+              27,
+              -1
+            ],
+            [
+              "Elm",
+              "Point 05",
+              14,
+              17,
+              3
+            ],
+            [
+              "Elm",
+              "Point 06",
+              27,
+              23,
+              -4
+            ],
+            [
+              "Pine",
+              "Point 07",
+              13,
+              13,
+              0
+            ],
+            [
+              "Pine",
+              "Point 08",
+              26,
+              30,
+              4
+            ],
+            [
+              "Pine",
+              "Point 09",
+              12,
+              9,
+              -3
+            ],
+            [
+              "Pine",
+              "Point 10",
+              25,
+              26,
+              1
+            ],
+            [
+              "Pine",
+              "Point 11",
+              11,
+              16,
+              5
+            ],
+            [
+              "Pine",
+              "Point 12",
+              24,
+              22,
+              -2
+            ],
+            [
+              "Birch",
+              "Point 13",
+              10,
+              12,
+              2
+            ],
+            [
+              "Birch",
+              "Point 14",
+              23,
+              18,
+              -5
+            ],
+            [
+              "Birch",
+              "Point 15",
+              9,
+              8,
+              -1
+            ],
+            [
+              "Birch",
+              "Point 16",
+              22,
+              25,
+              3
+            ],
+            [
+              "Birch",
+              "Point 17",
+              8,
+              4,
+              -4
+            ],
+            [
+              "Birch",
+              "Point 18",
+              21,
+              21,
+              0
+            ],
+            [
+              "Oak",
+              "Point 19",
+              7,
+              11,
+              4
+            ],
+            [
+              "Oak",
+              "Point 20",
+              20,
+              17,
+              -3
+            ],
+            [
+              "Oak",
+              "Point 21",
+              6,
+              7,
+              1
+            ],
+            [
+              "Oak",
+              "Point 22",
+              19,
+              24,
+              5
+            ],
+            [
+              "Oak",
+              "Point 23",
+              5,
+              3,
+              -2
+            ],
+            [
+              "Oak",
+              "Point 24",
+              18,
+              20,
+              2
+            ],
+            [
+              "All sites",
+              "Count",
+              408,
+              408,
+              0
+            ]
+          ],
+          "column_widths": [
+            96,
+            93,
+            90,
+            89,
+            90
+          ],
+          "row_height": 32,
+          "header_fill": "#095047",
+          "label_fill": "#DCF1E9",
+          "stripe_fill": "#EEF4E1",
+          "header_rows": 2,
+          "header_columns": 2,
+          "footer_rows": 1,
+          "repeat_headers": true,
+          "header_style": "Heading cell",
+          "label_style": "Section cell",
+          "cell_style": "Field cell",
+          "footer_style": "Heading cell",
+          "footer_fill": "#166355",
+          "split": true
+        },
+        {
+          "text": "Bigger counts at dusk may reflect movement between feeding sites.",
+          "style": "Introduction"
+        }
+      ]
+    }
+  ]
+}

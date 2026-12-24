@@ -1,0 +1,169 @@
+{
+  "mode": "layout",
+  "orientation": "landscape",
+  "paper": "Letter",
+  "sections": [
+    {
+      "name": "Field notes"
+    }
+  ],
+  "styles": {
+    "Caption edge": {
+      "font": "Avenir Next",
+      "bold": true,
+      "size": 11,
+      "color": "#006D68"
+    },
+    "Chart heading": {
+      "font": "Georgia",
+      "size": 29,
+      "color": "#12333F"
+    },
+    "Chart deck": {
+      "font": "Avenir Next",
+      "size": 13,
+      "color": "#12333F"
+    },
+    "Chart note": {
+      "font": "Avenir Next",
+      "size": 11,
+      "color": "#4C616B"
+    }
+  },
+  "objects": [
+    {
+      "kind": "textbox",
+      "box": [
+        48,
+        30,
+        700,
+        26
+      ],
+      "text": "POLLINATOR WATCH     /     EVENING COUNTS",
+      "style": "Caption edge"
+    },
+    {
+      "kind": "rectangle",
+      "box": [
+        52,
+        60,
+        688,
+        1
+      ],
+      "fill": "#006D68"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        48,
+        72,
+        688,
+        50
+      ],
+      "style": "Chart heading",
+      "text": "Fennel and thyme drew 66% of visits"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        48,
+        118,
+        690,
+        30
+      ],
+      "style": "Chart deck",
+      "text": "Of 76 visits recorded in half an hour, 28 were to fennel and 22 to thyme."
+    },
+    {
+      "kind": "chart",
+      "type": "pie",
+      "box": [
+        253,
+        187,
+        286,
+        286
+      ],
+      "grid": {
+        "rows": [
+          "Mint",
+          "Fennel",
+          "Sage",
+          "Thyme"
+        ],
+        "columns": [
+          "Evening visits"
+        ],
+        "values": [
+          [
+            16
+          ],
+          [
+            28
+          ],
+          [
+            10
+          ],
+          [
+            22
+          ]
+        ]
+      },
+      "alt": "Counts from the garden survey",
+      "format": {
+        "show_title": false,
+        "legend": false,
+        "rotation": 24,
+        "leader_type": "angled",
+        "segments": {
+          "all": {
+            "distance": 118,
+            "names": true,
+            "decimals": 1,
+            "leader": {
+              "visible": true,
+              "color": "#38575A",
+              "width": 1,
+              "right_end": "filled_circle"
+            },
+            "separation": 6,
+            "border": {
+              "visible": true,
+              "width": 1,
+              "color": "#FFFFFF"
+            }
+          }
+        },
+        "text": {
+          "face": "AvenirNext-DemiBold",
+          "sizes": {
+            "12": 13.3,
+            "30": 23,
+            "32": 24
+          }
+        },
+        "color_set": "Blue Green"
+      }
+    },
+    {
+      "kind": "rectangle",
+      "box": [
+        52,
+        534,
+        688,
+        1
+      ],
+      "fill": "#B7D6D2"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        48,
+        545,
+        690,
+        46
+      ],
+      "text": "Percentages beside the wedges are rounded to one decimal place. Counts are illustrative.",
+      "style": "Chart note"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "locale": "ja_JP",
+  "vertical": true,
+  "styles": {
+    "TitleJ": {
+      "size": 28,
+      "bold": true,
+      "color": "#12473E",
+      "space_after": 17
+    },
+    "Poem": {
+      "size": 18,
+      "space_after": 12
+    }
+  },
+  "sections": [
+    {
+      "background": "#FFFDF5",
+      "blocks": [
+        {
+          "style": "TitleJ",
+          "text": "月の光"
+        },
+        {
+          "style": "Poem",
+          "runs": [
+            {
+              "text": "小川",
+              "ruby": "おがわ"
+            },
+            "の水に"
+          ]
+        },
+        {
+          "style": "Poem",
+          "runs": [
+            {
+              "text": "星",
+              "ruby": "ほし"
+            },
+            "が映る。"
+          ]
+        },
+        {
+          "style": "Poem",
+          "text": "静かな秋の夜。"
+        }
+      ]
+    }
+  ]
+}

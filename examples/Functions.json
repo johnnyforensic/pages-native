@@ -1,0 +1,76 @@
+{
+  "orientation": "landscape",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "style": "Title",
+          "text": "Garden observations"
+        },
+        {
+          "table": [
+            [
+              "Bed",
+              "Count",
+              "Hours",
+              "High",
+              "Low",
+              "Items",
+              "Area"
+            ],
+            [
+              "Fennel",
+              3,
+              6,
+              3,
+              3,
+              3,
+              3
+            ],
+            [
+              "Mint",
+              5,
+              12,
+              5,
+              5,
+              5,
+              5
+            ],
+            [
+              "Sage",
+              7,
+              18,
+              7,
+              7,
+              7,
+              7
+            ],
+            [
+              "Totals",
+              {
+                "formula": "SUM(B2:B4)"
+              },
+              {
+                "formula": "AVERAGE(C2:C4)"
+              },
+              {
+                "formula": "MAX(D2:D4)"
+              },
+              {
+                "formula": "MIN(E2:E4)"
+              },
+              {
+                "formula": "COUNT(F2:F4)"
+              },
+              {
+                "formula": "PRODUCT(G2:G4)"
+              }
+            ]
+          ],
+          "row_height": 28,
+          "width": 648
+        }
+      ]
+    }
+  ]
+}

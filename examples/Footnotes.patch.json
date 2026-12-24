@@ -1,0 +1,19 @@
+{
+  "operations": [
+    {
+      "op": "notes",
+      "from": {
+        "placement": "section",
+        "format": "symbol",
+        "restart": "section",
+        "spacing": 11
+      },
+      "to": {
+        "placement": "footnote",
+        "format": "decimal",
+        "restart": "page",
+        "spacing": 10
+      }
+    }
+  ]
+}

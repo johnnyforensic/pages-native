@@ -1,0 +1,41 @@
+{
+  "pages": 1,
+  "markers": [
+    {
+      "text": "GARDEN SURVEY",
+      "page": 1
+    },
+    {
+      "text": "Visits rose at four",
+      "page": 1
+    },
+    {
+      "text": "Sage had the largest",
+      "page": 1
+    },
+    {
+      "text": "30-minute observations",
+      "page": 1
+    },
+    {
+      "text": "Morning",
+      "page": 1
+    },
+    {
+      "text": "Evening",
+      "page": 1
+    }
+  ],
+  "ink": [
+    {
+      "page": 1,
+      "region": [
+        165,
+        200,
+        438,
+        214
+      ],
+      "minimum": 3800
+    }
+  ]
+}

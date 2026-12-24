@@ -1,0 +1,172 @@
+{
+  "paper": "Trade Paperback",
+  "margins": {
+    "left": 42,
+    "right": 42,
+    "top": 72,
+    "bottom": 68,
+    "header": 27,
+    "footer": 29
+  },
+  "header": {
+    "left": "ORCHARD   /   POCKET NOTES",
+    "right": "VOL. 02",
+    "style": "Walk Folios"
+  },
+  "footer": {
+    "left": "NIGHT WALK",
+    "right": "{page}   /   {pages}",
+    "style": "Walk Folios"
+  },
+  "styles": {
+    "Walk Folios": {
+      "font": "Avenir Next",
+      "size": 9,
+      "bold": true,
+      "color": "#1A6057"
+    },
+    "Walk Display": {
+      "font": "Georgia",
+      "size": 30,
+      "color": "#153C40",
+      "space_before": 3,
+      "space_after": 15
+    },
+    "Walk Label": {
+      "font": "Avenir Next",
+      "size": 10,
+      "color": "#AF482A",
+      "space_before": 18,
+      "space_after": 6,
+      "bold": true
+    },
+    "Walk Notes": {
+      "font": "Georgia",
+      "size": 14,
+      "color": "#193A37",
+      "line_spacing": 1.22,
+      "space_after": 10
+    }
+  },
+  "sections": [
+    {
+      "name": "Start",
+      "blocks": [
+        {
+          "style": "Walk Label",
+          "text": "01     /     BEFORE DUSK"
+        },
+        {
+          "style": "Walk Display",
+          "text": "A walk at sunset"
+        },
+        {
+          "style": "Walk Notes",
+          "text": "Start at the small gate where the hedges meet. Let your eyes adjust to the light."
+        },
+        {
+          "style": "Walk Notes",
+          "runs": [
+            "Choose a stopping point. ",
+            {
+              "text": "Read the field note",
+              "jump": "edge"
+            },
+            " before you set off."
+          ]
+        },
+        {
+          "style": "Walk Label",
+          "text": "CONTACT CARD     /     SAMPLE ONLY"
+        },
+        {
+          "style": "Walk Notes",
+          "runs": [
+            {
+              "text": "Email the group",
+              "link": "mailto:field@example.org"
+            }
+          ]
+        },
+        {
+          "style": "Walk Notes",
+          "runs": [
+            {
+              "text": "Call the group",
+              "link": "tel:+12025550123"
+            }
+          ]
+        },
+        {
+          "style": "Walk Notes",
+          "runs": [
+            {
+              "text": "Visit the field guide",
+              "link": "https://example.org/walk"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Edge",
+      "blocks": [
+        {
+          "style": "Walk Label",
+          "text": "02     /     WEST PATH"
+        },
+        {
+          "style": "Walk Display",
+          "runs": [
+            {
+              "text": "At the edge",
+              "bookmark": "edge"
+            }
+          ]
+        },
+        {
+          "style": "Walk Notes",
+          "text": "Pause by the nettles. A hummingbird hawk-moth often works the outer flowers before heading uphill."
+        },
+        {
+          "style": "Walk Label",
+          "text": "OBSERVATION"
+        },
+        {
+          "style": "Walk Notes",
+          "text": "Note the shape of the flower and the angle at which the moth approaches."
+        }
+      ]
+    },
+    {
+      "name": "Pond",
+      "blocks": [
+        {
+          "style": "Walk Label",
+          "text": "03     /     EAST PATH"
+        },
+        {
+          "style": "Walk Display",
+          "runs": [
+            {
+              "text": "By the pond",
+              "bookmark": "pond"
+            }
+          ]
+        },
+        {
+          "style": "Walk Notes",
+          "text": "Follow the dry bank to the willow. Watch for ripples under its lowest branches."
+        },
+        {
+          "style": "Walk Label",
+          "text": "OBSERVATION"
+        },
+        {
+          "style": "Walk Notes",
+          "text": "Count the rings on the water during one minute. Try the same count again after sunset."
+        }
+      ]
+    }
+  ]
+}

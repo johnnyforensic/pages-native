@@ -1,0 +1,240 @@
+{
+  "pages": 1,
+  "frames": true,
+  "markers": [
+    {
+      "text": "Line styles and direction",
+      "page": 1
+    },
+    {
+      "text": "ENDPOINTS",
+      "page": 1
+    },
+    {
+      "text": "STROKES",
+      "page": 1
+    }
+  ],
+  "ink": [
+    {
+      "page": 1,
+      "region": [
+        331,
+        174,
+        29,
+        24
+      ],
+      "minimum": 14
+    },
+    {
+      "page": 1,
+      "region": [
+        582,
+        176,
+        145,
+        20
+      ],
+      "minimum": 85
+    },
+    {
+      "page": 1,
+      "region": [
+        331,
+        208,
+        29,
+        24
+      ],
+      "minimum": 14
+    },
+    {
+      "page": 1,
+      "region": [
+        582,
+        210,
+        145,
+        20
+      ],
+      "minimum": 85
+    },
+    {
+      "page": 1,
+      "region": [
+        331,
+        242,
+        29,
+        24
+      ],
+      "minimum": 14
+    },
+    {
+      "page": 1,
+      "region": [
+        582,
+        244,
+        145,
+        20
+      ],
+      "minimum": 85
+    },
+    {
+      "page": 1,
+      "region": [
+        331,
+        276,
+        29,
+        24
+      ],
+      "minimum": 14
+    },
+    {
+      "page": 1,
+      "region": [
+        582,
+        278,
+        145,
+        20
+      ],
+      "minimum": 85
+    },
+    {
+      "page": 1,
+      "region": [
+        331,
+        310,
+        29,
+        24
+      ],
+      "minimum": 14
+    },
+    {
+      "page": 1,
+      "region": [
+        582,
+        312,
+        145,
+        20
+      ],
+      "minimum": 85
+    },
+    {
+      "page": 1,
+      "region": [
+        331,
+        344,
+        29,
+        24
+      ],
+      "minimum": 14
+    },
+    {
+      "page": 1,
+      "region": [
+        582,
+        346,
+        145,
+        20
+      ],
+      "minimum": 85
+    },
+    {
+      "page": 1,
+      "region": [
+        331,
+        378,
+        29,
+        24
+      ],
+      "minimum": 14
+    },
+    {
+      "page": 1,
+      "region": [
+        582,
+        380,
+        145,
+        20
+      ],
+      "minimum": 85
+    },
+    {
+      "page": 1,
+      "region": [
+        331,
+        412,
+        29,
+        24
+      ],
+      "minimum": 14
+    },
+    {
+      "page": 1,
+      "region": [
+        582,
+        414,
+        145,
+        20
+      ],
+      "minimum": 85
+    },
+    {
+      "page": 1,
+      "region": [
+        331,
+        446,
+        29,
+        24
+      ],
+      "minimum": 14
+    },
+    {
+      "page": 1,
+      "region": [
+        582,
+        448,
+        145,
+        20
+      ],
+      "minimum": 85
+    },
+    {
+      "page": 1,
+      "region": [
+        331,
+        480,
+        29,
+        24
+      ],
+      "minimum": 14
+    },
+    {
+      "page": 1,
+      "region": [
+        582,
+        482,
+        145,
+        20
+      ],
+      "minimum": 85
+    },
+    {
+      "page": 1,
+      "region": [
+        189,
+        525,
+        231,
+        59
+      ],
+      "minimum": 430
+    },
+    {
+      "page": 1,
+      "region": [
+        586,
+        529,
+        162,
+        54
+      ],
+      "minimum": 300
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "mode": "layout",
+  "orientation": "landscape",
+  "paper": "Letter",
+  "sections": [
+    {
+      "name": "Field notes"
+    }
+  ],
+  "styles": {
+    "Caption edge": {
+      "font": "Avenir Next",
+      "bold": true,
+      "size": 11,
+      "color": "#006D68"
+    },
+    "Chart heading": {
+      "font": "Georgia",
+      "size": 29,
+      "color": "#12333F"
+    },
+    "Chart deck": {
+      "font": "Avenir Next",
+      "size": 13,
+      "color": "#12333F"
+    },
+    "Chart note": {
+      "font": "Avenir Next",
+      "size": 11,
+      "color": "#4C616B"
+    }
+  },
+  "chart_palette": [
+    "#006D68",
+    "#B55232",
+    "#E29C3E",
+    "#395B7C",
+    "#68ADA8",
+    "#7B649D"
+  ],
+  "objects": [
+    {
+      "kind": "textbox",
+      "box": [
+        48,
+        30,
+        700,
+        26
+      ],
+      "text": "GARDEN SURVEY     /     PAIRED COUNTS",
+      "style": "Caption edge"
+    },
+    {
+      "kind": "rectangle",
+      "box": [
+        52,
+        60,
+        688,
+        1
+      ],
+      "fill": "#006D68"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        48,
+        72,
+        688,
+        50
+      ],
+      "style": "Chart heading",
+      "text": "Visits rose at four of the five beds"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        48,
+        118,
+        690,
+        30
+      ],
+      "style": "Chart deck",
+      "text": "Sage had the largest increase, from 12 morning visits to 28 in the evening."
+    },
+    {
+      "kind": "chart",
+      "type": "3d-column",
+      "box": [
+        150,
+        194,
+        492,
+        258
+      ],
+      "grid": {
+        "rows": [
+          "Morning",
+          "Evening"
+        ],
+        "columns": [
+          "Mint",
+          "Fennel",
+          "Sage",
+          "Thyme",
+          "Dill"
+        ],
+        "values": [
+          [
+            18,
+            29,
+            12,
+            26,
+            34
+          ],
+          [
+            21,
+            39,
+            28,
+            33,
+            24
+          ]
+        ]
+      },
+      "alt": "Each herb bed except dill recorded more visits in the evening. Fennel led both counts, at 29 and 39.",
+      "format": {
+        "scene": {
+          "depth": 12,
+          "x": 12,
+          "y": -14,
+          "lighting": "Soft Fill"
+        },
+        "column_gap": 20,
+        "group_gap": 75,
+        "shadow": {
+          "mode": "none"
+        },
+        "value_axis": {
+          "maximum": 50,
+          "major_steps": 5,
+          "major_grid": {
+            "width": 0.5,
+            "color": "#BCD5D1"
+          }
+        },
+        "series": {
+          "all": {
+            "labels": {
+              "visible": true,
+              "position": "outside"
+            }
+          }
+        },
+        "text": {
+          "face": "AvenirNext-DemiBold",
+          "sizes": {
+            "10": 11,
+            "12": 12
+          }
+        }
+      }
+    },
+    {
+      "kind": "rectangle",
+      "box": [
+        52,
+        534,
+        688,
+        1
+      ],
+      "fill": "#B7D6D2"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        48,
+        545,
+        690,
+        46
+      ],
+      "text": "Each group compares two 30-minute observations at the same bed. These counts are illustrative.",
+      "style": "Chart note"
+    }
+  ]
+}

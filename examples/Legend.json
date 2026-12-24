@@ -1,0 +1,209 @@
+{
+  "margins": {
+    "left": 60,
+    "right": 60,
+    "top": 76,
+    "bottom": 67
+  },
+  "header": {
+    "left": "NIGHT WATCH",
+    "right": "OBSERVATION    /    01",
+    "style": "Folio"
+  },
+  "footer": {
+    "left": "A FIELD NOTE",
+    "right": "{page}   /   {pages}",
+    "style": "Folio"
+  },
+  "styles": {
+    "Folio": {
+      "base": "Header & Footer",
+      "font": "Avenir Next",
+      "bold": true,
+      "size": 9.5,
+      "color": "#007265"
+    },
+    "Cover": {
+      "font": "Georgia",
+      "size": 40,
+      "color": "#183548",
+      "space_after": 12
+    },
+    "Lede": {
+      "font": "Georgia",
+      "size": 17,
+      "color": "#176056",
+      "italic": true,
+      "space_after": 23
+    },
+    "Walk": {
+      "font": "Georgia",
+      "size": 13,
+      "color": "#223B43",
+      "space_after": 15,
+      "line_spacing": 1.22
+    },
+    "Spot": {
+      "font": "Georgia",
+      "size": 23,
+      "space_after": 10,
+      "space_before": 15,
+      "color": "#00564E"
+    },
+    "Mark": {
+      "font": "Avenir Next",
+      "size": 12,
+      "space_after": 11,
+      "color": "#314549",
+      "tabs": [
+        {
+          "at": 22
+        },
+        {
+          "at": 96
+        }
+      ]
+    },
+    "Foot": {
+      "font": "Avenir Next",
+      "size": 12,
+      "bold": true,
+      "color": "#183548",
+      "space_before": 28,
+      "border": {
+        "sides": [
+          "top"
+        ],
+        "color": "#87A99A",
+        "width": 0.8,
+        "pattern": "square",
+        "offset": 9
+      },
+      "space_after": 6
+    }
+  },
+  "sections": [
+    {
+      "background": "#FBF9F2",
+      "blocks": [
+        {
+          "style": "Cover",
+          "text": "The shape of a moth"
+        },
+        {
+          "style": "Lede",
+          "text": "A pale green moth has settled on the porch rail. How much can you see without disturbing it?"
+        },
+        {
+          "style": "Walk",
+          "runs": [
+            {
+              "anchor": {
+                "kind": "image",
+                "asset": "moth",
+                "size": [
+                  240,
+                  144
+                ],
+                "offset": [
+                  252,
+                  1
+                ],
+                "alt": "Luna moth with four eyespots and two long tails.",
+                "wrap": {
+                  "mode": "around",
+                  "fit": "rectangle",
+                  "spacing": 17
+                }
+              }
+            },
+            "I notice the tails first. The tips curve away from each other. The wings rest flat against the rail."
+          ]
+        },
+        {
+          "style": "Walk",
+          "text": "Four dark rings interrupt the green. Each has a pale center. I can see all four from above. When I crouch beside the rail, the nearest wing hides two of them."
+        },
+        {
+          "style": "Walk",
+          "text": "I draw the outline first, then mark the edge of the rail. Later I can use that line to remember how far the tails hung over the side."
+        },
+        {
+          "style": "Spot",
+          "text": "A key for the sketch"
+        },
+        {
+          "style": "Mark",
+          "runs": [
+            {
+              "inline": {
+                "kind": "ellipse",
+                "size": [
+                  11,
+                  11
+                ],
+                "fill": "#147568",
+                "alt": "Green circle"
+              }
+            },
+            {
+              "text": "\tOutline",
+              "bold": true
+            },
+            "\tTrace each wing from its base to its tip."
+          ]
+        },
+        {
+          "style": "Mark",
+          "runs": [
+            {
+              "inline": {
+                "kind": "diamond",
+                "size": [
+                  11,
+                  11
+                ],
+                "fill": "#AC4E2F",
+                "alt": "Copper diamond"
+              }
+            },
+            {
+              "text": "\tDetail",
+              "bold": true
+            },
+            "\tAdd the eyespots and the pattern along the outer edge."
+          ]
+        },
+        {
+          "style": "Mark",
+          "runs": [
+            {
+              "inline": {
+                "kind": "rectangle",
+                "size": [
+                  11,
+                  11
+                ],
+                "fill": "#1A3E53",
+                "alt": "Blue square"
+              }
+            },
+            {
+              "text": "\tScale",
+              "bold": true
+            },
+            "\tDraw a familiar part of the rail beside the moth."
+          ]
+        },
+        {
+          "style": "Foot",
+          "text": "Before you leave"
+        },
+        {
+          "style": "Walk",
+          "text": "Note the time and the direction the moth was facing. By tomorrow, your drawing may be the only record of its visit."
+        }
+      ]
+    }
+  ]
+}

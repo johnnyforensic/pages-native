@@ -1,0 +1,84 @@
+{
+  "pages": 1,
+  "frames": true,
+  "markers": [
+    {
+      "text": "A year in the garden",
+      "page": 1
+    },
+    {
+      "text": "Seedling",
+      "page": 1
+    },
+    {
+      "text": "Fruit",
+      "page": 1
+    },
+    {
+      "text": "AFTER DISPERSAL",
+      "page": 1
+    }
+  ],
+  "ink": [
+    {
+      "page": 1,
+      "region": [
+        44,
+        328,
+        704,
+        148
+      ],
+      "metric": "swatch",
+      "color": "#9A4723",
+      "maximum": 0
+    },
+    {
+      "page": 1,
+      "region": [
+        101,
+        144,
+        574,
+        104
+      ],
+      "metric": "swatch",
+      "color": "#9A4723",
+      "minimum": 220
+    },
+    {
+      "page": 1,
+      "region": [
+        174,
+        257,
+        64,
+        51
+      ],
+      "metric": "swatch",
+      "color": "#006D68",
+      "minimum": 65
+    },
+    {
+      "page": 1,
+      "region": [
+        364,
+        257,
+        64,
+        51
+      ],
+      "metric": "swatch",
+      "color": "#006D68",
+      "minimum": 65
+    },
+    {
+      "page": 1,
+      "region": [
+        554,
+        257,
+        64,
+        51
+      ],
+      "metric": "swatch",
+      "color": "#006D68",
+      "minimum": 65
+    }
+  ]
+}

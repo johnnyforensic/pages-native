@@ -1,0 +1,301 @@
+{
+  "mode": "flow",
+  "paper": "A4",
+  "orientation": "portrait",
+  "margins": {
+    "left": 78,
+    "right": 78,
+    "top": 80,
+    "bottom": 78,
+    "header": 30,
+    "footer": 32
+  },
+  "styles": {
+    "Essay name": {
+      "font": "Georgia",
+      "size": 36,
+      "color": "#12333F",
+      "base": "Title",
+      "space_after": 11,
+      "keep_with_next": true
+    },
+    "Kicker": {
+      "font": "Avenir Next",
+      "size": 10,
+      "color": "#AD4A29",
+      "bold": true,
+      "space_after": 7,
+      "keep_with_next": true
+    },
+    "Introduction": {
+      "font": "Georgia",
+      "size": 16,
+      "color": "#006D68",
+      "italic": true,
+      "space_after": 19,
+      "keep_with_next": true
+    },
+    "Narrative": {
+      "font": "Georgia",
+      "size": 12.5,
+      "color": "#12333F",
+      "space_after": 11,
+      "line_spacing": 1.13
+    },
+    "Waypoint": {
+      "font": "Avenir Next",
+      "size": 16,
+      "color": "#006D68",
+      "bold": true,
+      "base": "Heading",
+      "space_before": 16,
+      "space_after": 6,
+      "keep_with_next": true
+    },
+    "Pull quote": {
+      "font": "Georgia",
+      "size": 16,
+      "color": "#006D68",
+      "italic": true,
+      "space_before": 15,
+      "space_after": 15,
+      "first_indent": 22,
+      "left_indent": 22,
+      "right_indent": 22,
+      "keep_together": true
+    },
+    "Colophon": {
+      "font": "Avenir Next",
+      "size": 10,
+      "color": "#AD4A29",
+      "bold": true,
+      "space_before": 16
+    },
+    "Folio": {
+      "font": "Avenir Next",
+      "size": 9,
+      "color": "#006D68",
+      "bold": true,
+      "base": "Header & Footer"
+    },
+    "Page count": {
+      "font": "Avenir Next",
+      "size": 9,
+      "color": "#12333F",
+      "base": "Header & Footer"
+    }
+  },
+  "header": {
+    "left": "GARDEN JOURNAL",
+    "center": "FIELD ESSAYS",
+    "right": "SUMMER     /     07",
+    "style": "Folio"
+  },
+  "footer": {
+    "left": "EAST HEDGE",
+    "center": "{page}",
+    "right": "A WALK AT DUSK",
+    "style": "Page count"
+  },
+  "sections": [
+    {
+      "name": "The walk",
+      "blocks": [
+        {
+          "style": "Kicker",
+          "text": "FIELD ESSAY     /     05"
+        },
+        {
+          "style": "Essay name",
+          "text": "A different kind of map"
+        },
+        {
+          "style": "Introduction",
+          "text": "Our first map of the garden was accurate to the inch. It still took a stranger forty minutes to find the gate."
+        },
+        {
+          "style": "Narrative",
+          "text": "Ruth arrived with a pencil sketch of the places where the path had lost her. She put it down beside the plan we had drawn for the summer visitors. Hers had a dog asleep in a driveway, a long curve around a puddle and a red line where the smell of bread began. Ours had thirty-seven neat rectangles and a small north arrow."
+        },
+        {
+          "style": "Narrative",
+          "text": "The gate was behind the bakery. We had spent two afternoons measuring flower beds on the far side of it and left the bakery off the map."
+        },
+        {
+          "style": "Waypoint",
+          "text": "Start where the visitor starts"
+        },
+        {
+          "style": "Narrative",
+          "text": "At six the next evening we met Ruth at the bus stop. We each carried a sheet of paper folded into eight panels. The idea was to give every turn a panel of its own. If the way was straight, we would leave some paper blank."
+        },
+        {
+          "style": "Narrative",
+          "runs": [
+            "The first thing Ruth drew was a pair of shoes. ",
+            {
+              "text": "Which way am I facing when I get off the bus?",
+              "italic": true
+            },
+            " The answer depended on which bus she took. We crossed the road, tried the walk from the opposite stop and drew the same corner twice."
+          ]
+        },
+        {
+          "style": "Narrative",
+          "text": "We agreed that both routes should meet under the green clock above the bakery. From there the visitor would be looking down the short lane between two brick walls. On the left, a blue door opened into the kitchen. On the right, an iron gate let you into the garden."
+        },
+        {
+          "style": "Narrative",
+          "text": "That took four panels. We still had the length of the garden to go."
+        },
+        {
+          "style": "Waypoint",
+          "text": "Listen for the turn"
+        },
+        {
+          "style": "Narrative",
+          "text": "At the far end of the lane we could hear water. A little wheel turned in a trough beside the gate and every few seconds a wooden cup tipped out a measure of water. From the bus stop it sounded like a loose board on the bakery steps."
+        },
+        {
+          "style": "Narrative",
+          "runs": [
+            "We walked back until the sound disappeared. On our return we made a pencil mark the instant each of us heard it again",
+            {
+              "note": "We left a minute between walkers so that a paused footstep would give nothing away."
+            },
+            ". The three marks fell within the length of a bicycle. We put a small ear on the map next to the clock."
+          ]
+        },
+        {
+          "style": "Narrative",
+          "text": "By the time we reached the gate again the baker had finished washing his trays. He leaned out of the blue door to see what we were doing. He watched the little wheel turn for a while before he told us that the water went off at eight."
+        },
+        {
+          "style": "Narrative",
+          "text": "The first night watch began at half past eight."
+        },
+        {
+          "style": "Waypoint",
+          "text": "A second pass after sunset"
+        },
+        {
+          "style": "Narrative",
+          "text": "At a quarter past eight we tried the walk again. The dog had gone indoors. A delivery van filled the driveway and someone had put a bin on the pavement. The north arrow on our old plan was beginning to look quite dependable."
+        },
+        {
+          "style": "Narrative",
+          "text": "The clock was still easy to find. A lamp swung above it and lit the white hands. The blue door had turned black, but the baker had left a narrow strip of glass above it uncovered. A row of copper pans shone through the glass."
+        },
+        {
+          "style": "Narrative",
+          "text": "We moved the ear to the daytime side of our folded sheet. On the evening side we drew a clock with a lamp over it, a thin strip of light and a gate with five points along the top. Ruth added a little space between the fourth and fifth points where the iron had bent."
+        },
+        {
+          "style": "Pull quote",
+          "text": "The gap in the ironwork told us where to turn."
+        },
+        {
+          "style": "Narrative",
+          "text": "Inside the gate, our rectangles were almost invisible. The path ran between two rows of beans and a hedge as tall as a bus. The pale undersides of the bean leaves flashed when the wind came through. For thirty yards we could see exactly where to go."
+        },
+        {
+          "style": "Narrative",
+          "text": "Then the hedge ended. A low path branched away to the right, crossed a ditch and led to a small shed. The other path climbed a step and turned left toward the white sheet we used for the moth watch. On paper the two paths looked much the same."
+        },
+        {
+          "style": "Waypoint",
+          "text": "One instruction per fold"
+        },
+        {
+          "style": "Narrative",
+          "text": "We stood at the fork and listened. The ditch was dry. The shed door shut with a soft thud in the breeze, but we were finished with sounds that came and went. The step under our feet felt like a much better landmark."
+        },
+        {
+          "style": "Narrative",
+          "runs": [
+            "Ruth wrote ",
+            {
+              "text": "Take the step up to the left.",
+              "bold": true,
+              "color": "#006D68"
+            },
+            " We drew a short line across the path for its edge. We put the shed beyond the fold, where it would be the first thing you saw if you opened the paper to check a wrong turn."
+          ]
+        },
+        {
+          "style": "Narrative",
+          "text": "At the top of the step we could see the white sheet. Someone had already set out a padded stool and two mugs of tea. A small moth sat on the wooden peg at the top left corner of the cloth. It stayed there through the whole discussion of how to fit eight drawings on six panels."
+        },
+        {
+          "style": "Narrative",
+          "text": "We gave the two bus stops a panel each and drew arrows to a common third panel. The lane took two more, the bean path one and the step the last. That left the back cover for a drawing of the moth and a line for the date."
+        },
+        {
+          "style": "Waypoint",
+          "text": "Put the map in another hand"
+        },
+        {
+          "style": "Narrative",
+          "text": "On Friday we waited by the gate while two new volunteers came down the lane. One had folded the paper inside out so that the night drawings showed. The other had opened it flat to see how long the walk might take."
+        },
+        {
+          "style": "Narrative",
+          "runs": [
+            "Both found the step. Both stopped there to look for the shed",
+            {
+              "note": "From the step, only the roof of the shed shows above the hedge."
+            },
+            ". A drawing meant to help a lost walker had given two careful walkers a reason to doubt themselves."
+          ]
+        },
+        {
+          "style": "Narrative",
+          "text": "We took the shed off the main route and put it under a flap with a single question about crossing a ditch. We made the step a little higher. The next pair walked straight to the sheet and began to count before we had finished our tea."
+        },
+        {
+          "style": "Narrative",
+          "text": "Ruth kept the old plan. It is still the best way to find the third row of sweet peas when someone wants to cut a bunch for the kitchen. In the small white space beside the north arrow she drew a loaf of bread."
+        },
+        {
+          "style": "Colophon",
+          "text": "EAST HEDGE     /     SUMMER NOTEBOOK"
+        }
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "page": 1,
+      "kind": "rectangle",
+      "box": [
+        78,
+        55,
+        439,
+        1
+      ],
+      "fill": "#006D68"
+    },
+    {
+      "page": 1,
+      "kind": "ellipse",
+      "box": [
+        497,
+        81,
+        20,
+        20
+      ],
+      "fill": "#FFB84E"
+    },
+    {
+      "page": 1,
+      "kind": "ellipse",
+      "box": [
+        481,
+        86,
+        10,
+        10
+      ],
+      "fill": "#006D68"
+    }
+  ]
+}

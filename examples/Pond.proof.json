@@ -1,0 +1,107 @@
+{
+  "pages": 1,
+  "markers": [
+    {
+      "text": "The first hour of light",
+      "page": 1
+    },
+    {
+      "page": 1,
+      "text": "13",
+      "font": "AvenirNext-Bold",
+      "size": 13,
+      "align": "center",
+      "region": [
+        282,
+        240,
+        79,
+        35
+      ]
+    },
+    {
+      "page": 1,
+      "text": "22",
+      "font": "AvenirNext-Bold",
+      "size": 13,
+      "align": "center",
+      "region": [
+        282,
+        310,
+        79,
+        35
+      ]
+    },
+    {
+      "page": 1,
+      "text": "76",
+      "region": [
+        282,
+        415,
+        79,
+        35
+      ],
+      "align": "center"
+    }
+  ],
+  "pixels": [
+    {
+      "page": 1,
+      "point": [
+        290,
+        245
+      ],
+      "color": "#F3F7F6"
+    },
+    {
+      "page": 1,
+      "point": [
+        290,
+        282
+      ],
+      "color": "#FFE0AB"
+    },
+    {
+      "page": 1,
+      "point": [
+        470,
+        282
+      ],
+      "color": "#D5E6F1"
+    },
+    {
+      "page": 1,
+      "point": [
+        68,
+        429
+      ],
+      "color": "#B5DBD4"
+    },
+    {
+      "page": 1,
+      "point": [
+        184,
+        429
+      ],
+      "color": "#CBE6DA"
+    },
+    {
+      "page": 1,
+      "point": [
+        311,
+        178
+      ],
+      "color": "#184654"
+    }
+  ],
+  "frames": true,
+  "tables": [
+    {
+      "page": 1,
+      "object": 1734844,
+      "origin": [
+        62,
+        170
+      ]
+    }
+  ]
+}

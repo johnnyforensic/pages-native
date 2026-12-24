@@ -1,0 +1,159 @@
+{
+  "mode": "layout",
+  "sections": [
+    {
+      "name": "Night watch",
+      "background": "#F7F4EC"
+    }
+  ],
+  "styles": {
+    "Kicker": {
+      "font": "Avenir Next",
+      "size": 10,
+      "bold": true,
+      "color": "#006863"
+    },
+    "Title2": {
+      "font": "Georgia",
+      "size": 39,
+      "color": "#122F3F"
+    },
+    "Lead": {
+      "font": "Avenir Next",
+      "size": 14,
+      "color": "#2A4353"
+    },
+    "Sub": {
+      "font": "Georgia",
+      "size": 20,
+      "color": "#154E55"
+    },
+    "Body2": {
+      "font": "Avenir Next",
+      "size": 12,
+      "color": "#233C47"
+    },
+    "Credit": {
+      "font": "Georgia",
+      "size": 11,
+      "italic": true,
+      "color": "#3C5A67"
+    }
+  },
+  "objects": [
+    {
+      "kind": "textbox",
+      "box": [
+        44,
+        34,
+        520,
+        24
+      ],
+      "style": "Kicker",
+      "text": "MOON JOURNAL       /       FIELD GALLERY  02"
+    },
+    {
+      "kind": "rectangle",
+      "box": [
+        48,
+        64,
+        516,
+        1
+      ],
+      "fill": "#16706D"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        42,
+        77,
+        525,
+        64
+      ],
+      "style": "Title2",
+      "text": "Colors after dark"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        44,
+        140,
+        524,
+        53
+      ],
+      "style": "Lead",
+      "text": "The wings are the same green in the first two pictures. Look closely at the outline against each background."
+    },
+    {
+      "kind": "gallery",
+      "box": [
+        48,
+        224,
+        516,
+        309.6
+      ],
+      "items": [
+        {
+          "asset": "dusk",
+          "caption": "Dusk. A luna moth spreads its wings.",
+          "alt": "A green luna moth against a deep blue sky."
+        },
+        {
+          "asset": "dawn",
+          "caption": "Dawn. Sunlight catches the wing tips.",
+          "alt": "The same green moth against a bright peach sky."
+        },
+        {
+          "asset": "moon",
+          "caption": "Midnight. The Moon lights the garden.",
+          "alt": "An almost full pale Moon on a dark blue background."
+        }
+      ],
+      "shared": "Three views of a garden after sunset.",
+      "title": "A study in light"
+    },
+    {
+      "kind": "rectangle",
+      "box": [
+        48,
+        589,
+        516,
+        1
+      ],
+      "fill": "#90AFA9"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        44,
+        604,
+        510,
+        37
+      ],
+      "style": "Sub",
+      "text": "Which details stand out?"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        44,
+        646,
+        522,
+        61
+      ],
+      "style": "Body2",
+      "text": "Move between the first two images to compare the eyespots and tails. Turn to the third for the brightest light in the night garden."
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        44,
+        727,
+        522,
+        30
+      ],
+      "style": "Kicker",
+      "text": "OPEN THE GALLERY IN PAGES TO SEE ALL THREE IMAGES."
+    }
+  ]
+}

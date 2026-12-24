@@ -1,0 +1,4 @@
+interface:
+  display_name: "Native Apple Pages"
+  short_description: "Read, edit and author editable Apple Pages documents"
+  default_prompt: "Use $pages-native to inspect, edit or create a native Apple Pages document on this Mac."

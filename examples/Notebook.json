@@ -1,0 +1,291 @@
+{
+  "mode": "layout",
+  "styles": {
+    "Series": {
+      "font": "Avenir Next",
+      "bold": true,
+      "size": 10,
+      "tracking": 16,
+      "color": "#17615C"
+    },
+    "Head": {
+      "font": "Georgia",
+      "size": 40,
+      "color": "#123F42"
+    },
+    "Copy": {
+      "font": "Georgia",
+      "size": 17,
+      "color": "#203C40",
+      "line_spacing": 1.2
+    },
+    "Badge": {
+      "font": "Avenir Next",
+      "bold": true,
+      "size": 12,
+      "color": "#A63B1A"
+    },
+    "CaptionRun": {
+      "font": "Avenir Next",
+      "italic": true,
+      "size": 12.5,
+      "color": "#123F42"
+    }
+  },
+  "page_templates": [
+    {
+      "name": "Night",
+      "background": "#E9F2EE",
+      "objects": [
+        {
+          "tag": "rule",
+          "kind": "rectangle",
+          "box": [
+            54,
+            48,
+            506,
+            2
+          ],
+          "fill": "#17615C"
+        },
+        {
+          "tag": "series",
+          "kind": "textbox",
+          "box": [
+            49,
+            61,
+            378,
+            30
+          ],
+          "text": "THE  GARDEN  AFTER  DARK",
+          "style": "Series"
+        },
+        {
+          "tag": "season",
+          "kind": "textbox",
+          "box": [
+            480,
+            60,
+            90,
+            30
+          ],
+          "text": "DUSK",
+          "style": "Badge"
+        },
+        {
+          "tag": "title",
+          "kind": "textbox",
+          "box": [
+            49,
+            100,
+            510,
+            65
+          ],
+          "text": "Field observation",
+          "style": "Head",
+          "placeholder": true
+        },
+        {
+          "tag": "art",
+          "kind": "image",
+          "box": [
+            54,
+            190,
+            504,
+            302.4
+          ],
+          "asset": "night",
+          "alt": "Luna moth under a crescent moon."
+        },
+        {
+          "tag": "credit",
+          "kind": "textbox",
+          "box": [
+            49,
+            496,
+            510,
+            38
+          ],
+          "style": "CaptionRun",
+          "text": "Illustration of a luna moth, Actias luna."
+        },
+        {
+          "tag": "observation",
+          "kind": "textbox",
+          "box": [
+            49,
+            548,
+            509,
+            151
+          ],
+          "style": "Copy",
+          "text": "Record the time, weather and location of the first landing. Add a short description of the visit.",
+          "placeholder": true
+        },
+        {
+          "tag": "bottom-rule",
+          "kind": "rectangle",
+          "box": [
+            54,
+            719,
+            506,
+            1
+          ],
+          "fill": "#A6BDB0"
+        },
+        {
+          "tag": "reference",
+          "kind": "textbox",
+          "box": [
+            49,
+            731,
+            508,
+            33
+          ],
+          "style": "Series",
+          "text": "GARDEN JOURNAL     /     NOTES",
+          "placeholder": true
+        }
+      ]
+    },
+    {
+      "name": "Dawn",
+      "background": "#FFF5E7",
+      "objects": [
+        {
+          "tag": "rule",
+          "kind": "rectangle",
+          "box": [
+            54,
+            48,
+            506,
+            2
+          ],
+          "fill": "#AD4A29"
+        },
+        {
+          "tag": "series",
+          "kind": "textbox",
+          "box": [
+            49,
+            61,
+            378,
+            30
+          ],
+          "text": "THE  GARDEN  AFTER  DARK",
+          "style": "Series"
+        },
+        {
+          "tag": "season",
+          "kind": "textbox",
+          "box": [
+            480,
+            60,
+            90,
+            30
+          ],
+          "text": "DAWN",
+          "style": "Badge"
+        },
+        {
+          "tag": "title",
+          "kind": "textbox",
+          "box": [
+            49,
+            100,
+            510,
+            65
+          ],
+          "text": "Field observation",
+          "style": "Head",
+          "placeholder": true
+        },
+        {
+          "tag": "art",
+          "kind": "image",
+          "box": [
+            54,
+            190,
+            504,
+            302.4
+          ],
+          "asset": "dawn",
+          "alt": "Luna moth in the morning sky."
+        },
+        {
+          "tag": "credit",
+          "kind": "textbox",
+          "box": [
+            49,
+            496,
+            510,
+            38
+          ],
+          "style": "CaptionRun",
+          "text": "Illustration of a luna moth, Actias luna."
+        },
+        {
+          "tag": "observation",
+          "kind": "textbox",
+          "box": [
+            49,
+            548,
+            509,
+            151
+          ],
+          "style": "Copy",
+          "text": "Record the time, weather and location of the first landing. Add a short description of the visit.",
+          "placeholder": true
+        },
+        {
+          "tag": "bottom-rule",
+          "kind": "rectangle",
+          "box": [
+            54,
+            719,
+            506,
+            1
+          ],
+          "fill": "#A6BDB0"
+        },
+        {
+          "tag": "reference",
+          "kind": "textbox",
+          "box": [
+            49,
+            731,
+            508,
+            33
+          ],
+          "style": "Series",
+          "text": "GARDEN JOURNAL     /     NOTES",
+          "placeholder": true
+        }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "template": "Night",
+      "name": "Dusk",
+      "values": {
+        "title": "Before moonrise",
+        "observation": "A pale shape swept past the east gate at dusk. It turned toward the wall, then settled under the first branch of the apple tree. Two long tails hung below the leaves.",
+        "reference": "GARDEN JOURNAL     /     01"
+      }
+    },
+    {
+      "template": "Dawn",
+      "name": "Daylight",
+      "values": {
+        "title": "The next morning",
+        "observation": "Light from the east caught the top edge of each wing. In daylight we could see a narrow pink border and four eyespots. The moth stayed still while we drew it.",
+        "reference": "GARDEN JOURNAL     /     02"
+      }
+    },
+    {
+      "template": "Night",
+      "name": "Field card"
+    }
+  ]
+}

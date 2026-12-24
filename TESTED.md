@@ -1,0 +1,11 @@
+# Release evidence
+
+This public beta is a clean distribution of the tested private Pages Native v1. The original December 23 lab evidence in V1.md and REPORT.md is historical; the full private fixtures, Apple stock blank templates, author metadata and user documents are not included.
+
+Public distribution changes: only the 65 required synthetic graph controls and 27 synthetic chart controls are shipped. Two blank templates are captured from the recipient’s installed Pages, adding two verified graph pins. Two native equation-environment control files are intentionally excluded; native equation-editor workflows remain the fallback. Grounded feature references in the offline guide may point to privately archived proof files. No app or font bundles are shipped.
+
+The public kit's portable regression is `python3 -m unittest discover -s tests -t . -v`. It tests wire parsing/guards, the feature matrix, verified native graph and chart controls, copy-safe flow creation/editing, and direct authoring of all five pages of the Declaration example. The optional native mock suites are `for f in native/test_*.js; do node "$f"; done`.
+
+On the development Mac, the clean candidate passed 18 Python tests, all 16 JavaScript mock suites, and the 67 graph-pin doctor check (two local seeds, 65 shipped controls). The Declaration's native proof was independently checked from the original native-save/export: all 1,335 original body words and all 56 signers, five pages, 54 native objects, and 31 editable text frames; native save/close/reopen succeeded. The public candidate recreates this same specification without PowerPoint or Word conversion. No independent second-Mac or Claude/Muse/Grok Bot certification is claimed for Pages Native.
+
+A clean local Git clone into an isolated home directory subsequently installed the identical skill without touching the existing installation. The clone independently passed all 18 Python tests and 16 JavaScript mocks, generated a fresh five-page Declaration with 54 editable objects, opened it in Pages, saved, closed and reopened it without repair warnings. The saved archive passed structural validation and was compared with the already verified native PDF (1,593 rendered modeled words, 31 text frames). This comparison used the historical PDF, not another PDF export from the clone. No independent physical Mac was used.

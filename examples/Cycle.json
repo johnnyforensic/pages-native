@@ -1,0 +1,340 @@
+{
+  "mode": "layout",
+  "sections": [
+    {
+      "name": "Moonlight",
+      "background": "#102638"
+    }
+  ],
+  "styles": {
+    "Kicker": {
+      "font": "Avenir Next",
+      "size": 10,
+      "bold": true,
+      "color": "#70E2CF"
+    },
+    "Title2": {
+      "font": "Georgia",
+      "size": 45,
+      "color": "#FCF8E6"
+    },
+    "Body2": {
+      "font": "Avenir Next",
+      "size": 16,
+      "color": "#E5F0F0"
+    },
+    "FaceName": {
+      "font": "Georgia",
+      "size": 17,
+      "color": "#FFEEB7",
+      "align": "center"
+    },
+    "Sub": {
+      "font": "Georgia",
+      "size": 24,
+      "color": "#FFEEB7"
+    },
+    "Small2": {
+      "font": "Avenir Next",
+      "size": 12,
+      "color": "#B6D2D5"
+    }
+  },
+  "objects": [
+    {
+      "kind": "textbox",
+      "box": [
+        44,
+        34,
+        523,
+        25
+      ],
+      "style": "Kicker",
+      "text": "FIELD ASTRONOMY      /      THE LUNAR CYCLE"
+    },
+    {
+      "kind": "rectangle",
+      "box": [
+        48,
+        66,
+        516,
+        1
+      ],
+      "fill": "#45948E"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        43,
+        86,
+        526,
+        77
+      ],
+      "style": "Title2",
+      "text": "A month of moonlight"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        44,
+        169,
+        525,
+        81
+      ],
+      "style": "Body2",
+      "text": "The Moon reflects sunlight. As it moves around Earth, we see a changing fraction of its sunlit half."
+    },
+    {
+      "kind": "group",
+      "box": [
+        48,
+        259,
+        152,
+        212
+      ],
+      "items": [
+        {
+          "kind": "rectangle",
+          "box": [
+            0,
+            0,
+            152,
+            212
+          ],
+          "fill": "#18384D"
+        },
+        {
+          "kind": "group",
+          "box": [
+            10,
+            31,
+            132,
+            104
+          ],
+          "items": [
+            {
+              "kind": "rectangle",
+              "box": [
+                0,
+                0,
+                132,
+                104
+              ],
+              "fill": "#18384D"
+            },
+            {
+              "kind": "ellipse",
+              "box": [
+                14,
+                0,
+                104,
+                104
+              ],
+              "fill": "#FFDE84"
+            },
+            {
+              "kind": "ellipse",
+              "box": [
+                0.5,
+                0,
+                104,
+                104
+              ],
+              "fill": "#18384D"
+            }
+          ]
+        },
+        {
+          "kind": "textbox",
+          "box": [
+            0,
+            159,
+            152,
+            34
+          ],
+          "style": "FaceName",
+          "text": "Waxing crescent"
+        }
+      ]
+    },
+    {
+      "kind": "group",
+      "box": [
+        230,
+        259,
+        152,
+        212
+      ],
+      "items": [
+        {
+          "kind": "rectangle",
+          "box": [
+            0,
+            0,
+            152,
+            212
+          ],
+          "fill": "#18384D"
+        },
+        {
+          "kind": "group",
+          "box": [
+            10,
+            31,
+            132,
+            104
+          ],
+          "items": [
+            {
+              "kind": "rectangle",
+              "box": [
+                0,
+                0,
+                132,
+                104
+              ],
+              "fill": "#18384D"
+            },
+            {
+              "kind": "ellipse",
+              "box": [
+                14,
+                0,
+                104,
+                104
+              ],
+              "fill": "#FFDE84"
+            }
+          ]
+        },
+        {
+          "kind": "textbox",
+          "box": [
+            0,
+            159,
+            152,
+            34
+          ],
+          "style": "FaceName",
+          "text": "Full Moon"
+        }
+      ]
+    },
+    {
+      "kind": "group",
+      "box": [
+        412,
+        259,
+        152,
+        212
+      ],
+      "items": [
+        {
+          "kind": "rectangle",
+          "box": [
+            0,
+            0,
+            152,
+            212
+          ],
+          "fill": "#18384D"
+        },
+        {
+          "kind": "group",
+          "box": [
+            10,
+            31,
+            132,
+            104
+          ],
+          "items": [
+            {
+              "kind": "rectangle",
+              "box": [
+                0,
+                0,
+                132,
+                104
+              ],
+              "fill": "#18384D"
+            },
+            {
+              "kind": "ellipse",
+              "box": [
+                14,
+                0,
+                104,
+                104
+              ],
+              "fill": "#FFDE84"
+            },
+            {
+              "kind": "ellipse",
+              "box": [
+                27.5,
+                0,
+                104,
+                104
+              ],
+              "fill": "#18384D"
+            }
+          ]
+        },
+        {
+          "kind": "textbox",
+          "box": [
+            0,
+            159,
+            152,
+            34
+          ],
+          "style": "FaceName",
+          "text": "Waning crescent"
+        }
+      ]
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        44,
+        516,
+        520,
+        39
+      ],
+      "style": "Sub",
+      "text": "Follow the bright edge"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        44,
+        573,
+        524,
+        105
+      ],
+      "style": "Body2",
+      "text": "From northern latitudes, look west after sunset for a young crescent. About two weeks later, a full Moon rises in the east as the Sun sets."
+    },
+    {
+      "kind": "rectangle",
+      "box": [
+        48,
+        700,
+        516,
+        1
+      ],
+      "fill": "#45948E"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        44,
+        716,
+        525,
+        44
+      ],
+      "style": "Small2",
+      "text": "The last crescent of the cycle appears in the eastern sky before sunrise."
+    }
+  ]
+}

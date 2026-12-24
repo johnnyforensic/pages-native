@@ -1,0 +1,339 @@
+{
+  "mode": "layout",
+  "paper": "Letter",
+  "orientation": "landscape",
+  "sections": [
+    {
+      "name": "Annual plant"
+    }
+  ],
+  "styles": {
+    "Caption edge": {
+      "font": "Avenir Next",
+      "bold": true,
+      "size": 11,
+      "color": "#006D68"
+    },
+    "Chart heading": {
+      "font": "Georgia",
+      "size": 29,
+      "color": "#12333F"
+    },
+    "Chart deck": {
+      "font": "Avenir Next",
+      "size": 13,
+      "color": "#12333F"
+    },
+    "Chart note": {
+      "font": "Avenir Next",
+      "size": 11,
+      "color": "#4C616B"
+    },
+    "Stage": {
+      "font": "Avenir Next",
+      "size": 18,
+      "color": "#FFFFFF",
+      "bold": true,
+      "align": "center",
+      "space_after": 0
+    }
+  },
+  "objects": [
+    {
+      "kind": "textbox",
+      "box": [
+        44,
+        24,
+        380,
+        22
+      ],
+      "style": "Caption edge",
+      "text": "FIELD NOTES     /     LIFE CYCLES"
+    },
+    {
+      "kind": "rectangle",
+      "box": [
+        48,
+        52,
+        696,
+        1
+      ],
+      "fill": "#006D68"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        44,
+        60,
+        690,
+        47
+      ],
+      "style": "Chart heading",
+      "text": "A year in the garden"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        44,
+        103,
+        690,
+        30
+      ],
+      "style": "Chart deck",
+      "text": "For an annual plant, the next generation begins as the last flower fades."
+    },
+    {
+      "kind": "rounded",
+      "box": [
+        48,
+        252,
+        126,
+        72
+      ],
+      "parameters": {
+        "radius": 14
+      },
+      "text": "Seed",
+      "style": "Stage",
+      "vertical": "center",
+      "fill": "#18524E",
+      "alt": "Stage 1 of 4"
+    },
+    {
+      "kind": "rounded",
+      "box": [
+        238,
+        252,
+        126,
+        72
+      ],
+      "parameters": {
+        "radius": 14
+      },
+      "text": "Seedling",
+      "style": "Stage",
+      "vertical": "center",
+      "fill": "#306442",
+      "alt": "Stage 2 of 4"
+    },
+    {
+      "kind": "rounded",
+      "box": [
+        428,
+        252,
+        126,
+        72
+      ],
+      "parameters": {
+        "radius": 14
+      },
+      "text": "Flower",
+      "style": "Stage",
+      "vertical": "center",
+      "fill": "#8D4026",
+      "alt": "Stage 3 of 4"
+    },
+    {
+      "kind": "rounded",
+      "box": [
+        618,
+        252,
+        126,
+        72
+      ],
+      "parameters": {
+        "radius": 14
+      },
+      "text": "Fruit",
+      "style": "Stage",
+      "vertical": "center",
+      "fill": "#723556",
+      "alt": "Stage 4 of 4"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        44,
+        344,
+        154,
+        22
+      ],
+      "text": "01",
+      "style": "Caption edge"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        44,
+        372,
+        156,
+        94
+      ],
+      "text": "A stored food supply supports the first growth.",
+      "style": "Chart deck"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        234,
+        344,
+        154,
+        22
+      ],
+      "text": "02",
+      "style": "Caption edge"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        234,
+        372,
+        156,
+        94
+      ],
+      "text": "Roots absorb water as new leaves unfold.",
+      "style": "Chart deck"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        424,
+        344,
+        154,
+        22
+      ],
+      "text": "03",
+      "style": "Caption edge"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        424,
+        372,
+        156,
+        94
+      ],
+      "text": "Pollen reaches the stigma and fertilization can follow.",
+      "style": "Chart deck"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        614,
+        344,
+        154,
+        22
+      ],
+      "text": "04",
+      "style": "Caption edge"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        614,
+        372,
+        156,
+        94
+      ],
+      "text": "The maturing fruit protects and disperses the seeds.",
+      "style": "Chart deck"
+    },
+    {
+      "kind": "connector",
+      "start": 5,
+      "end": 6,
+      "route": "straight",
+      "start_gap": 6,
+      "end_gap": 6,
+      "stroke": {
+        "color": "#006D68",
+        "width": 2.5
+      },
+      "endpoints": {
+        "end": "filled_arrow"
+      }
+    },
+    {
+      "kind": "connector",
+      "start": 6,
+      "end": 7,
+      "route": "straight",
+      "start_gap": 6,
+      "end_gap": 6,
+      "stroke": {
+        "color": "#006D68",
+        "width": 2.5
+      },
+      "endpoints": {
+        "end": "filled_arrow"
+      }
+    },
+    {
+      "kind": "connector",
+      "start": 7,
+      "end": 8,
+      "route": "straight",
+      "start_gap": 6,
+      "end_gap": 6,
+      "stroke": {
+        "color": "#006D68",
+        "width": 2.5
+      },
+      "endpoints": {
+        "end": "filled_arrow"
+      }
+    },
+    {
+      "kind": "connector",
+      "start": 8,
+      "end": 5,
+      "route": "curve",
+      "bend": [
+        396,
+        168
+      ],
+      "start_gap": 6,
+      "end_gap": 6,
+      "stroke": {
+        "color": "#9A4723",
+        "width": 2.5,
+        "pattern": "medium"
+      },
+      "endpoints": {
+        "end": "filled_arrow"
+      }
+    },
+    {
+      "kind": "rectangle",
+      "box": [
+        48,
+        484,
+        696,
+        1
+      ],
+      "fill": "#67958E"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        44,
+        503,
+        460,
+        21
+      ],
+      "text": "AFTER DISPERSAL",
+      "style": "Caption edge"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        44,
+        530,
+        690,
+        40
+      ],
+      "text": "Seeds can lie dormant until moisture, temperature and light are right for germination.",
+      "style": "Chart deck"
+    }
+  ]
+}

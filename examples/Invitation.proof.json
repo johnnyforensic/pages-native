@@ -1,0 +1,35 @@
+{
+  "pages": 2,
+  "markers": [
+    {
+      "text": "Wednesday, May 12, 2027",
+      "page": 1
+    },
+    {
+      "text": "Dear Jun Rivera",
+      "page": 1
+    },
+    {
+      "text": "Field guide",
+      "page": 1
+    },
+    {
+      "text": "Box 21",
+      "page": 1
+    },
+    {
+      "text": "East Gate",
+      "page": 1
+    },
+    {
+      "page": 2,
+      "text": "Packing list"
+    }
+  ],
+  "destinations": [
+    {
+      "page": 1,
+      "to": 2
+    }
+  ]
+}

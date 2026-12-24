@@ -1,0 +1,132 @@
+{
+  "pages": 1,
+  "markers": [
+    {
+      "text": "Reading the chart",
+      "page": 1
+    },
+    {
+      "text": "A harbour in three marks",
+      "page": 1
+    },
+    {
+      "text": "The green star marks the reef.",
+      "page": 1
+    }
+  ],
+  "pixels": [
+    {
+      "page": 1,
+      "point": [
+        70,
+        395
+      ],
+      "color": "#103D50"
+    },
+    {
+      "page": 1,
+      "point": [
+        532,
+        366
+      ],
+      "color": "#103D50"
+    },
+    {
+      "page": 1,
+      "point": [
+        256,
+        482
+      ],
+      "color": "#DDECE8"
+    },
+    {
+      "page": 1,
+      "point": [
+        308,
+        345
+      ],
+      "color": "#12746E"
+    },
+    {
+      "page": 1,
+      "point": [
+        250,
+        350
+      ],
+      "color": "#DDECE8"
+    },
+    {
+      "page": 1,
+      "point": [
+        105.16,
+        419.54
+      ],
+      "color": "#103D50"
+    },
+    {
+      "page": 1,
+      "point": [
+        144.26,
+        437.97
+      ],
+      "color": "#103D50"
+    },
+    {
+      "page": 1,
+      "point": [
+        186.74,
+        450.29
+      ],
+      "color": "#103D50"
+    },
+    {
+      "page": 1,
+      "point": [
+        232.05,
+        456.5
+      ],
+      "color": "#103D50"
+    },
+    {
+      "page": 1,
+      "point": [
+        279.63,
+        456.63
+      ],
+      "color": "#103D50"
+    },
+    {
+      "page": 1,
+      "point": [
+        328.91,
+        450.66
+      ],
+      "color": "#103D50"
+    },
+    {
+      "page": 1,
+      "point": [
+        379.35,
+        438.6
+      ],
+      "color": "#103D50"
+    },
+    {
+      "page": 1,
+      "point": [
+        430.38,
+        420.47
+      ],
+      "color": "#103D50"
+    },
+    {
+      "page": 1,
+      "point": [
+        481.45,
+        396.27
+      ],
+      "color": "#103D50"
+    }
+  ],
+  "frames": true
+}

@@ -1,0 +1,970 @@
+{
+  "pages": 26,
+  "frames": true,
+  "markers": [
+    {
+      "page": 1,
+      "text": "Column",
+      "region": [
+        52,
+        72,
+        650,
+        54
+      ],
+      "font": "Georgia",
+      "size": 29,
+      "color": "#12333F",
+      "align": "left"
+    },
+    {
+      "page": 1,
+      "text": "Early",
+      "region": [
+        70,
+        137,
+        640,
+        33
+      ],
+      "font": "HelveticaNeue",
+      "size": 10,
+      "occurrence": 1
+    },
+    {
+      "page": 2,
+      "text": "Stacked column",
+      "region": [
+        52,
+        72,
+        650,
+        54
+      ],
+      "font": "Georgia",
+      "size": 29,
+      "color": "#12333F",
+      "align": "left"
+    },
+    {
+      "page": 2,
+      "text": "Early",
+      "region": [
+        70,
+        137,
+        640,
+        33
+      ],
+      "font": "HelveticaNeue",
+      "size": 10,
+      "occurrence": 1
+    },
+    {
+      "page": 3,
+      "text": "Bar",
+      "region": [
+        52,
+        72,
+        650,
+        54
+      ],
+      "font": "Georgia",
+      "size": 29,
+      "color": "#12333F",
+      "align": "left"
+    },
+    {
+      "page": 3,
+      "text": "Early",
+      "region": [
+        70,
+        137,
+        640,
+        33
+      ],
+      "font": "HelveticaNeue",
+      "size": 10,
+      "occurrence": 1
+    },
+    {
+      "page": 4,
+      "text": "Stacked bar",
+      "region": [
+        52,
+        72,
+        650,
+        54
+      ],
+      "font": "Georgia",
+      "size": 29,
+      "color": "#12333F",
+      "align": "left"
+    },
+    {
+      "page": 4,
+      "text": "Early",
+      "region": [
+        70,
+        137,
+        640,
+        33
+      ],
+      "font": "HelveticaNeue",
+      "size": 10,
+      "occurrence": 1
+    },
+    {
+      "page": 5,
+      "text": "Line",
+      "region": [
+        52,
+        72,
+        650,
+        54
+      ],
+      "font": "Georgia",
+      "size": 29,
+      "color": "#12333F",
+      "align": "left"
+    },
+    {
+      "page": 5,
+      "text": "Early",
+      "region": [
+        70,
+        137,
+        640,
+        33
+      ],
+      "font": "HelveticaNeue",
+      "size": 10,
+      "occurrence": 1
+    },
+    {
+      "page": 6,
+      "text": "Area",
+      "region": [
+        52,
+        72,
+        650,
+        54
+      ],
+      "font": "Georgia",
+      "size": 29,
+      "color": "#12333F",
+      "align": "left"
+    },
+    {
+      "page": 6,
+      "text": "Early",
+      "region": [
+        70,
+        137,
+        640,
+        33
+      ],
+      "font": "HelveticaNeue",
+      "size": 10,
+      "occurrence": 1
+    },
+    {
+      "page": 7,
+      "text": "Stacked area",
+      "region": [
+        52,
+        72,
+        650,
+        54
+      ],
+      "font": "Georgia",
+      "size": 29,
+      "color": "#12333F",
+      "align": "left"
+    },
+    {
+      "page": 7,
+      "text": "Early",
+      "region": [
+        70,
+        137,
+        640,
+        33
+      ],
+      "font": "HelveticaNeue",
+      "size": 10,
+      "occurrence": 1
+    },
+    {
+      "page": 8,
+      "text": "Radar",
+      "region": [
+        52,
+        72,
+        650,
+        54
+      ],
+      "font": "Georgia",
+      "size": 29,
+      "color": "#12333F",
+      "align": "left"
+    },
+    {
+      "page": 8,
+      "text": "Early",
+      "region": [
+        70,
+        137,
+        640,
+        33
+      ],
+      "font": "HelveticaNeue",
+      "size": 10,
+      "occurrence": 1
+    },
+    {
+      "page": 9,
+      "text": "Mixed",
+      "region": [
+        52,
+        72,
+        650,
+        54
+      ],
+      "font": "Georgia",
+      "size": 29,
+      "color": "#12333F",
+      "align": "left"
+    },
+    {
+      "page": 9,
+      "text": "Early",
+      "region": [
+        70,
+        137,
+        640,
+        33
+      ],
+      "font": "HelveticaNeue",
+      "size": 10,
+      "occurrence": 1
+    },
+    {
+      "page": 10,
+      "text": "Two axes",
+      "region": [
+        52,
+        72,
+        650,
+        54
+      ],
+      "font": "Georgia",
+      "size": 29,
+      "color": "#12333F",
+      "align": "left"
+    },
+    {
+      "page": 10,
+      "text": "Early",
+      "region": [
+        70,
+        137,
+        640,
+        33
+      ],
+      "font": "HelveticaNeue",
+      "size": 10,
+      "occurrence": 1
+    },
+    {
+      "page": 11,
+      "text": "3D column",
+      "region": [
+        52,
+        72,
+        650,
+        54
+      ],
+      "font": "Georgia",
+      "size": 29,
+      "color": "#12333F",
+      "align": "left"
+    },
+    {
+      "page": 11,
+      "text": "Early",
+      "region": [
+        70,
+        137,
+        640,
+        33
+      ],
+      "font": "HelveticaNeue",
+      "size": 10,
+      "occurrence": 1
+    },
+    {
+      "page": 12,
+      "text": "3D stacked column",
+      "region": [
+        52,
+        72,
+        650,
+        54
+      ],
+      "font": "Georgia",
+      "size": 29,
+      "color": "#12333F",
+      "align": "left"
+    },
+    {
+      "page": 12,
+      "text": "Early",
+      "region": [
+        70,
+        137,
+        640,
+        33
+      ],
+      "font": "HelveticaNeue",
+      "size": 10,
+      "occurrence": 1
+    },
+    {
+      "page": 13,
+      "text": "3D bar",
+      "region": [
+        52,
+        72,
+        650,
+        54
+      ],
+      "font": "Georgia",
+      "size": 29,
+      "color": "#12333F",
+      "align": "left"
+    },
+    {
+      "page": 13,
+      "text": "Early",
+      "region": [
+        70,
+        137,
+        640,
+        33
+      ],
+      "font": "HelveticaNeue",
+      "size": 10,
+      "occurrence": 1
+    },
+    {
+      "page": 14,
+      "text": "3D stacked bar",
+      "region": [
+        52,
+        72,
+        650,
+        54
+      ],
+      "font": "Georgia",
+      "size": 29,
+      "color": "#12333F",
+      "align": "left"
+    },
+    {
+      "page": 14,
+      "text": "Early",
+      "region": [
+        70,
+        137,
+        640,
+        33
+      ],
+      "font": "HelveticaNeue",
+      "size": 10,
+      "occurrence": 1
+    },
+    {
+      "page": 15,
+      "text": "3D line",
+      "region": [
+        52,
+        72,
+        650,
+        54
+      ],
+      "font": "Georgia",
+      "size": 29,
+      "color": "#12333F",
+      "align": "left"
+    },
+    {
+      "page": 15,
+      "text": "Early",
+      "region": [
+        70,
+        137,
+        640,
+        33
+      ],
+      "font": "HelveticaNeue",
+      "size": 10,
+      "occurrence": 1
+    },
+    {
+      "page": 16,
+      "text": "3D area",
+      "region": [
+        52,
+        72,
+        650,
+        54
+      ],
+      "font": "Georgia",
+      "size": 29,
+      "color": "#12333F",
+      "align": "left"
+    },
+    {
+      "page": 16,
+      "text": "Early",
+      "region": [
+        70,
+        137,
+        640,
+        33
+      ],
+      "font": "HelveticaNeue",
+      "size": 10,
+      "occurrence": 1
+    },
+    {
+      "page": 17,
+      "text": "3D stacked area",
+      "region": [
+        52,
+        72,
+        650,
+        54
+      ],
+      "font": "Georgia",
+      "size": 29,
+      "color": "#12333F",
+      "align": "left"
+    },
+    {
+      "page": 17,
+      "text": "Early",
+      "region": [
+        70,
+        137,
+        640,
+        33
+      ],
+      "font": "HelveticaNeue",
+      "size": 10,
+      "occurrence": 1
+    },
+    {
+      "page": 18,
+      "text": "Interactive column",
+      "region": [
+        52,
+        72,
+        650,
+        54
+      ],
+      "font": "Georgia",
+      "size": 29,
+      "color": "#12333F",
+      "align": "left"
+    },
+    {
+      "page": 18,
+      "text": "Early",
+      "region": [
+        70,
+        137,
+        640,
+        33
+      ],
+      "font": "HelveticaNeue",
+      "size": 10,
+      "occurrence": 2
+    },
+    {
+      "page": 19,
+      "text": "Interactive bar",
+      "region": [
+        52,
+        72,
+        650,
+        54
+      ],
+      "font": "Georgia",
+      "size": 29,
+      "color": "#12333F",
+      "align": "left"
+    },
+    {
+      "page": 19,
+      "text": "Early",
+      "region": [
+        70,
+        137,
+        640,
+        33
+      ],
+      "font": "HelveticaNeue",
+      "size": 10,
+      "occurrence": 2
+    },
+    {
+      "page": 20,
+      "text": "Pie",
+      "region": [
+        52,
+        72,
+        650,
+        54
+      ],
+      "font": "Georgia",
+      "size": 29,
+      "color": "#12333F",
+      "align": "left"
+    },
+    {
+      "page": 20,
+      "text": "Mint",
+      "region": [
+        70,
+        137,
+        640,
+        33
+      ],
+      "font": "HelveticaNeue",
+      "size": 10,
+      "occurrence": 1
+    },
+    {
+      "page": 21,
+      "text": "Donut",
+      "region": [
+        52,
+        72,
+        650,
+        54
+      ],
+      "font": "Georgia",
+      "size": 29,
+      "color": "#12333F",
+      "align": "left"
+    },
+    {
+      "page": 21,
+      "text": "Mint",
+      "region": [
+        70,
+        137,
+        640,
+        33
+      ],
+      "font": "HelveticaNeue",
+      "size": 10,
+      "occurrence": 1
+    },
+    {
+      "page": 22,
+      "text": "3D pie",
+      "region": [
+        52,
+        72,
+        650,
+        54
+      ],
+      "font": "Georgia",
+      "size": 29,
+      "color": "#12333F",
+      "align": "left"
+    },
+    {
+      "page": 22,
+      "text": "Mint",
+      "region": [
+        70,
+        137,
+        640,
+        33
+      ],
+      "font": "HelveticaNeue",
+      "size": 10,
+      "occurrence": 1
+    },
+    {
+      "page": 23,
+      "text": "Scatter",
+      "region": [
+        52,
+        72,
+        650,
+        54
+      ],
+      "font": "Georgia",
+      "size": 29,
+      "color": "#12333F",
+      "align": "left"
+    },
+    {
+      "page": 23,
+      "text": "Count",
+      "region": [
+        70,
+        137,
+        640,
+        33
+      ],
+      "font": "HelveticaNeue",
+      "size": 10,
+      "occurrence": 1
+    },
+    {
+      "page": 24,
+      "text": "Bubble",
+      "region": [
+        52,
+        72,
+        650,
+        54
+      ],
+      "font": "Georgia",
+      "size": 29,
+      "color": "#12333F",
+      "align": "left"
+    },
+    {
+      "page": 24,
+      "text": "Count",
+      "region": [
+        70,
+        137,
+        640,
+        33
+      ],
+      "font": "HelveticaNeue",
+      "size": 10,
+      "occurrence": 1
+    },
+    {
+      "page": 25,
+      "text": "Interactive scatter",
+      "region": [
+        52,
+        72,
+        650,
+        54
+      ],
+      "font": "Georgia",
+      "size": 29,
+      "color": "#12333F",
+      "align": "left"
+    },
+    {
+      "page": 25,
+      "text": "Count",
+      "region": [
+        70,
+        137,
+        640,
+        33
+      ],
+      "font": "HelveticaNeue",
+      "size": 10,
+      "occurrence": 1
+    },
+    {
+      "page": 26,
+      "text": "Interactive bubble",
+      "region": [
+        52,
+        72,
+        650,
+        54
+      ],
+      "font": "Georgia",
+      "size": 29,
+      "color": "#12333F",
+      "align": "left"
+    },
+    {
+      "page": 26,
+      "text": "Count",
+      "region": [
+        70,
+        137,
+        640,
+        33
+      ],
+      "font": "HelveticaNeue",
+      "size": 10,
+      "occurrence": 1
+    }
+  ],
+  "ink": [
+    {
+      "page": 1,
+      "region": [
+        96,
+        177,
+        600,
+        290
+      ],
+      "minimum": 700
+    },
+    {
+      "page": 2,
+      "region": [
+        96,
+        177,
+        600,
+        290
+      ],
+      "minimum": 700
+    },
+    {
+      "page": 3,
+      "region": [
+        96,
+        177,
+        600,
+        290
+      ],
+      "minimum": 700
+    },
+    {
+      "page": 4,
+      "region": [
+        96,
+        177,
+        600,
+        290
+      ],
+      "minimum": 700
+    },
+    {
+      "page": 5,
+      "region": [
+        96,
+        177,
+        600,
+        290
+      ],
+      "minimum": 700
+    },
+    {
+      "page": 6,
+      "region": [
+        96,
+        177,
+        600,
+        290
+      ],
+      "minimum": 700
+    },
+    {
+      "page": 7,
+      "region": [
+        96,
+        177,
+        600,
+        290
+      ],
+      "minimum": 700
+    },
+    {
+      "page": 8,
+      "region": [
+        96,
+        177,
+        600,
+        290
+      ],
+      "minimum": 700
+    },
+    {
+      "page": 9,
+      "region": [
+        96,
+        177,
+        600,
+        290
+      ],
+      "minimum": 700
+    },
+    {
+      "page": 10,
+      "region": [
+        96,
+        177,
+        600,
+        290
+      ],
+      "minimum": 700
+    },
+    {
+      "page": 11,
+      "region": [
+        136,
+        190,
+        520,
+        255
+      ],
+      "minimum": 700
+    },
+    {
+      "page": 12,
+      "region": [
+        136,
+        190,
+        520,
+        255
+      ],
+      "minimum": 700
+    },
+    {
+      "page": 13,
+      "region": [
+        136,
+        190,
+        520,
+        255
+      ],
+      "minimum": 700
+    },
+    {
+      "page": 14,
+      "region": [
+        136,
+        190,
+        520,
+        255
+      ],
+      "minimum": 700
+    },
+    {
+      "page": 15,
+      "region": [
+        136,
+        190,
+        520,
+        255
+      ],
+      "minimum": 700
+    },
+    {
+      "page": 16,
+      "region": [
+        136,
+        190,
+        520,
+        255
+      ],
+      "minimum": 700
+    },
+    {
+      "page": 17,
+      "region": [
+        136,
+        190,
+        520,
+        255
+      ],
+      "minimum": 700
+    },
+    {
+      "page": 18,
+      "region": [
+        123,
+        180,
+        546,
+        239
+      ],
+      "minimum": 700
+    },
+    {
+      "page": 19,
+      "region": [
+        123,
+        180,
+        546,
+        239
+      ],
+      "minimum": 700
+    },
+    {
+      "page": 20,
+      "region": [
+        244,
+        182,
+        304,
+        304
+      ],
+      "minimum": 700
+    },
+    {
+      "page": 21,
+      "region": [
+        244,
+        182,
+        304,
+        304
+      ],
+      "minimum": 700
+    },
+    {
+      "page": 22,
+      "region": [
+        244,
+        182,
+        304,
+        304
+      ],
+      "minimum": 700
+    },
+    {
+      "page": 23,
+      "region": [
+        96,
+        177,
+        600,
+        290
+      ],
+      "minimum": 50
+    },
+    {
+      "page": 24,
+      "region": [
+        96,
+        177,
+        600,
+        290
+      ],
+      "minimum": 700
+    },
+    {
+      "page": 25,
+      "region": [
+        123,
+        180,
+        546,
+        239
+      ],
+      "minimum": 5
+    },
+    {
+      "page": 26,
+      "region": [
+        123,
+        180,
+        546,
+        239
+      ],
+      "minimum": 250
+    }
+  ]
+}

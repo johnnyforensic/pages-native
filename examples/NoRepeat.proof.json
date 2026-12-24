@@ -1,0 +1,66 @@
+{
+  "pages": 2,
+  "markers": [
+    {
+      "text": "Winter transect log",
+      "page": 1
+    },
+    {
+      "text": "Point 16",
+      "page": 1
+    },
+    {
+      "page": 2,
+      "text": "Point 17"
+    },
+    {
+      "page": 2,
+      "text": "Point 24"
+    },
+    {
+      "page": 2,
+      "text": "Bigger counts at dusk"
+    }
+  ],
+  "tables": [
+    {
+      "object": 1734844,
+      "segments": [
+        {
+          "page": 1,
+          "origin": [
+            72,
+            118
+          ],
+          "last_row": 18
+        },
+        {
+          "page": 2,
+          "origin": [
+            72,
+            72
+          ],
+          "last_row": 27
+        }
+      ]
+    }
+  ],
+  "pixels": [
+    {
+      "page": 2,
+      "point": [
+        142,
+        92
+      ],
+      "color": "#DCF1E9"
+    },
+    {
+      "page": 2,
+      "point": [
+        392,
+        344
+      ],
+      "color": "#166355"
+    }
+  ]
+}

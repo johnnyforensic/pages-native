@@ -1,0 +1,232 @@
+{
+  "paper": "A4",
+  "margins": {
+    "left": 63,
+    "right": 63,
+    "top": 81,
+    "bottom": 67
+  },
+  "header": {
+    "left": "WALK     /     04",
+    "right": "OBSERVATION CARD",
+    "style": "Top"
+  },
+  "footer": {
+    "left": "FROM THE GATE TO THE CREEK",
+    "right": "{page}   /   {pages}",
+    "style": "Top"
+  },
+  "style_menu": true,
+  "styles": {
+    "Top": {
+      "font": "Avenir Next",
+      "bold": true,
+      "size": 10,
+      "color": "#176757"
+    },
+    "Guide": {
+      "font": "Georgia",
+      "size": 33,
+      "color": "#153746",
+      "space_after": 12
+    },
+    "Detail": {
+      "font": "Georgia",
+      "size": 15.5,
+      "italic": true,
+      "color": "#175E52",
+      "space_after": 17
+    },
+    "Stop": {
+      "font": "Avenir Next",
+      "bold": true,
+      "size": 12,
+      "color": "#864020",
+      "space_before": 17,
+      "space_after": 14,
+      "border": {
+        "sides": [
+          "top"
+        ],
+        "width": 1,
+        "pattern": "square",
+        "color": "#75A996",
+        "offset": 9
+      }
+    },
+    "Action": {
+      "font": "Avenir Next",
+      "size": 14,
+      "color": "#143745",
+      "space_after": 11
+    },
+    "Task": {
+      "font": "Georgia",
+      "size": 13,
+      "color": "#283B48",
+      "space_after": 12
+    },
+    "Guidepost": {
+      "font": "Avenir Next",
+      "bold": true,
+      "size": 14.5,
+      "color": "#184D49",
+      "space_after": 12
+    }
+  },
+  "character_styles": {
+    "Field term": {
+      "bold": true,
+      "color": "#0D645C"
+    }
+  },
+  "list_styles": {
+    "Creek route": {
+      "base": "numbered",
+      "all": {
+        "tiered": true
+      },
+      "levels": [
+        {
+          "gap": 1.9,
+          "indent": 0
+        },
+        {
+          "gap": 2.4,
+          "indent": 27
+        },
+        {
+          "gap": 3.1,
+          "indent": 57
+        }
+      ],
+      "color": "#0A6158"
+    },
+    "Waypoints": {
+      "base": "bullet",
+      "all": {
+        "symbol": "✦",
+        "gap": 1.7,
+        "scale": 1.03
+      },
+      "color": "#AF4F2E"
+    },
+    "Compass": {
+      "base": "image",
+      "all": {
+        "image": "marker",
+        "scale": 0.96,
+        "gap": 1.9
+      }
+    }
+  },
+  "sections": [
+    {
+      "name": "The footbridge",
+      "background": "#FCFBF6",
+      "blocks": [
+        {
+          "style": "Guide",
+          "text": "Crossing the footbridge"
+        },
+        {
+          "style": "Detail",
+          "text": "A short walk to see which way the water moves."
+        },
+        {
+          "style": "Stop",
+          "text": "PACK FOR THE WALK"
+        },
+        {
+          "list": "Compass",
+          "style": "Action",
+          "runs": [
+            "Bring a ",
+            {
+              "text": "soft pencil",
+              "character_style": "Field term"
+            },
+            " and a notebook with a stiff cover."
+          ]
+        },
+        {
+          "list": "Compass",
+          "style": "Action",
+          "text": "Use a clip to keep the page open in the wind."
+        },
+        {
+          "style": "Stop",
+          "text": "FOLLOW THE CREEK"
+        },
+        {
+          "style": "Guidepost",
+          "list": "Creek route",
+          "text": "Begin at the gate.",
+          "level": 0
+        },
+        {
+          "style": "Task",
+          "list": "Creek route",
+          "text": "Draw the bend in the creek and the way the path meets it.",
+          "level": 1
+        },
+        {
+          "style": "Task",
+          "list": "Creek route",
+          "text": "Mark the footbridge with a line across the water.",
+          "level": 1
+        },
+        {
+          "style": "Guidepost",
+          "list": "Creek route",
+          "text": "Pause halfway across the bridge.",
+          "level": 0
+        },
+        {
+          "style": "Task",
+          "list": "Creek route",
+          "text": "Pick a leaf and follow it downstream with your eyes.",
+          "level": 1
+        },
+        {
+          "style": "Task",
+          "list": "Creek route",
+          "text": "Mark its first turn on the drawing.",
+          "level": 2
+        },
+        {
+          "style": "Task",
+          "list": "Creek route",
+          "text": "Add a short arrow to show its direction.",
+          "level": 2
+        },
+        {
+          "style": "Task",
+          "list": "Creek route",
+          "text": "Watch a second leaf. Does it take the same route?",
+          "level": 1
+        },
+        {
+          "style": "Guidepost",
+          "list": "Creek route",
+          "text": "Finish at the bench on the far bank.",
+          "level": 0
+        },
+        {
+          "style": "Stop",
+          "text": "LOOK BACK"
+        },
+        {
+          "style": "Action",
+          "list": "Waypoints",
+          "text": "Circle the place where the two leaves parted company."
+        },
+        {
+          "style": "Action",
+          "list": "Waypoints",
+          "text": "Note what you could see from the bench that the rail hid."
+        }
+      ]
+    }
+  ]
+}

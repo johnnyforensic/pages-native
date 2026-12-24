@@ -1,0 +1,84 @@
+{
+  "pages": 1,
+  "frames": true,
+  "tables": [
+    {
+      "page": 1,
+      "object": 1734844,
+      "origin": [
+        54,
+        140
+      ]
+    }
+  ],
+  "markers": [
+    {
+      "page": 1,
+      "text": "Packing day at the seed library",
+      "font": "Georgia",
+      "size": 33,
+      "align": "left",
+      "region": [
+        54,
+        55,
+        720,
+        51
+      ]
+    },
+    {
+      "page": 1,
+      "text": "Crop",
+      "font": "AvenirNext-Bold",
+      "size": 12,
+      "region": [
+        54,
+        140,
+        130,
+        28
+      ],
+      "align": "center"
+    },
+    {
+      "page": 1,
+      "text": "May 12, 2026"
+    },
+    {
+      "page": 1,
+      "text": "0:49"
+    },
+    {
+      "page": 1,
+      "text": "84.5%"
+    },
+    {
+      "page": 1,
+      "text": "$7.95"
+    },
+    {
+      "page": 1,
+      "text": "89.7%"
+    },
+    {
+      "page": 1,
+      "text": "212"
+    }
+  ],
+  "pixels": [
+    {
+      "page": 1,
+      "point": [
+        66,
+        154
+      ],
+      "color": "#19564C"
+    },
+    {
+      "page": 1,
+      "point": [
+        161,
+        190
+      ],
+      "color": "#E2ECE3"
+    }
+  ]
+}

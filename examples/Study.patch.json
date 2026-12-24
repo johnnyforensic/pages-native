@@ -1,0 +1,77 @@
+{
+  "source_sha256": "4f78cded1113a66c837ed429e29869bda9e6cf776de277ec9814c4f92b4652c1",
+  "operations": [
+    {
+      "op": "frame",
+      "object": 1732704,
+      "from": [
+        34,
+        85,
+        383,
+        229.8
+      ],
+      "to": [
+        60.5,
+        98,
+        330,
+        198
+      ]
+    },
+    {
+      "op": "frame",
+      "object": 1732726,
+      "from": [
+        56,
+        510,
+        10,
+        10
+      ],
+      "to": [
+        53,
+        508,
+        14,
+        14
+      ]
+    },
+    {
+      "op": "frame",
+      "object": 1732747,
+      "from": [
+        452,
+        90,
+        361,
+        71
+      ],
+      "to": [
+        452,
+        91,
+        340,
+        68
+      ]
+    },
+    {
+      "op": "background",
+      "section": 1732567,
+      "from": "#FAF6EA",
+      "to": "#ECF5F3"
+    },
+    {
+      "op": "fill",
+      "object": 1732755,
+      "from": "#006D68",
+      "to": "#AD4A29"
+    },
+    {
+      "op": "set_text",
+      "storage": 1732746,
+      "old": "Luna moth",
+      "new": "Luna at dusk"
+    },
+    {
+      "op": "replace",
+      "storage": 1732754,
+      "old": "1",
+      "new": "A"
+    }
+  ]
+}

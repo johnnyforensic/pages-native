@@ -1,0 +1,820 @@
+{
+  "mode": "layout",
+  "paper": "Letter",
+  "orientation": "landscape",
+  "sections": [
+    {
+      "name": "Waymarks"
+    }
+  ],
+  "objects": [
+    {
+      "kind": "textbox",
+      "box": [
+        44,
+        24,
+        340,
+        23
+      ],
+      "text": "ROUTE DRAWING     /     FIELD KEY",
+      "style": "Caption edge"
+    },
+    {
+      "kind": "rectangle",
+      "box": [
+        48,
+        52,
+        696,
+        1
+      ],
+      "fill": "#006D68"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        44,
+        60,
+        660,
+        48
+      ],
+      "text": "Line styles and direction",
+      "style": "Chart heading"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        44,
+        103,
+        705,
+        28
+      ],
+      "text": "The symbols on the left mark the end of a path. The strokes on the right change its texture.",
+      "style": "Chart deck"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        44,
+        141,
+        245,
+        23
+      ],
+      "text": "ENDPOINTS",
+      "style": "Caption edge"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        412,
+        141,
+        230,
+        23
+      ],
+      "text": "STROKES",
+      "style": "Caption edge"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        44,
+        173,
+        148,
+        27
+      ],
+      "text": "Simple arrow",
+      "style": "Chart deck"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        412,
+        173,
+        148,
+        27
+      ],
+      "text": "Solid",
+      "style": "Chart deck"
+    },
+    {
+      "kind": "line",
+      "points": [
+        [
+          192,
+          186
+        ],
+        [
+          346,
+          186
+        ]
+      ],
+      "stroke": {
+        "pattern": "solid",
+        "width": 3,
+        "color": "#006D68"
+      },
+      "alt": "End mark Simple arrow",
+      "endpoints": {
+        "end": "simple_arrow"
+      }
+    },
+    {
+      "kind": "line",
+      "points": [
+        [
+          568,
+          186
+        ],
+        [
+          739,
+          186
+        ]
+      ],
+      "stroke": {
+        "pattern": "solid",
+        "width": 3,
+        "color": "#B55232"
+      },
+      "alt": "Stroke Solid"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        44,
+        207,
+        148,
+        27
+      ],
+      "text": "Filled arrow",
+      "style": "Chart deck"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        412,
+        207,
+        148,
+        27
+      ],
+      "text": "Short dash",
+      "style": "Chart deck"
+    },
+    {
+      "kind": "line",
+      "points": [
+        [
+          192,
+          220
+        ],
+        [
+          346,
+          220
+        ]
+      ],
+      "stroke": {
+        "pattern": "solid",
+        "width": 3,
+        "color": "#006D68"
+      },
+      "alt": "End mark Filled arrow",
+      "endpoints": {
+        "end": "filled_arrow"
+      }
+    },
+    {
+      "kind": "line",
+      "points": [
+        [
+          568,
+          220
+        ],
+        [
+          739,
+          220
+        ]
+      ],
+      "stroke": {
+        "pattern": "short",
+        "width": 3,
+        "color": "#B55232"
+      },
+      "alt": "Stroke Short dash"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        44,
+        241,
+        148,
+        27
+      ],
+      "text": "Open arrow",
+      "style": "Chart deck"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        412,
+        241,
+        148,
+        27
+      ],
+      "text": "Medium dash",
+      "style": "Chart deck"
+    },
+    {
+      "kind": "line",
+      "points": [
+        [
+          192,
+          254
+        ],
+        [
+          346,
+          254
+        ]
+      ],
+      "stroke": {
+        "pattern": "solid",
+        "width": 3,
+        "color": "#006D68"
+      },
+      "alt": "End mark Open arrow",
+      "endpoints": {
+        "end": "open_arrow"
+      }
+    },
+    {
+      "kind": "line",
+      "points": [
+        [
+          568,
+          254
+        ],
+        [
+          739,
+          254
+        ]
+      ],
+      "stroke": {
+        "pattern": "medium",
+        "width": 3,
+        "color": "#B55232"
+      },
+      "alt": "Stroke Medium dash"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        44,
+        275,
+        148,
+        27
+      ],
+      "text": "Inverted arrow",
+      "style": "Chart deck"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        412,
+        275,
+        148,
+        27
+      ],
+      "text": "Long dash",
+      "style": "Chart deck"
+    },
+    {
+      "kind": "line",
+      "points": [
+        [
+          192,
+          288
+        ],
+        [
+          346,
+          288
+        ]
+      ],
+      "stroke": {
+        "pattern": "solid",
+        "width": 3,
+        "color": "#006D68"
+      },
+      "alt": "End mark Inverted arrow",
+      "endpoints": {
+        "end": "inverted_arrow"
+      }
+    },
+    {
+      "kind": "line",
+      "points": [
+        [
+          568,
+          288
+        ],
+        [
+          739,
+          288
+        ]
+      ],
+      "stroke": {
+        "pattern": "long",
+        "width": 3,
+        "color": "#B55232"
+      },
+      "alt": "Stroke Long dash"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        44,
+        309,
+        148,
+        27
+      ],
+      "text": "Filled circle",
+      "style": "Chart deck"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        412,
+        309,
+        148,
+        27
+      ],
+      "text": "Rounded dash",
+      "style": "Chart deck"
+    },
+    {
+      "kind": "line",
+      "points": [
+        [
+          192,
+          322
+        ],
+        [
+          346,
+          322
+        ]
+      ],
+      "stroke": {
+        "pattern": "solid",
+        "width": 3,
+        "color": "#006D68"
+      },
+      "alt": "End mark Filled circle",
+      "endpoints": {
+        "end": "filled_circle"
+      }
+    },
+    {
+      "kind": "line",
+      "points": [
+        [
+          568,
+          322
+        ],
+        [
+          739,
+          322
+        ]
+      ],
+      "stroke": {
+        "pattern": "rounded",
+        "width": 3,
+        "color": "#B55232"
+      },
+      "alt": "Stroke Rounded dash"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        44,
+        343,
+        148,
+        27
+      ],
+      "text": "Open circle",
+      "style": "Chart deck"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        412,
+        343,
+        148,
+        27
+      ],
+      "text": "Chalk",
+      "style": "Chart deck"
+    },
+    {
+      "kind": "line",
+      "points": [
+        [
+          192,
+          356
+        ],
+        [
+          346,
+          356
+        ]
+      ],
+      "stroke": {
+        "pattern": "solid",
+        "width": 3,
+        "color": "#006D68"
+      },
+      "alt": "End mark Open circle",
+      "endpoints": {
+        "end": "open_circle"
+      }
+    },
+    {
+      "kind": "line",
+      "points": [
+        [
+          568,
+          356
+        ],
+        [
+          739,
+          356
+        ]
+      ],
+      "stroke": {
+        "pattern": "chalk",
+        "width": 8,
+        "color": "#B55232"
+      },
+      "alt": "Stroke Chalk"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        44,
+        377,
+        148,
+        27
+      ],
+      "text": "Filled square",
+      "style": "Chart deck"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        412,
+        377,
+        148,
+        27
+      ],
+      "text": "Feathered brush",
+      "style": "Chart deck"
+    },
+    {
+      "kind": "line",
+      "points": [
+        [
+          192,
+          390
+        ],
+        [
+          346,
+          390
+        ]
+      ],
+      "stroke": {
+        "pattern": "solid",
+        "width": 3,
+        "color": "#006D68"
+      },
+      "alt": "End mark Filled square",
+      "endpoints": {
+        "end": "filled_square"
+      }
+    },
+    {
+      "kind": "line",
+      "points": [
+        [
+          568,
+          390
+        ],
+        [
+          739,
+          390
+        ]
+      ],
+      "stroke": {
+        "pattern": "feathered",
+        "width": 8,
+        "color": "#B55232"
+      },
+      "alt": "Stroke Feathered brush"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        44,
+        411,
+        148,
+        27
+      ],
+      "text": "Open square",
+      "style": "Chart deck"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        412,
+        411,
+        148,
+        27
+      ],
+      "text": "Calligraphy",
+      "style": "Chart deck"
+    },
+    {
+      "kind": "line",
+      "points": [
+        [
+          192,
+          424
+        ],
+        [
+          346,
+          424
+        ]
+      ],
+      "stroke": {
+        "pattern": "solid",
+        "width": 3,
+        "color": "#006D68"
+      },
+      "alt": "End mark Open square",
+      "endpoints": {
+        "end": "open_square"
+      }
+    },
+    {
+      "kind": "line",
+      "points": [
+        [
+          568,
+          424
+        ],
+        [
+          739,
+          424
+        ]
+      ],
+      "stroke": {
+        "pattern": "calligraphy",
+        "width": 8,
+        "color": "#B55232"
+      },
+      "alt": "Stroke Calligraphy"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        44,
+        445,
+        148,
+        27
+      ],
+      "text": "Diamond",
+      "style": "Chart deck"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        412,
+        445,
+        148,
+        27
+      ],
+      "text": "Dry brush",
+      "style": "Chart deck"
+    },
+    {
+      "kind": "line",
+      "points": [
+        [
+          192,
+          458
+        ],
+        [
+          346,
+          458
+        ]
+      ],
+      "stroke": {
+        "pattern": "solid",
+        "width": 3,
+        "color": "#006D68"
+      },
+      "alt": "End mark Diamond",
+      "endpoints": {
+        "end": "filled_diamond"
+      }
+    },
+    {
+      "kind": "line",
+      "points": [
+        [
+          568,
+          458
+        ],
+        [
+          739,
+          458
+        ]
+      ],
+      "stroke": {
+        "pattern": "dry_brush",
+        "width": 8,
+        "color": "#B55232"
+      },
+      "alt": "Stroke Dry brush"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        44,
+        479,
+        148,
+        27
+      ],
+      "text": "Bar",
+      "style": "Chart deck"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        412,
+        479,
+        148,
+        27
+      ],
+      "text": "Pen",
+      "style": "Chart deck"
+    },
+    {
+      "kind": "line",
+      "points": [
+        [
+          192,
+          492
+        ],
+        [
+          346,
+          492
+        ]
+      ],
+      "stroke": {
+        "pattern": "solid",
+        "width": 3,
+        "color": "#006D68"
+      },
+      "alt": "End mark Bar",
+      "endpoints": {
+        "end": "line"
+      }
+    },
+    {
+      "kind": "line",
+      "points": [
+        [
+          568,
+          492
+        ],
+        [
+          739,
+          492
+        ]
+      ],
+      "stroke": {
+        "pattern": "pen",
+        "width": 8,
+        "color": "#B55232"
+      },
+      "alt": "Stroke Pen"
+    },
+    {
+      "kind": "rectangle",
+      "box": [
+        48,
+        518,
+        696,
+        1
+      ],
+      "fill": "#93AEA3"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        44,
+        546,
+        178,
+        23
+      ],
+      "text": "FOLLOW THE CURVE",
+      "style": "Caption edge"
+    },
+    {
+      "kind": "curve",
+      "points": [
+        [
+          205,
+          556
+        ],
+        [
+          260,
+          520,
+          329,
+          590,
+          408,
+          556
+        ]
+      ],
+      "stroke": {
+        "pattern": "solid",
+        "width": 3,
+        "color": "#006D68"
+      },
+      "alt": "Open curve with two markers",
+      "endpoints": {
+        "start": "filled_circle",
+        "end": "filled_arrow"
+      }
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        450,
+        546,
+        147,
+        23
+      ],
+      "text": "TURN AT THE CORNER",
+      "style": "Caption edge"
+    },
+    {
+      "kind": "polyline",
+      "points": [
+        [
+          600,
+          566
+        ],
+        [
+          668,
+          566
+        ],
+        [
+          668,
+          543
+        ],
+        [
+          732,
+          543
+        ]
+      ],
+      "stroke": {
+        "pattern": "solid",
+        "width": 3,
+        "color": "#B55232"
+      },
+      "alt": "Polyline with two markers",
+      "endpoints": {
+        "start": "open_circle",
+        "end": "simple_arrow"
+      }
+    }
+  ],
+  "styles": {
+    "Caption edge": {
+      "font": "Avenir Next",
+      "bold": true,
+      "size": 11,
+      "color": "#006D68"
+    },
+    "Chart heading": {
+      "font": "Georgia",
+      "size": 29,
+      "color": "#12333F"
+    },
+    "Chart deck": {
+      "font": "Avenir Next",
+      "size": 13,
+      "color": "#12333F"
+    },
+    "Chart note": {
+      "font": "Avenir Next",
+      "size": 11,
+      "color": "#4C616B"
+    }
+  }
+}

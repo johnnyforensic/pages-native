@@ -1,0 +1,173 @@
+{
+  "source_sha256": "6f66dc6df7f33d97c1e69f2879391a9f77c71696351f6ab1ecd5e75153643ae1",
+  "operations": [
+    {
+      "op": "link",
+      "storage": "body",
+      "at": 1214,
+      "old": "https://example.org/night-garden",
+      "new": "https://example.org/field-notes"
+    },
+    {
+      "op": "paragraph",
+      "storage": "body",
+      "at": 152,
+      "from": 1737635,
+      "to": 1737647
+    },
+    {
+      "op": "span",
+      "storage": "body",
+      "old": "a pale shape",
+      "style": 1737649
+    },
+    {
+      "op": "span",
+      "storage": "body",
+      "old": "brown moth",
+      "attributes": {
+        "italic": true,
+        "color": "#AD4A29"
+      }
+    },
+    {
+      "op": "insert_before",
+      "storage": "body",
+      "at": 134,
+      "before": "A landing at dusk",
+      "style": 1737635,
+      "paragraphs": [
+        "We drew the same moth at sunrise to compare its colors in daylight."
+      ]
+    },
+    {
+      "op": "replace",
+      "storage": "body",
+      "old": "The night garden",
+      "new": "The garden log"
+    },
+    {
+      "op": "set_text",
+      "storage": 1737655,
+      "old": "Fig. 1    A pale visitor above the fennel bed.",
+      "new": "Fig. 1    The visitor at sunrise."
+    },
+    {
+      "op": "replace",
+      "storage": 1737661,
+      "old": "an insect settles",
+      "new": "a moth settles"
+    },
+    {
+      "op": "replace",
+      "storage": 1732553,
+      "old": "GARDEN JOURNAL",
+      "new": "FIELD JOURNAL"
+    },
+    {
+      "op": "replace",
+      "storage": 1737681,
+      "old": "GARDEN JOURNAL",
+      "new": "FIELD JOURNAL"
+    },
+    {
+      "op": "cell",
+      "object": 1734844,
+      "row": 1,
+      "column": 3,
+      "old": "Minutes",
+      "new": "Time (min)"
+    },
+    {
+      "op": "cell",
+      "object": 1734844,
+      "row": 5,
+      "column": 1,
+      "old": "Mint",
+      "new": "Mint (return)"
+    },
+    {
+      "op": "cell",
+      "object": 1734844,
+      "row": 5,
+      "column": 2,
+      "old": 3,
+      "new": 5
+    },
+    {
+      "op": "cell",
+      "object": 1734844,
+      "row": 3,
+      "column": 4,
+      "old": true,
+      "new": false
+    },
+    {
+      "op": "image",
+      "object": 1737653,
+      "asset": "dawn",
+      "sha256": "1e5b70a0f14556a3143d7f1bac8ca74760437dd02e3b07a5d9da6805ef869287"
+    },
+    {
+      "op": "alt",
+      "object": 1737653,
+      "old": "Green moth with long tails against a moonlit garden.",
+      "new": "Green moth with long tails in the morning sun."
+    },
+    {
+      "op": "fill",
+      "object": 1737706,
+      "from": "#006D68",
+      "to": "#AD4A29"
+    },
+    {
+      "op": "move",
+      "object": 1737706,
+      "from": [
+        500,
+        81
+      ],
+      "to": [
+        490,
+        81
+      ]
+    },
+    {
+      "op": "frame",
+      "object": 1737702,
+      "from": [
+        516,
+        76,
+        21,
+        21
+      ],
+      "to": [
+        508,
+        75,
+        23,
+        23
+      ]
+    },
+    {
+      "op": "margins",
+      "from": {
+        "footer": 30
+      },
+      "to": {
+        "footer": 36
+      }
+    },
+    {
+      "op": "background",
+      "section": 1732568,
+      "from": null,
+      "to": "#FFFDF7"
+    },
+    {
+      "op": "background",
+      "section": 1737692,
+      "from": null,
+      "to": "#FFFDF7"
+    }
+  ]
+}

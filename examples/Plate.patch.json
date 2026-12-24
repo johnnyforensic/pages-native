@@ -1,0 +1,11 @@
+{
+  "source_sha256": "4f78cded1113a66c837ed429e29869bda9e6cf776de277ec9814c4f92b4652c1",
+  "operations": [
+    {
+      "op": "layout_copy",
+      "after": 0,
+      "section": 1732567,
+      "name": "Plate proof"
+    }
+  ]
+}

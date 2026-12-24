@@ -1,0 +1,125 @@
+{
+  "pages": 1,
+  "frames": true,
+  "markers": [
+    {
+      "page": 1,
+      "text": "A walk around the garden",
+      "region": [
+        72,
+        68,
+        493,
+        41
+      ],
+      "font": "Georgia",
+      "size": 28,
+      "color": "#12333F",
+      "align": "left"
+    },
+    {
+      "page": 1,
+      "text": "Location",
+      "region": [
+        72,
+        155,
+        162,
+        25
+      ],
+      "font": "AvenirNext-Bold",
+      "size": 12,
+      "color": "#FFFCEE",
+      "align": "center"
+    },
+    {
+      "page": 1,
+      "text": "East gate",
+      "region": [
+        76.4,
+        184,
+        144,
+        26
+      ],
+      "font": "AvenirNext-Bold",
+      "size": 12,
+      "color": "#006D68",
+      "align": "left"
+    },
+    {
+      "page": 1,
+      "text": "Lacewings",
+      "region": [
+        243,
+        155,
+        90,
+        25
+      ],
+      "font": "AvenirNext-Bold",
+      "size": 12,
+      "color": "#FFFCEE"
+    },
+    {
+      "page": 1,
+      "text": "Far hedge",
+      "region": [
+        76.4,
+        394,
+        144,
+        25
+      ],
+      "font": "AvenirNext-Bold",
+      "size": 12,
+      "color": "#006D68",
+      "align": "left"
+    },
+    {
+      "page": 1,
+      "text": "Table 1 Counts from eight stops along the east path.",
+      "region": [
+        72,
+        432,
+        648,
+        27
+      ],
+      "font": "HelveticaNeue-Light",
+      "size": 12,
+      "color": "#000000",
+      "align": "center"
+    }
+  ],
+  "pixels": [
+    {
+      "page": 1,
+      "point": [
+        85,
+        169
+      ],
+      "color": "#006D68"
+    },
+    {
+      "page": 1,
+      "point": [
+        135,
+        216
+      ],
+      "color": "#DDF1E6"
+    },
+    {
+      "page": 1,
+      "point": [
+        585,
+        342
+      ],
+      "color": "#F9F6ED"
+    }
+  ],
+  "tables": [
+    {
+      "object": 1734844,
+      "page": 1,
+      "origin": [
+        72,
+        155
+      ]
+    }
+  ]
+}

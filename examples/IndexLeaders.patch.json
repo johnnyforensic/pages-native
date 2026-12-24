@@ -1,0 +1,18 @@
+{
+  "source_sha256": "e071944151dc51ac380109485ed3d143b6acfa415c244b5788833f79b4c517ff",
+  "operations": [
+    {
+      "op": "contents_style",
+      "object": 1732653,
+      "level": 1,
+      "scope": "document",
+      "attributes": {
+        "font": "Avenir Next",
+        "bold": true,
+        "color": "#285574",
+        "size": 16,
+        "leader": "."
+      }
+    }
+  ]
+}

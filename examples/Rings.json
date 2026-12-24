@@ -1,0 +1,172 @@
+{
+  "mode": "layout",
+  "orientation": "landscape",
+  "paper": "Letter",
+  "sections": [
+    {
+      "name": "Field notes"
+    }
+  ],
+  "styles": {
+    "Caption edge": {
+      "font": "Avenir Next",
+      "bold": true,
+      "size": 11,
+      "color": "#006D68"
+    },
+    "Chart heading": {
+      "font": "Georgia",
+      "size": 29,
+      "color": "#12333F"
+    },
+    "Chart deck": {
+      "font": "Avenir Next",
+      "size": 13,
+      "color": "#12333F"
+    },
+    "Chart note": {
+      "font": "Avenir Next",
+      "size": 11,
+      "color": "#4C616B"
+    }
+  },
+  "chart_palette": [
+    "#006D68",
+    "#B55232",
+    "#E29C3E",
+    "#395B7C",
+    "#68ADA8",
+    "#7B649D"
+  ],
+  "objects": [
+    {
+      "kind": "textbox",
+      "box": [
+        48,
+        30,
+        700,
+        26
+      ],
+      "text": "GARDEN SURVEY     /     EVENING COUNTS",
+      "style": "Caption edge"
+    },
+    {
+      "kind": "rectangle",
+      "box": [
+        52,
+        60,
+        688,
+        1
+      ],
+      "fill": "#006D68"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        48,
+        72,
+        688,
+        50
+      ],
+      "style": "Chart heading",
+      "text": "Fennel accounts for 37% of visits"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        48,
+        118,
+        690,
+        30
+      ],
+      "style": "Chart deck",
+      "text": "Fennel and thyme together accounted for 50 of the 76 visits across four herb beds."
+    },
+    {
+      "kind": "chart",
+      "type": "donut",
+      "box": [
+        253,
+        187,
+        286,
+        286
+      ],
+      "grid": {
+        "rows": [
+          "Mint",
+          "Fennel",
+          "Sage",
+          "Thyme"
+        ],
+        "columns": [
+          "Evening visits"
+        ],
+        "values": [
+          [
+            16
+          ],
+          [
+            28
+          ],
+          [
+            10
+          ],
+          [
+            22
+          ]
+        ]
+      },
+      "alt": "Counts from the garden survey",
+      "format": {
+        "title": "76 visits",
+        "show_title": true,
+        "legend": false,
+        "title_position": "center",
+        "rotation": 24,
+        "inner_radius": 55,
+        "leader_type": "angled",
+        "segments": {
+          "all": {
+            "distance": 118,
+            "names": true,
+            "decimals": 1,
+            "leader": {
+              "visible": true,
+              "color": "#38575A",
+              "width": 1
+            }
+          }
+        },
+        "text": {
+          "face": "AvenirNext-DemiBold",
+          "sizes": {
+            "12": 13.3,
+            "30": 23,
+            "32": 24
+          }
+        }
+      }
+    },
+    {
+      "kind": "rectangle",
+      "box": [
+        52,
+        534,
+        688,
+        1
+      ],
+      "fill": "#B7D6D2"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        48,
+        545,
+        690,
+        46
+      ],
+      "text": "Each segment shows the share of visits to one herb bed during the same 30-minute period. The counts are illustrative.",
+      "style": "Chart note"
+    }
+  ]
+}

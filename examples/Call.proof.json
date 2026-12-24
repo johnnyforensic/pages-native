@@ -1,0 +1,26 @@
+{
+  "pages": 1,
+  "note_pages": [
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "markers": [
+    {
+      "text": "Time signal.",
+      "page": 1,
+      "color": "#285574",
+      "size": 11,
+      "font": "HelveticaNeue-Bold"
+    },
+    {
+      "text": "field form",
+      "page": 1
+    }
+  ]
+}

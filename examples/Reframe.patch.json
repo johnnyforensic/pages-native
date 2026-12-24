@@ -1,0 +1,42 @@
+{
+  "source_sha256": "c103fe21784dcb49b655b305e19f4ead92e0b067ada908c5a797319349e11332",
+  "operations": [
+    {
+      "op": "mask",
+      "object": 1732696,
+      "from": "e0ab1d485b225eafe60869ba454a2b006a2972b843f6d48574ec09514f66dc59",
+      "to": "reset"
+    },
+    {
+      "op": "mask",
+      "object": 1732704,
+      "from": "25337aa673820675293e6819a4cb188f7d5b6e452deef8a143b689046fa62d55",
+      "to": {
+        "shape": "rounded",
+        "box": [
+          33,
+          5,
+          94,
+          86
+        ],
+        "radius": 4
+      }
+    },
+    {
+      "op": "mask",
+      "object": 1732760,
+      "from": "cc792ac6fb0d31afb2b149ab5716cb3f6c5b1e14cada96964e1a8cc349a9112f",
+      "to": {
+        "shape": "star",
+        "box": [
+          28,
+          0,
+          96,
+          96
+        ],
+        "points": 5,
+        "inner": 0.36
+      }
+    }
+  ]
+}

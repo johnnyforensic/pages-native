@@ -1,0 +1,22 @@
+{
+  "pages": 3,
+  "markers": [
+    {
+      "page": 1,
+      "text": "First light"
+    },
+    {
+      "page": 1,
+      "text": "Nightfall"
+    },
+    {
+      "page": 2,
+      "text": "First light"
+    },
+    {
+      "page": 3,
+      "text": "Nightfall"
+    }
+  ],
+  "contents": true
+}

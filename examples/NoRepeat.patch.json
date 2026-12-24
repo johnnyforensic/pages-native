@@ -1,0 +1,15 @@
+{
+  "source_sha256": "19f77a81d43d9122aaf5dbf622b9cd891f95df1a3c753098ccfc1781137e0247",
+  "operations": [
+    {
+      "op": "table_bands",
+      "object": 1734844,
+      "from": {
+        "repeat_headers": true
+      },
+      "to": {
+        "repeat_headers": false
+      }
+    }
+  ]
+}

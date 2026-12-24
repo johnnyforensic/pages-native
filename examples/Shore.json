@@ -1,0 +1,303 @@
+{
+  "margins": {
+    "top": 81,
+    "left": 60,
+    "right": 60,
+    "bottom": 68
+  },
+  "header": {
+    "left": "SHORE NOTES    /    A PRACTICE BOOK",
+    "right": "02    •    LOW TIDE",
+    "style": "Label text"
+  },
+  "footer": {
+    "left": "SAMPLE OBSERVATIONS",
+    "right": "{page}    /    {pages}",
+    "style": "Label text"
+  },
+  "styles": {
+    "Label text": {
+      "base": "Header & Footer",
+      "font": "Avenir Next",
+      "size": 9,
+      "bold": true,
+      "color": "#27675C"
+    },
+    "Headline": {
+      "font": "Georgia",
+      "color": "#163C4B",
+      "size": 32,
+      "space_after": 15,
+      "leading": {
+        "mode": "exactly",
+        "value": 38
+      }
+    },
+    "Deck": {
+      "font": "Georgia",
+      "color": "#0B6D62",
+      "size": 15.5,
+      "italic": true,
+      "space_after": 23,
+      "leading": {
+        "mode": "at_least",
+        "value": 21
+      }
+    },
+    "Main": {
+      "font": "Georgia",
+      "size": 14.5,
+      "leading": {
+        "mode": "between",
+        "value": 3.5
+      },
+      "hyphenate": false,
+      "widows": true,
+      "color": "#163C4B",
+      "space_after": 16
+    },
+    "Sidebar": {
+      "font": "Avenir Next",
+      "size": 13.25,
+      "color": "#183C4B",
+      "space_before": 12,
+      "space_after": 16,
+      "leading": {
+        "mode": "at_least",
+        "value": 18
+      }
+    },
+    "Kicker": {
+      "font": "Avenir Next",
+      "size": 11,
+      "bold": true,
+      "color": "#8B4226",
+      "border": {
+        "sides": [
+          "top"
+        ],
+        "pattern": "square",
+        "color": "#AA6240",
+        "width": 1.4,
+        "offset": 8
+      },
+      "space_before": 21,
+      "space_after": 8
+    },
+    "First": {
+      "font": "Avenir Next",
+      "size": 11,
+      "bold": true,
+      "color": "#8B4226",
+      "space_after": 6
+    },
+    "Band": {
+      "font": "Avenir Next",
+      "size": 11,
+      "bold": true,
+      "color": "#FFFFFF",
+      "fill": "#0D625D",
+      "space_before": 17,
+      "space_after": 11,
+      "leading": {
+        "mode": "at_least",
+        "value": 28
+      },
+      "tabs": [
+        {
+          "at": 13
+        },
+        {
+          "at": 237,
+          "align": "center"
+        },
+        {
+          "at": 349,
+          "align": "center"
+        },
+        {
+          "at": 450,
+          "align": "center"
+        }
+      ]
+    },
+    "Data": {
+      "font": "Avenir Next",
+      "size": 14,
+      "color": "#113745",
+      "tabs": [
+        {
+          "at": 238,
+          "align": "decimal",
+          "leader": "."
+        },
+        {
+          "at": 350,
+          "align": "decimal"
+        },
+        {
+          "at": 450,
+          "align": "decimal"
+        }
+      ],
+      "space_after": 18,
+      "border": {
+        "sides": [
+          "bottom"
+        ],
+        "pattern": "square",
+        "color": "#B7CACA",
+        "width": 0.65,
+        "offset": 8
+      }
+    },
+    "Prompt": {
+      "font": "Georgia",
+      "size": 15,
+      "italic": true,
+      "space_before": 23,
+      "space_after": 20,
+      "color": "#00554E",
+      "left_indent": 18,
+      "first_indent": 18,
+      "right_indent": 12,
+      "border": {
+        "sides": [
+          "left"
+        ],
+        "pattern": "square",
+        "color": "#147768",
+        "width": 2,
+        "offset": 6
+      },
+      "leading": {
+        "mode": "exactly",
+        "value": 20
+      }
+    }
+  },
+  "sections": [
+    {
+      "name": "A walk at low tide",
+      "background": "#FBFAF4",
+      "columns": {
+        "widths": [
+          292,
+          164
+        ],
+        "gaps": [
+          36
+        ]
+      },
+      "blocks": [
+        {
+          "style": "Headline",
+          "text": "The line the sea leaves behind"
+        },
+        {
+          "style": "Deck",
+          "text": "Follow yesterday’s tide mark and see what the waves carried ashore."
+        },
+        {
+          "style": "Main",
+          "text": "A ribbon of seaweed lies above the wet sand. In places it is barely a trace. Farther along, it gathers in high heaps."
+        },
+        {
+          "style": "Main",
+          "text": "One knot of brown weed holds half a mussel shell, a white feather and a coil of fine green thread. I crouch beside it and wait. A tiny gray hopper jumps from under the shell."
+        },
+        {
+          "style": "Main",
+          "text": "I draw the curve of the strandline and mark three places where the weed changes color. At each one I measure the width of the line and the depth of the drift."
+        },
+        {
+          "style": "Main",
+          "text": "By the time I turn back, the waves have reached my footprints. A strip of sand separates the sea from the weed."
+        },
+        {
+          "style": "First",
+          "text": "IN YOUR POCKET",
+          "break_before": "column"
+        },
+        {
+          "style": "Sidebar",
+          "text": "A short ruler, a soft pencil and a notebook small enough to hold in one hand. A clip will keep the pages still."
+        },
+        {
+          "style": "Kicker",
+          "text": "WHERE TO LOOK"
+        },
+        {
+          "style": "Sidebar",
+          "text": "Begin on the dry side. Look for a gap where the wind has lifted the seaweed. Start your sketch there."
+        },
+        {
+          "style": "Kicker",
+          "text": "WHAT TO RECORD"
+        },
+        {
+          "style": "Sidebar",
+          "text": "Measure across the line, then from the sand to the highest strand. Use centimeters for both. Count any shells in sight."
+        },
+        {
+          "style": "Kicker",
+          "text": "ONE MORE DETAIL"
+        },
+        {
+          "style": "Sidebar",
+          "text": "Make a drawing of something caught in the drift. Include the shape of the shadow it casts. Leave the object where you found it."
+        }
+      ]
+    },
+    {
+      "name": "A record of the drift",
+      "background": "#FBFAF4",
+      "blocks": [
+        {
+          "style": "Headline",
+          "text": "Reading the drift"
+        },
+        {
+          "style": "Deck",
+          "text": "Three stops along the water, measured on the same walk."
+        },
+        {
+          "style": "Main",
+          "text": "The middle stretch of beach is sheltered by a low wall. The seaweed there forms a short, deep bank. At the exposed end, the wind has teased it out across the sand."
+        },
+        {
+          "style": "Band",
+          "text": "\tLOCATION\tWIDTH (cm)\tDEPTH (cm)\tSHELLS"
+        },
+        {
+          "style": "Data",
+          "text": "Dune path\t31.5\t3.0\t4"
+        },
+        {
+          "style": "Data",
+          "text": "Old wall\t19.25\t11.75\t18"
+        },
+        {
+          "style": "Data",
+          "text": "Exposed point\t102.0\t1.25\t2"
+        },
+        {
+          "style": "Prompt",
+          "text": "Which stop would look busiest from a distance? Would you give the same answer if you were counting shells?"
+        },
+        {
+          "style": "Kicker",
+          "text": "TRY IT AGAIN"
+        },
+        {
+          "style": "Main",
+          "text": "Choose one stretch of beach and draw it from the same spot on two visits. Mark the waterline, the edge of the seaweed and a landmark that stays put."
+        },
+        {
+          "style": "Main",
+          "text": "Add the time to each drawing. To compare the two, start at the landmark and trace the changes out toward the water."
+        }
+      ]
+    }
+  ]
+}

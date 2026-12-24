@@ -1,0 +1,58 @@
+{
+  "pages": 1,
+  "markers": [
+    {
+      "text": "Measure the garden",
+      "page": 1
+    },
+    {
+      "text": "0.25",
+      "page": 1
+    }
+  ],
+  "pixels": [
+    {
+      "page": 1,
+      "point": [
+        425,
+        145
+      ],
+      "color": "#A2E5C7"
+    },
+    {
+      "page": 1,
+      "point": [
+        425,
+        175
+      ],
+      "color": "#F5F5F5"
+    },
+    {
+      "page": 1,
+      "point": [
+        425,
+        205
+      ],
+      "color": "#A2E5C7"
+    },
+    {
+      "page": 1,
+      "point": [
+        425,
+        235
+      ],
+      "color": "#FFD995"
+    }
+  ],
+  "tables": [
+    {
+      "page": 1,
+      "object": 1734844,
+      "origin": [
+        72,
+        110
+      ]
+    }
+  ],
+  "frames": true
+}

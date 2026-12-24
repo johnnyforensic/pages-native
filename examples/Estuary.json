@@ -1,0 +1,162 @@
+{
+  "styles": {
+    "Table title": {
+      "font": "Georgia",
+      "size": 28,
+      "color": "#173A32",
+      "space_after": 13
+    },
+    "Introduction": {
+      "font": "Avenir Next",
+      "size": 12,
+      "color": "#243C36",
+      "line_spacing": 1.2,
+      "space_after": 16
+    },
+    "Heading cell": {
+      "font": "Avenir Next",
+      "size": 12,
+      "color": "#FFFFFF",
+      "bold": true
+    },
+    "Section cell": {
+      "font": "Avenir Next",
+      "size": 12,
+      "color": "#1C594C",
+      "bold": true
+    },
+    "Field cell": {
+      "font": "Avenir Next",
+      "size": 12,
+      "color": "#134B44"
+    }
+  },
+  "sections": [
+    {
+      "blocks": [
+        {
+          "style": "Table title",
+          "text": "Water along the estuary"
+        },
+        {
+          "style": "Introduction",
+          "text": "Each gauge records the height of the water relative to its local tide mark. A blank means the observer could not reach the gauge."
+        },
+        {
+          "table": [
+            [
+              "Station",
+              "Gauge",
+              "Date",
+              "Height"
+            ],
+            [
+              "Marsh",
+              "E1",
+              {
+                "date": "2024-02-29T06:00:00"
+              },
+              -12.5
+            ],
+            [
+              "South pier",
+              "E2",
+              {
+                "date": "2024-03-01T06:00:00"
+              },
+              -0.25
+            ],
+            [
+              "North pier",
+              "E3",
+              {
+                "date": "2024-03-02T06:00:00"
+              },
+              0
+            ],
+            [
+              "Boathouse",
+              "E4",
+              {
+                "date": "2024-03-03T06:00:00"
+              },
+              0.25
+            ],
+            [
+              "Causeway",
+              "E5",
+              {
+                "date": "2024-03-04T06:00:00"
+              },
+              1.5
+            ],
+            [
+              "Inlet",
+              "E6",
+              {
+                "date": "2024-03-05T06:00:00"
+              },
+              71.85
+            ],
+            [
+              "Bridge",
+              "E7",
+              {
+                "date": "2024-03-06T06:00:00"
+              },
+              1250.5
+            ],
+            [
+              "Headland",
+              "E8",
+              {
+                "date": "2024-03-07T06:00:00"
+              },
+              null
+            ]
+          ],
+          "column_widths": [
+            116,
+            90,
+            150,
+            112
+          ],
+          "row_heights": [
+            36,
+            35,
+            35,
+            35,
+            35,
+            35,
+            35,
+            35,
+            35
+          ],
+          "header_style": "Heading cell",
+          "label_style": "Section cell",
+          "cell_style": "Field cell",
+          "header_fill": "#13584A",
+          "stripe_fill": "#E5F4E9",
+          "caption": "Heights are rounded to the nearest millimetre for display.",
+          "formats": {
+            "B2:B9": {
+              "kind": "custom_text",
+              "name": "Site tag",
+              "suffix": " east"
+            },
+            "C2:C9": {
+              "kind": "custom_date",
+              "name": "Reading time",
+              "suffix": " dawn"
+            },
+            "D2:D8": {
+              "kind": "custom_number",
+              "name": "Height",
+              "suffix": " mm"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

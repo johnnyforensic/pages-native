@@ -1,0 +1,52 @@
+{
+  "sections": [
+    {
+      "blocks": [
+        {
+          "style": "Title",
+          "text": "Listening at dusk"
+        },
+        {
+          "runs": [
+            "Start before the first call.",
+            {
+              "note": {
+                "paragraphs": [
+                  [
+                    {
+                      "text": "Time signal. ",
+                      "bold": true,
+                      "color": "#285574"
+                    },
+                    "Use a watch synchronized that afternoon."
+                  ],
+                  "Round observations to the nearest minute."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "runs": [
+            "Wait until the birds settle.",
+            {
+              "note": {
+                "runs": [
+                  "Keep a copy of the ",
+                  {
+                    "text": "field form",
+                    "link": "https://example.org/field-form"
+                  },
+                  "."
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "text": "If rain begins, record the time and return to shelter."
+        }
+      ]
+    }
+  ]
+}

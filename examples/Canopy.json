@@ -1,0 +1,190 @@
+{
+  "mode": "layout",
+  "orientation": "landscape",
+  "paper": "Letter",
+  "sections": [
+    {
+      "name": "Field notes"
+    }
+  ],
+  "styles": {
+    "Caption edge": {
+      "font": "Avenir Next",
+      "bold": true,
+      "size": 11,
+      "color": "#006D68"
+    },
+    "Chart heading": {
+      "font": "Georgia",
+      "size": 29,
+      "color": "#12333F"
+    },
+    "Chart deck": {
+      "font": "Avenir Next",
+      "size": 13,
+      "color": "#12333F"
+    },
+    "Chart note": {
+      "font": "Avenir Next",
+      "size": 11,
+      "color": "#4C616B"
+    }
+  },
+  "chart_palette": [
+    "#006D68",
+    "#B55232",
+    "#E29C3E",
+    "#395B7C",
+    "#68ADA8",
+    "#7B649D"
+  ],
+  "objects": [
+    {
+      "kind": "textbox",
+      "box": [
+        48,
+        30,
+        700,
+        26
+      ],
+      "text": "POLLINATOR WATCH     /     MORNING AND EVENING",
+      "style": "Caption edge"
+    },
+    {
+      "kind": "rectangle",
+      "box": [
+        52,
+        60,
+        688,
+        1
+      ],
+      "fill": "#006D68"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        48,
+        72,
+        688,
+        50
+      ],
+      "style": "Chart heading",
+      "text": "Fennel led both observations"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        48,
+        118,
+        690,
+        30
+      ],
+      "style": "Chart deck",
+      "text": "The evening count reached 39 at fennel. Dill was the only herb to attract more visits in the morning."
+    },
+    {
+      "kind": "chart",
+      "type": "radar",
+      "box": [
+        256,
+        210,
+        280,
+        280
+      ],
+      "grid": {
+        "rows": [
+          "Morning",
+          "Evening"
+        ],
+        "columns": [
+          "Mint",
+          "Fennel",
+          "Sage",
+          "Thyme",
+          "Dill"
+        ],
+        "values": [
+          [
+            18,
+            29,
+            12,
+            26,
+            34
+          ],
+          [
+            21,
+            39,
+            28,
+            33,
+            24
+          ]
+        ]
+      },
+      "alt": "Sage gained the most visits. Fennel had the highest count in both observations.",
+      "format": {
+        "rotation": 18,
+        "grid_shape": "curved",
+        "value_axis": {
+          "minimum": 0,
+          "maximum": 40,
+          "major_steps": 4,
+          "show_minimum": false,
+          "major_grid": {
+            "color": "#B8CBCA"
+          }
+        },
+        "category_axis": {
+          "distance": 6,
+          "radial_lines": {
+            "color": "#BCD0CB",
+            "width": 1
+          }
+        },
+        "series": {
+          "1": {
+            "symbol": "circle",
+            "symbol_size": 9
+          },
+          "2": {
+            "symbol": "diamond",
+            "symbol_size": 10
+          }
+        },
+        "text": {
+          "face": "AvenirNext-DemiBold",
+          "sizes": {
+            "10": 12,
+            "12": 13
+          }
+        }
+      },
+      "legend_box": [
+        -177,
+        -198,
+        354,
+        15
+      ]
+    },
+    {
+      "kind": "rectangle",
+      "box": [
+        52,
+        534,
+        688,
+        1
+      ],
+      "fill": "#B7D6D2"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        48,
+        545,
+        690,
+        46
+      ],
+      "text": "The four rings mark 10, 20, 30 and 40 visits per half hour. Each spoke represents one herb bed. Counts are illustrative.",
+      "style": "Chart note"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "source_sha256": "a264afeaa26d7cf0cf2f31786bebe385c56186cc0c7e77510b3beeb5886da7f2",
+  "operations": [
+    {
+      "op": "remove_note",
+      "storage": "body",
+      "at": 35,
+      "note": 1732656,
+      "old": "Avoid places near street lights."
+    }
+  ]
+}

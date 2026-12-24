@@ -1,0 +1,99 @@
+{
+  "pages": 1,
+  "frames": true,
+  "markers": [
+    {
+      "page": 1,
+      "text": "EVENING WATCH",
+      "region": [
+        230,
+        61,
+        130,
+        27
+      ],
+      "font": "AvenirNext-Bold",
+      "size": 12,
+      "color": "#FFFCEE"
+    },
+    {
+      "page": 1,
+      "text": "Hang the sheet",
+      "region": [
+        48,
+        141,
+        221,
+        39
+      ],
+      "font": "Georgia",
+      "size": 26,
+      "color": "#12333F",
+      "align": "left"
+    },
+    {
+      "page": 1,
+      "text": "Watch the edge",
+      "region": [
+        290.44,
+        141,
+        221,
+        39
+      ],
+      "font": "Georgia",
+      "size": 26,
+      "color": "#12333F",
+      "align": "left"
+    },
+    {
+      "page": 1,
+      "text": "Pack the kit",
+      "region": [
+        532.88,
+        141,
+        210,
+        39
+      ],
+      "font": "Georgia",
+      "size": 26,
+      "color": "#12333F",
+      "align": "left"
+    },
+    {
+      "page": 1,
+      "text": "WATCHER",
+      "region": [
+        48,
+        514,
+        200,
+        22
+      ],
+      "font": "AvenirNext-Bold",
+      "size": 10,
+      "color": "#006D68",
+      "align": "left"
+    },
+    {
+      "page": 1,
+      "text": "FINISH TIME",
+      "region": [
+        533,
+        514,
+        200,
+        22
+      ],
+      "font": "AvenirNext-Bold",
+      "size": 10,
+      "color": "#006D68",
+      "align": "left"
+    }
+  ],
+  "pixels": [
+    {
+      "page": 1,
+      "point": [
+        55,
+        70
+      ],
+      "color": "#006D68"
+    }
+  ]
+}

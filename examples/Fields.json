@@ -1,0 +1,171 @@
+{
+  "styles": {
+    "Specimen": {
+      "font": "Georgia",
+      "size": 13,
+      "color": "#163D3A",
+      "space_before": 7,
+      "space_after": 7,
+      "line_spacing": 1.25
+    },
+    "LabelLine": {
+      "font": "Avenir Next",
+      "size": 10,
+      "bold": true,
+      "color": "#AC5436",
+      "space_before": 14,
+      "space_after": 2
+    },
+    "Display": {
+      "font": "Georgia",
+      "size": 26,
+      "color": "#163D3A",
+      "space_before": 7,
+      "space_after": 13,
+      "line_spacing": 1.25
+    }
+  },
+  "header": {
+    "left": "ORCHARD CIRCLE",
+    "right": "{page} / {pages}"
+  },
+  "sections": [
+    {
+      "blocks": [
+        {
+          "style": "LabelLine",
+          "text": "A SEASONAL INVITATION"
+        },
+        {
+          "style": "Display",
+          "text": "An evening in the orchard"
+        },
+        {
+          "style": "Specimen",
+          "runs": [
+            {
+              "date": "2027-05-12"
+            }
+          ]
+        },
+        {
+          "style": "Specimen",
+          "runs": [
+            "Dear ",
+            {
+              "merge": "first_name"
+            },
+            " ",
+            {
+              "merge": "last_name"
+            },
+            ","
+          ]
+        },
+        {
+          "style": "Specimen",
+          "runs": [
+            "Join us to count the bats as they fly out of the old barn. Start with the ",
+            {
+              "jump": "checklist",
+              "text": "packing list"
+            },
+            " before you leave home. Meet at the east gate at seven."
+          ]
+        },
+        {
+          "style": "LabelLine",
+          "text": "CONTACT CARD"
+        },
+        {
+          "style": "Specimen",
+          "runs": [
+            {
+              "merge": "full_name"
+            },
+            "    /    ",
+            {
+              "merge": "job_title"
+            },
+            "    /    ",
+            {
+              "merge": "company"
+            }
+          ]
+        },
+        {
+          "style": "Specimen",
+          "runs": [
+            {
+              "merge": "home_email"
+            },
+            "    /    ",
+            {
+              "merge": "mobile_phone"
+            }
+          ]
+        },
+        {
+          "style": "Specimen",
+          "runs": [
+            "Home     ",
+            {
+              "merge": "home_address"
+            }
+          ]
+        },
+        {
+          "style": "Specimen",
+          "runs": [
+            "Work       ",
+            {
+              "merge": "work_address"
+            }
+          ]
+        },
+        {
+          "style": "LabelLine",
+          "runs": [
+            "PAGE ",
+            {
+              "field": "page"
+            },
+            " OF ",
+            {
+              "field": "pages"
+            }
+          ]
+        },
+        {
+          "style": "Display",
+          "break_before": "page",
+          "runs": [
+            {
+              "bookmark": "checklist",
+              "text": "Packing list"
+            }
+          ]
+        },
+        {
+          "style": "Specimen",
+          "list": "bullet",
+          "text": "A folding chair and a warm layer"
+        },
+        {
+          "style": "Specimen",
+          "list": "bullet",
+          "text": "A watch for timing the first flight"
+        },
+        {
+          "style": "Specimen",
+          "list": "bullet",
+          "text": "A pencil and a notebook"
+        },
+        {
+          "style": "Specimen",
+          "text": "We will provide maps and red lights at the gate."
+        }
+      ]
+    }
+  ]
+}

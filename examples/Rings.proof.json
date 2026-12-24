@@ -1,0 +1,57 @@
+{
+  "pages": 1,
+  "frames": true,
+  "markers": [
+    {
+      "text": "Fennel accounts",
+      "page": 1
+    },
+    {
+      "text": "Mint",
+      "page": 1
+    },
+    {
+      "text": "Thyme",
+      "page": 1
+    },
+    {
+      "text": "Sage",
+      "page": 1
+    },
+    {
+      "text": "21.1%",
+      "page": 1
+    },
+    {
+      "text": "36.8%",
+      "page": 1
+    },
+    {
+      "text": "13.2%",
+      "page": 1
+    },
+    {
+      "text": "28.9%",
+      "page": 1
+    },
+    {
+      "page": 1,
+      "text": "76 visits",
+      "occurrence": 2,
+      "font": "AvenirNext-DemiBold",
+      "size": 13.3
+    }
+  ],
+  "ink": [
+    {
+      "page": 1,
+      "region": [
+        253,
+        187,
+        286,
+        286
+      ],
+      "minimum": 42000
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "pages": 1,
+  "markers": [
+    {
+      "text": "Counting winter birds",
+      "page": 1
+    },
+    {
+      "text": "Survey notes",
+      "page": 1
+    }
+  ],
+  "pixels": [
+    {
+      "page": 1,
+      "point": [
+        142,
+        133
+      ],
+      "color": "#095047"
+    },
+    {
+      "page": 1,
+      "point": [
+        415,
+        167
+      ],
+      "color": "#095047"
+    },
+    {
+      "page": 1,
+      "point": [
+        216,
+        204
+      ],
+      "color": "#DCF1E9"
+    },
+    {
+      "page": 1,
+      "point": [
+        346,
+        234
+      ],
+      "color": "#EEF4E1"
+    },
+    {
+      "page": 1,
+      "point": [
+        362,
+        327
+      ],
+      "color": "#166355"
+    }
+  ],
+  "tables": [
+    {
+      "object": 1734844,
+      "page": 1,
+      "origin": [
+        72,
+        118
+      ]
+    }
+  ]
+}

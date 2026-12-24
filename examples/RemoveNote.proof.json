@@ -1,0 +1,22 @@
+{
+  "pages": 2,
+  "note_pages": [
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      2
+    ]
+  ],
+  "markers": [
+    {
+      "text": "Note the time",
+      "page": 1
+    }
+  ],
+  "absent": [
+    "Avoid places"
+  ]
+}

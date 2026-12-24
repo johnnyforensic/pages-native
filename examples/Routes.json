@@ -1,0 +1,237 @@
+{
+  "mode": "flow",
+  "paper": "Letter",
+  "facing_pages": true,
+  "show_ligatures": false,
+  "hyphenate": true,
+  "margins": {
+    "top": 94,
+    "bottom": 72,
+    "left": 88,
+    "right": 60,
+    "header": 40,
+    "footer": 33
+  },
+  "styles": {
+    "Folio": {
+      "font": "Avenir Next",
+      "bold": true,
+      "size": 9.5,
+      "tracking": 12,
+      "color": "#276963"
+    },
+    "TitleRun": {
+      "font": "Georgia",
+      "size": 41,
+      "color": "#123F42",
+      "space_before": 10,
+      "space_after": 23
+    },
+    "Lead": {
+      "font": "Georgia",
+      "italic": true,
+      "size": 18,
+      "color": "#29635E",
+      "line_spacing": 1.19,
+      "space_after": 26
+    },
+    "Copy": {
+      "font": "Georgia",
+      "size": 14,
+      "color": "#203C40",
+      "line_spacing": 1.22,
+      "space_after": 15
+    },
+    "LabelRun": {
+      "font": "Avenir Next",
+      "bold": true,
+      "size": 11,
+      "color": "#A44625",
+      "tracking": 14,
+      "space_before": 16,
+      "space_after": 9
+    },
+    "Specimen": {
+      "font": "Avenir Next",
+      "size": 13.5,
+      "italic": true,
+      "color": "#196257",
+      "space_before": 5,
+      "space_after": 15
+    }
+  },
+  "header": {
+    "style": "Folio",
+    "right": "NIGHT ROUTES     /     FIELD NOTES"
+  },
+  "footer": {
+    "style": "Folio",
+    "right": "{page}   /   {pages}"
+  },
+  "verso": {
+    "header": {
+      "style": "Folio",
+      "left": "MOTH SURVEY     /     OBSERVATIONS"
+    },
+    "footer": {
+      "style": "Folio",
+      "left": "{page}   /   {pages}"
+    }
+  },
+  "sections": [
+    {
+      "name": "Field method",
+      "background": "#F9F5E9",
+      "number_format": "lower-roman",
+      "hide_first": true,
+      "start_at": 1,
+      "blocks": [
+        {
+          "style": "LabelRun",
+          "text": "A  FIELD  GUIDE     /     01"
+        },
+        {
+          "style": "TitleRun",
+          "text": "Night routes"
+        },
+        {
+          "style": "Lead",
+          "text": "Two short walks through the same garden, from the last hour of daylight to the first of morning."
+        },
+        {
+          "image": "night",
+          "width": 448,
+          "alt": "A green moth against a dark sky."
+        },
+        {
+          "style": "LabelRun",
+          "text": "THE  OBSERVATION  WINDOW"
+        },
+        {
+          "style": "Copy",
+          "text": "Visit the same patch for ten minutes at a time. Count each landing, even if a moth returns to the same flower. Keep separate notes for insects that fly past."
+        },
+        {
+          "style": "LabelRun",
+          "text": "BEFORE  YOU  BEGIN",
+          "break_before": "page"
+        },
+        {
+          "style": "TitleRun",
+          "text": "A route to repeat"
+        },
+        {
+          "style": "Lead",
+          "text": "The route begins at the east gate. Keep the walking direction and the length of each stop constant."
+        },
+        {
+          "style": "Copy",
+          "text": "Choose a starting point you can recognize in low light. The hinges on the old gate mark ours. From there, the gravel path runs toward the fennel bed and curves back along the wall."
+        },
+        {
+          "style": "LabelRun",
+          "text": "01     CHOOSE  THREE  STOPS"
+        },
+        {
+          "style": "Copy",
+          "text": "At the gate, note the direction of the wind. At the fennel bed, count arrivals. At the wall, look for silhouettes against the pale stone."
+        },
+        {
+          "style": "Specimen",
+          "text": "Carry a small notebook, a pencil, a watch and a folded map of the path."
+        },
+        {
+          "style": "LabelRun",
+          "text": "02     KEEP  THE  LIGHT  LOW"
+        },
+        {
+          "style": "Copy",
+          "text": "Pause before starting the clock. Give your eyes time to adjust and keep the beam of your lamp on the path. The scent of mint is a useful landmark at the bend."
+        },
+        {
+          "style": "LabelRun",
+          "text": "03     RECORD  THE  CONDITIONS"
+        },
+        {
+          "style": "Copy",
+          "text": "Note the temperature, cloud cover and any rain. These details help explain why a familiar patch can be very quiet on one visit and busy on the next."
+        }
+      ]
+    },
+    {
+      "name": "Walks",
+      "background": "#FFFEF8",
+      "number_format": "decimal",
+      "start_at": 1,
+      "start_on": "right",
+      "blocks": [
+        {
+          "style": "LabelRun",
+          "text": "WALK  ONE     /     DUSK"
+        },
+        {
+          "style": "TitleRun",
+          "text": "The eastern gate"
+        },
+        {
+          "style": "Lead",
+          "text": "The first moths arrive before the sky has lost its color. Look just above the flowers."
+        },
+        {
+          "style": "Copy",
+          "text": "At the gate, the stems moved in the breeze. One pale moth followed the path toward the bed, then disappeared behind the rosemary. We waited for the minute hand to reach the top of the dial."
+        },
+        {
+          "style": "LabelRun",
+          "text": "FIRST  TEN  MINUTES"
+        },
+        {
+          "style": "Copy",
+          "text": "Three moths landed on the fennel. Each chose a different flower head. We marked the landing time in the left column of the notebook and the departure time on the right."
+        },
+        {
+          "style": "Specimen",
+          "text": "18:42     First landing      /      18:49     Last departure"
+        },
+        {
+          "style": "LabelRun",
+          "text": "A  DETAIL  TO  CHECK"
+        },
+        {
+          "style": "Copy",
+          "text": "The palest wings were easiest to follow against the dark hedge. Repeat this stop from the same angle to keep the background constant."
+        },
+        {
+          "style": "Copy",
+          "text": "Draw a small outline beside each entry. A forked tail or a row of spots can help you recognize a returning visitor before it lands."
+        },
+        {
+          "style": "LabelRun",
+          "text": "WALK  TWO     /     DAWN",
+          "break_before": "page"
+        },
+        {
+          "style": "TitleRun",
+          "text": "Along the wall"
+        },
+        {
+          "style": "Lead",
+          "text": "In daylight, return to the places that were difficult to see. Look for the marks that helped you find your way."
+        },
+        {
+          "image": "dawn",
+          "width": 448,
+          "alt": "The green moth and garden in daylight."
+        },
+        {
+          "style": "LabelRun",
+          "text": "END  OF  THE  ROUTE"
+        },
+        {
+          "style": "Copy",
+          "text": "The pale stone wall still held the outline of a moth. We drew the curve of each wing and noted its height above the path. At the gate we compared these notes with the evening sketch."
+        }
+      ]
+    }
+  ]
+}

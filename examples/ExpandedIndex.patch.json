@@ -1,0 +1,16 @@
+{
+  "source_sha256": "643e3205573c201ad42ebf1b65ba99a921b85bb7b5e0e443d8609e88e3a2d257",
+  "operations": [
+    {
+      "op": "contents_levels",
+      "object": 1732653,
+      "from": 1,
+      "to": 2,
+      "pages": [
+        2,
+        2,
+        3
+      ]
+    }
+  ]
+}

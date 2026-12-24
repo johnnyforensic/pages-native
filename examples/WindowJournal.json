@@ -1,0 +1,382 @@
+{
+  "mode": "layout",
+  "sections": [
+    {
+      "name": "Looking in",
+      "background": "#FCFAF5"
+    },
+    {
+      "name": "Looking out",
+      "background": "#FCFAF5"
+    }
+  ],
+  "styles": {
+    "Folio": {
+      "font": "Avenir Next",
+      "bold": true,
+      "size": 10,
+      "color": "#12685F"
+    },
+    "Number": {
+      "font": "Avenir Next",
+      "bold": true,
+      "size": 10,
+      "color": "#12685F",
+      "align": "right"
+    },
+    "Lead": {
+      "font": "Georgia",
+      "size": 34,
+      "color": "#173C4D",
+      "leading": {
+        "mode": "exactly",
+        "value": 40
+      }
+    },
+    "Trail": {
+      "font": "Georgia",
+      "italic": true,
+      "size": 15,
+      "color": "#166357",
+      "leading": {
+        "mode": "exactly",
+        "value": 21
+      }
+    },
+    "Visit": {
+      "font": "Georgia",
+      "size": 14.75,
+      "color": "#173543",
+      "space_after": 14,
+      "leading": {
+        "mode": "exactly",
+        "value": 21
+      },
+      "widows": true,
+      "hyphenate": false
+    }
+  },
+  "objects": [
+    {
+      "kind": "textbox",
+      "page": 1,
+      "box": [
+        53,
+        37,
+        354,
+        20
+      ],
+      "insets": 0,
+      "text": "NIGHT GARDEN     /     A WINDOW JOURNAL",
+      "style": "Folio"
+    },
+    {
+      "kind": "textbox",
+      "page": 1,
+      "box": [
+        407,
+        37,
+        152,
+        20
+      ],
+      "insets": 0,
+      "text": "01      /      DUSK",
+      "style": "Number"
+    },
+    {
+      "kind": "rectangle",
+      "page": 1,
+      "box": [
+        53,
+        59,
+        506,
+        1.3
+      ],
+      "fill": "#478278"
+    },
+    {
+      "kind": "rectangle",
+      "page": 1,
+      "box": [
+        53,
+        727,
+        506,
+        1.3
+      ],
+      "fill": "#478278"
+    },
+    {
+      "kind": "textbox",
+      "page": 1,
+      "box": [
+        53,
+        740,
+        400,
+        20
+      ],
+      "insets": 0,
+      "text": "OBSERVATION    01     /     FROM THE KITCHEN",
+      "style": "Folio"
+    },
+    {
+      "kind": "textbox",
+      "page": 1,
+      "box": [
+        477,
+        740,
+        82,
+        20
+      ],
+      "insets": 0,
+      "text": "1   /   2",
+      "style": "Number"
+    },
+    {
+      "kind": "textbox",
+      "page": 2,
+      "box": [
+        53,
+        37,
+        354,
+        20
+      ],
+      "insets": 0,
+      "text": "NIGHT GARDEN     /     A WINDOW JOURNAL",
+      "style": "Folio"
+    },
+    {
+      "kind": "textbox",
+      "page": 2,
+      "box": [
+        407,
+        37,
+        152,
+        20
+      ],
+      "insets": 0,
+      "text": "02      /      DAWN",
+      "style": "Number"
+    },
+    {
+      "kind": "rectangle",
+      "page": 2,
+      "box": [
+        53,
+        59,
+        506,
+        1.3
+      ],
+      "fill": "#478278"
+    },
+    {
+      "kind": "rectangle",
+      "page": 2,
+      "box": [
+        53,
+        727,
+        506,
+        1.3
+      ],
+      "fill": "#478278"
+    },
+    {
+      "kind": "textbox",
+      "page": 2,
+      "box": [
+        53,
+        740,
+        400,
+        20
+      ],
+      "insets": 0,
+      "text": "OBSERVATION    02     /     FROM THE PORCH",
+      "style": "Folio"
+    },
+    {
+      "kind": "textbox",
+      "page": 2,
+      "box": [
+        477,
+        740,
+        82,
+        20
+      ],
+      "insets": 0,
+      "text": "2   /   2",
+      "style": "Number"
+    },
+    {
+      "kind": "textbox",
+      "page": 1,
+      "box": [
+        53,
+        84,
+        247,
+        90
+      ],
+      "insets": 0,
+      "text": "Outside the circle of light",
+      "style": "Lead"
+    },
+    {
+      "kind": "textbox",
+      "page": 1,
+      "box": [
+        53,
+        177,
+        235,
+        58
+      ],
+      "insets": 0,
+      "text": "A pencil, a porch lamp and the marks on an envelope.",
+      "style": "Trail"
+    },
+    {
+      "kind": "image",
+      "box": [
+        320,
+        88,
+        239,
+        143.4
+      ],
+      "asset": "moth",
+      "alt": "A pale moth in a dark garden."
+    },
+    {
+      "kind": "textbox",
+      "page": 2,
+      "box": [
+        320,
+        84,
+        247,
+        90
+      ],
+      "insets": 0,
+      "text": "A second look",
+      "style": "Lead"
+    },
+    {
+      "kind": "textbox",
+      "page": 2,
+      "box": [
+        320,
+        177,
+        235,
+        58
+      ],
+      "insets": 0,
+      "text": "Morning reveals a narrow ledge under the glass.",
+      "style": "Trail"
+    },
+    {
+      "kind": "image",
+      "page": 2,
+      "box": [
+        53,
+        88,
+        239,
+        143.4
+      ],
+      "asset": "dawn",
+      "alt": "A pale moth against early light."
+    },
+    {
+      "kind": "thread",
+      "frames": [
+        {
+          "page": 1,
+          "box": [
+            53,
+            263,
+            239,
+            439
+          ],
+          "insets": 0
+        },
+        {
+          "page": 1,
+          "box": [
+            320,
+            263,
+            239,
+            439
+          ],
+          "insets": 0
+        },
+        {
+          "page": 2,
+          "box": [
+            53,
+            263,
+            239,
+            439
+          ],
+          "insets": 0
+        },
+        {
+          "page": 2,
+          "box": [
+            320,
+            263,
+            239,
+            439
+          ],
+          "insets": 0
+        }
+      ],
+      "blocks": [
+        {
+          "style": "Visit",
+          "runs": [
+            {
+              "text": "At seven",
+              "bold": true,
+              "color": "#0C6559"
+            },
+            " the first moth settles on the window beside the sink. It is the color of bread crust, with a white half circle on each wing. My reflection covers it when I lean forward. I have to stand back to see it clearly."
+          ]
+        },
+        {
+          "style": "Visit",
+          "text": "Outside, the porch lamp casts a bright oval on the wall. The moth is just beyond the edge. I find a second one where the glass meets the wood and a third in the crease of a leaf."
+        },
+        {
+          "style": "Visit",
+          "text": "I want to know what I miss when I look only at that oval. I draw the window on the back of an envelope and divide it into four panes. Each moth gets a dot. A small cross beside the dot means I saw it land."
+        },
+        {
+          "style": "Visit",
+          "text": "By the time I finish the drawing the first moth has gone. I leave its dot in place and write the time next to it. The porch has grown quiet enough that I can hear the latch move in the wind."
+        },
+        {
+          "style": "Visit",
+          "text": "Later I come back with a chair. I sit far enough from the glass to see the bottom panes. A narrow gray moth climbs the frame in little starts, pausing every few steps. When it reaches a fleck of old paint, I lose it."
+        },
+        {
+          "style": "Visit",
+          "text": "A drift of seeds blows past. For a moment I put down the pencil. A seed and a moth can travel the same way in a gust of wind. Only one of them will grip the glass when it lands."
+        },
+        {
+          "style": "Visit",
+          "text": "At dawn the envelope is on the table, held flat by a spoon. I count seven dots in the lower panes and one at the top. Two of the marks are so close that the ink has run together."
+        },
+        {
+          "style": "Visit",
+          "text": "In daylight I can see the ledge I missed last night. It runs across the lower edge of the window, just wide enough to catch a row of dry leaves. The gray moth is still there, on the underside of the ledge."
+        },
+        {
+          "style": "Visit",
+          "text": "I take the envelope outside and hold it against the window. The dots I drew for the bottom left corner belong on the right. I turn the paper over. In the light I can see my marks through it."
+        },
+        {
+          "style": "Visit",
+          "text": "Now I can match a dot to a chip in the paint, and another to the tip of the leaf. Beside the two marks that ran together I write a question. Did I see two moths there, or the same one twice?"
+        },
+        {
+          "style": "Visit",
+          "text": "Tonight I will make two drawings. One will show the window from the kitchen. For the other, I will take the chair outside."
+        }
+      ]
+    }
+  ]
+}

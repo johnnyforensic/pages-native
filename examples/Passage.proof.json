@@ -1,0 +1,132 @@
+{
+  "pages": 1,
+  "markers": [
+    {
+      "text": "Reading the chart",
+      "page": 1
+    },
+    {
+      "text": "A harbour in three marks",
+      "page": 1
+    },
+    {
+      "text": "The green diamond marks the reef.",
+      "page": 1
+    }
+  ],
+  "pixels": [
+    {
+      "page": 1,
+      "point": [
+        70,
+        395
+      ],
+      "color": "#103D50"
+    },
+    {
+      "page": 1,
+      "point": [
+        532,
+        366
+      ],
+      "color": "#103D50"
+    },
+    {
+      "page": 1,
+      "point": [
+        256,
+        482
+      ],
+      "color": "#DDECE8"
+    },
+    {
+      "page": 1,
+      "point": [
+        308,
+        345
+      ],
+      "color": "#DDECE8"
+    },
+    {
+      "page": 1,
+      "point": [
+        250,
+        350
+      ],
+      "color": "#12746E"
+    },
+    {
+      "page": 1,
+      "point": [
+        101.49,
+        429.48
+      ],
+      "color": "#103D50"
+    },
+    {
+      "page": 1,
+      "point": [
+        139.84,
+        450.74
+      ],
+      "color": "#103D50"
+    },
+    {
+      "page": 1,
+      "point": [
+        183.71,
+        460.62
+      ],
+      "color": "#103D50"
+    },
+    {
+      "page": 1,
+      "point": [
+        231.76,
+        460.97
+      ],
+      "color": "#103D50"
+    },
+    {
+      "page": 1,
+      "point": [
+        282.63,
+        453.63
+      ],
+      "color": "#103D50"
+    },
+    {
+      "page": 1,
+      "point": [
+        334.96,
+        440.43
+      ],
+      "color": "#103D50"
+    },
+    {
+      "page": 1,
+      "point": [
+        387.42,
+        423.23
+      ],
+      "color": "#103D50"
+    },
+    {
+      "page": 1,
+      "point": [
+        438.64,
+        403.86
+      ],
+      "color": "#103D50"
+    },
+    {
+      "page": 1,
+      "point": [
+        487.29,
+        384.17
+      ],
+      "color": "#103D50"
+    }
+  ],
+  "frames": true
+}

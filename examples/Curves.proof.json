@@ -1,0 +1,104 @@
+{
+  "pages": 1,
+  "markers": [
+    {
+      "text": "Joining curves",
+      "page": 1
+    },
+    {
+      "text": "THE POINTS WHERE THE SEGMENTS MEET",
+      "page": 1
+    }
+  ],
+  "pixels": [
+    {
+      "page": 1,
+      "point": [
+        75,
+        460
+      ],
+      "color": "#FBF8EF"
+    },
+    {
+      "page": 1,
+      "point": [
+        125,
+        454
+      ],
+      "color": "#12746E"
+    },
+    {
+      "page": 1,
+      "point": [
+        302,
+        566
+      ],
+      "color": "#C05F3B"
+    },
+    {
+      "page": 1,
+      "point": [
+        490,
+        558
+      ],
+      "color": "#103D50"
+    },
+    {
+      "page": 1,
+      "point": [
+        100,
+        288
+      ],
+      "color": "#B44932"
+    },
+    {
+      "page": 1,
+      "point": [
+        243,
+        300
+      ],
+      "color": "#B44932"
+    },
+    {
+      "page": 1,
+      "point": [
+        445,
+        280
+      ],
+      "color": "#B44932"
+    },
+    {
+      "page": 1,
+      "point": [
+        514,
+        288
+      ],
+      "color": "#B44932"
+    },
+    {
+      "page": 1,
+      "point": [
+        161,
+        237
+      ],
+      "color": "#13746B"
+    },
+    {
+      "page": 1,
+      "point": [
+        339,
+        358
+      ],
+      "color": "#13746B"
+    },
+    {
+      "page": 1,
+      "point": [
+        479,
+        256
+      ],
+      "color": "#13746B"
+    }
+  ],
+  "frames": true
+}

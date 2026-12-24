@@ -1,0 +1,69 @@
+{
+  "sections": [
+    {
+      "blocks": [
+        {
+          "style": "Title",
+          "text": "Measure the garden"
+        },
+        {
+          "table": [
+            [
+              "Visit",
+              "Measured",
+              "Sample",
+              "Share"
+            ],
+            [
+              "Spring",
+              1234.875,
+              81.125,
+              0.325
+            ],
+            [
+              "Summer",
+              -15.25,
+              -1.875,
+              0.25
+            ],
+            [
+              "Autumn",
+              0,
+              8.75,
+              0.55
+            ],
+            [
+              "Winter",
+              9213.1284,
+              15.5,
+              0.125
+            ]
+          ],
+          "column_widths": [
+            90,
+            140,
+            112,
+            126
+          ],
+          "row_height": 30,
+          "highlighting": {
+            "D2:D5": [
+              {
+                "when": "gt",
+                "value": 0.25,
+                "fill": "#A2E5C7",
+                "color": "#035936"
+              },
+              {
+                "when": "lt",
+                "value": 0.25,
+                "fill": "#FFD995",
+                "color": "#762600"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

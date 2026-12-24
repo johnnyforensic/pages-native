@@ -1,0 +1,171 @@
+{
+  "styles": {
+    "Specimen": {
+      "font": "Georgia",
+      "size": 13,
+      "color": "#163D3A",
+      "space_before": 7,
+      "space_after": 7,
+      "line_spacing": 1.25
+    },
+    "Note label": {
+      "font": "Avenir Next",
+      "size": 10,
+      "bold": true,
+      "color": "#AC5436",
+      "space_before": 14,
+      "space_after": 2
+    },
+    "Display": {
+      "font": "Georgia",
+      "size": 26,
+      "color": "#163D3A",
+      "space_before": 7,
+      "space_after": 13,
+      "line_spacing": 1.25
+    },
+    "Lead": {
+      "font": "Georgia",
+      "size": 13,
+      "color": "#163D3A",
+      "space_before": 9,
+      "space_after": 7,
+      "line_spacing": 1.16
+    }
+  },
+  "sections": [
+    {
+      "background": "#FBFAF4",
+      "blocks": [
+        {
+          "style": "Note label",
+          "text": "FIELD NOTES    /    TYPE STUDY"
+        },
+        {
+          "style": "Display",
+          "text": "When the garden goes quiet"
+        },
+        {
+          "style": "Lead",
+          "drop_cap": {
+            "lines": 3,
+            "characters": 1
+          },
+          "text": "Moths settled on the wall by the porch lamp. The last light had drained from the sky, and the slow hum of traffic was all we could hear. We tipped a small tray of water onto the step and watched a second group gather around the edge."
+        },
+        {
+          "style": "Note label",
+          "text": "CASE"
+        },
+        {
+          "style": "Specimen",
+          "runs": [
+            {
+              "text": "Garden light",
+              "caps": "small"
+            },
+            "     ",
+            {
+              "text": "the rise of a moth",
+              "caps": "title"
+            },
+            "     ",
+            {
+              "text": "over the wall",
+              "caps": "start"
+            }
+          ]
+        },
+        {
+          "style": "Note label",
+          "text": "NUMBERS AND BASELINES"
+        },
+        {
+          "style": "Specimen",
+          "runs": [
+            "A 12 m",
+            {
+              "text": "2",
+              "baseline": "super"
+            },
+            " bed     •     H",
+            {
+              "text": "2",
+              "baseline": "sub"
+            },
+            "O     •     step ",
+            {
+              "text": "up",
+              "baseline_shift": 3
+            },
+            " and ",
+            {
+              "text": "down",
+              "baseline_shift": -3
+            }
+          ]
+        },
+        {
+          "style": "Note label",
+          "text": "LIGATURES AND SPACING"
+        },
+        {
+          "style": "Specimen",
+          "runs": [
+            {
+              "text": "office",
+              "ligatures": "none"
+            },
+            "     ",
+            {
+              "text": "office",
+              "ligatures": "all"
+            },
+            "     ",
+            {
+              "text": "fireflies",
+              "tracking": 10
+            },
+            "     ",
+            {
+              "text": "fireflies",
+              "tracking": -3
+            }
+          ]
+        },
+        {
+          "style": "Note label",
+          "text": "EDGES AND SHADOWS"
+        },
+        {
+          "style": "Display",
+          "runs": [
+            {
+              "text": "Wings",
+              "outline": {
+                "color": "#AB5736",
+                "width": 0.55
+              }
+            },
+            "     ",
+            {
+              "text": "Petals",
+              "shadow": {
+                "color": "#CBA891"
+              }
+            }
+          ]
+        },
+        {
+          "style": "Lead",
+          "drop_cap": {
+            "preset": 2,
+            "lines": 3,
+            "characters": 2
+          },
+          "text": "At dawn the wall was empty again. Only a faint ring of damp stone remained. We swept a few leaves from the porch and marked the hour on the last page of the notebook. A wren called once from the far side of the hedge."
+        }
+      ]
+    }
+  ]
+}

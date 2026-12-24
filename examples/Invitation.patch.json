@@ -1,0 +1,20 @@
+{
+  "source_sha256": "c067ea8db79ca9bc528e187dd6819f4844e276d7927be814bfc50b0709daea01",
+  "operations": [
+    {
+      "op": "personalize",
+      "count": 9,
+      "values": {
+        "first_name": "Jun",
+        "last_name": "Rivera",
+        "full_name": "Jun Rivera",
+        "job_title": "Field guide",
+        "company": "Orchard Circle",
+        "home_email": "jun@example.invalid",
+        "mobile_phone": "202 555 0148",
+        "home_address": "Box 21, Woodbine",
+        "work_address": "East Gate, Orchard Circle"
+      }
+    }
+  ]
+}

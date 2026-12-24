@@ -1,0 +1,63 @@
+{
+  "source_sha256": "4dec08ce1526e92afc41c74957861190ed853ef7743ef3c18cb1bd88dd317a47",
+  "operations": [
+    {
+      "op": "line_points",
+      "object": 1732711,
+      "from": "6ba77141fb7814e6001d65b8591ca1c2759784bf373405fb9f118f30629c0459",
+      "to": {
+        "kind": "curve",
+        "points": [
+          [
+            70,
+            395
+          ],
+          [
+            180,
+            487,
+            365,
+            477,
+            532,
+            366
+          ]
+        ]
+      }
+    },
+    {
+      "op": "reshape",
+      "object": 1732701,
+      "from": "e306f61fab97c92475180ee0eb091ebf86110c8a06ed2e22d216ba057634be7f",
+      "to": {
+        "kind": "star",
+        "parameters": {
+          "points": 6,
+          "inner": 0.53
+        }
+      }
+    },
+    {
+      "op": "reshape",
+      "object": 1732744,
+      "from": "96fe50e8e5f494531b3b6724371b13d23313cca437e44ae400c42a6e3cbf7d1e",
+      "to": {
+        "kind": "star",
+        "parameters": {
+          "points": 6,
+          "inner": 0.53
+        }
+      }
+    },
+    {
+      "op": "alt",
+      "object": 1732701,
+      "old": "A green diamond marks the shallow reef.",
+      "new": "A green star marks the shallow reef."
+    },
+    {
+      "op": "replace",
+      "storage": 1732747,
+      "old": "diamond",
+      "new": "star"
+    }
+  ]
+}

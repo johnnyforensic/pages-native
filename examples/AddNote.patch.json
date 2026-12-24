@@ -1,0 +1,12 @@
+{
+  "source_sha256": "48de58e26e1be7b4bac5ac08024b5000e997d2853e31582e15f669180f7c7a29",
+  "operations": [
+    {
+      "op": "add_note",
+      "storage": "body",
+      "at": 64,
+      "after": "horizon.",
+      "text": "Stand still for the first minute."
+    }
+  ]
+}

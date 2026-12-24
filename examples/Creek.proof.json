@@ -1,0 +1,91 @@
+{
+  "pages": 1,
+  "frames": true,
+  "markers": [
+    {
+      "text": "Crossing the footbridge",
+      "page": 1,
+      "font": "Georgia",
+      "size": 33,
+      "align": "left",
+      "region": [
+        63,
+        76,
+        467,
+        52
+      ]
+    },
+    {
+      "text": "soft pencil",
+      "page": 1,
+      "font": "AvenirNext-Bold",
+      "size": 14
+    },
+    {
+      "text": "1. Begin",
+      "page": 1
+    },
+    {
+      "text": "1.1. Draw",
+      "page": 1
+    },
+    {
+      "text": "1.2. Mark",
+      "page": 1
+    },
+    {
+      "text": "2. Pause",
+      "page": 1
+    },
+    {
+      "text": "2.1. Pick",
+      "page": 1
+    },
+    {
+      "text": "2.1.1. Mark",
+      "page": 1
+    },
+    {
+      "text": "2.1.2. Add",
+      "page": 1
+    },
+    {
+      "text": "2.2. Watch",
+      "page": 1
+    },
+    {
+      "text": "3. Finish",
+      "page": 1
+    },
+    {
+      "text": "✦ Circle",
+      "page": 1
+    },
+    {
+      "text": "✦ Note",
+      "page": 1
+    }
+  ],
+  "ink": [
+    {
+      "page": 1,
+      "region": [
+        62,
+        201,
+        20,
+        25
+      ],
+      "minimum": 85
+    },
+    {
+      "page": 1,
+      "region": [
+        62,
+        230,
+        20,
+        25
+      ],
+      "minimum": 85
+    }
+  ]
+}

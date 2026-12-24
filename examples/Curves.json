@@ -1,0 +1,463 @@
+{
+  "mode": "layout",
+  "sections": [
+    {
+      "name": "Joining curves",
+      "background": "#FBF8EF"
+    }
+  ],
+  "styles": {
+    "Small": {
+      "font": "Avenir Next",
+      "size": 10,
+      "bold": true,
+      "color": "#00705E"
+    },
+    "Large": {
+      "font": "Georgia",
+      "size": 37,
+      "color": "#173744"
+    },
+    "Label2": {
+      "font": "Georgia",
+      "size": 19,
+      "color": "#173744"
+    },
+    "Text2": {
+      "font": "Avenir Next",
+      "size": 13,
+      "color": "#234A54"
+    }
+  },
+  "objects": [
+    {
+      "kind": "textbox",
+      "box": [
+        44,
+        34,
+        480,
+        25
+      ],
+      "style": "Small",
+      "text": "DRAWING     /     PLATE 03"
+    },
+    {
+      "kind": "line",
+      "points": [
+        [
+          48,
+          68
+        ],
+        [
+          564,
+          68
+        ]
+      ],
+      "stroke": {
+        "color": "#218474",
+        "width": 1,
+        "pattern": "solid"
+      }
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        42,
+        82,
+        530,
+        60
+      ],
+      "style": "Large",
+      "text": "Joining curves"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        43,
+        148,
+        517,
+        53
+      ],
+      "style": "Text2",
+      "text": "A smooth line can pass through several different kinds of segment. The path below begins and ends with a short straight line."
+    },
+    {
+      "kind": "rectangle",
+      "box": [
+        48,
+        218,
+        516,
+        157
+      ],
+      "fill": "#DDECE8"
+    },
+    {
+      "kind": "curve",
+      "points": [
+        [
+          65,
+          288
+        ],
+        [
+          100,
+          288
+        ],
+        [
+          160,
+          181,
+          243,
+          300
+        ],
+        [
+          293,
+          375,
+          385,
+          387,
+          445,
+          280
+        ],
+        [
+          480,
+          228,
+          514,
+          288
+        ],
+        [
+          547,
+          288
+        ]
+      ],
+      "stroke": {
+        "width": 4,
+        "color": "#13746B"
+      }
+    },
+    {
+      "kind": "ellipse",
+      "box": [
+        95,
+        283,
+        10,
+        10
+      ],
+      "fill": "#B44932"
+    },
+    {
+      "kind": "ellipse",
+      "box": [
+        238,
+        295,
+        10,
+        10
+      ],
+      "fill": "#B44932"
+    },
+    {
+      "kind": "ellipse",
+      "box": [
+        440,
+        275,
+        10,
+        10
+      ],
+      "fill": "#B44932"
+    },
+    {
+      "kind": "ellipse",
+      "box": [
+        509,
+        283,
+        10,
+        10
+      ],
+      "fill": "#B44932"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        44,
+        382,
+        514,
+        33
+      ],
+      "style": "Small",
+      "text": "01     /     THE POINTS WHERE THE SEGMENTS MEET"
+    },
+    {
+      "kind": "node_path",
+      "box": [
+        58,
+        443,
+        124,
+        135
+      ],
+      "fill": "#12746E",
+      "alt": "An oval drawn with four pairs of handles.",
+      "contours": [
+        [
+          {
+            "anchor": [
+              0.5,
+              0
+            ],
+            "node_code": 3,
+            "incoming": [
+              0.21,
+              0
+            ],
+            "outgoing": [
+              0.79,
+              0
+            ]
+          },
+          {
+            "anchor": [
+              1,
+              0.5
+            ],
+            "node_code": 3,
+            "incoming": [
+              1,
+              0.21
+            ],
+            "outgoing": [
+              1,
+              0.79
+            ]
+          },
+          {
+            "anchor": [
+              0.5,
+              1
+            ],
+            "node_code": 3,
+            "incoming": [
+              0.79,
+              1
+            ],
+            "outgoing": [
+              0.21,
+              1
+            ]
+          },
+          {
+            "anchor": [
+              0,
+              0.5
+            ],
+            "node_code": 3,
+            "incoming": [
+              0,
+              0.79
+            ],
+            "outgoing": [
+              0,
+              0.21
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "kind": "node_path",
+      "box": [
+        241,
+        443,
+        124,
+        135
+      ],
+      "fill": "#C05F3B",
+      "alt": "The lower end of the oval comes to a point.",
+      "contours": [
+        [
+          {
+            "anchor": [
+              0.5,
+              0
+            ],
+            "node_code": 3,
+            "incoming": [
+              0.28,
+              0
+            ],
+            "outgoing": [
+              0.72,
+              0
+            ]
+          },
+          {
+            "anchor": [
+              1,
+              0.5
+            ],
+            "node_code": 3,
+            "incoming": [
+              1,
+              0.22
+            ],
+            "outgoing": [
+              1,
+              0.78
+            ]
+          },
+          [
+            0.5,
+            1
+          ],
+          {
+            "anchor": [
+              0,
+              0.5
+            ],
+            "node_code": 3,
+            "incoming": [
+              0,
+              0.78
+            ],
+            "outgoing": [
+              0,
+              0.22
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "kind": "node_path",
+      "box": [
+        424,
+        443,
+        124,
+        135
+      ],
+      "fill": "#103D50",
+      "alt": "A broad base rises to a single point.",
+      "contours": [
+        [
+          [
+            0.5,
+            0
+          ],
+          {
+            "anchor": [
+              1,
+              0.76
+            ],
+            "node_code": 3,
+            "incoming": [
+              1,
+              0.52
+            ],
+            "outgoing": [
+              1,
+              1
+            ]
+          },
+          {
+            "anchor": [
+              0.5,
+              1
+            ],
+            "node_code": 3,
+            "incoming": [
+              0.86,
+              1
+            ],
+            "outgoing": [
+              0.14,
+              1
+            ]
+          },
+          {
+            "anchor": [
+              0,
+              0.76
+            ],
+            "node_code": 3,
+            "incoming": [
+              0,
+              1
+            ],
+            "outgoing": [
+              0,
+              0.52
+            ]
+          }
+        ]
+      ]
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        53,
+        598,
+        164,
+        25
+      ],
+      "style": "Small",
+      "text": "02    /    SMOOTH"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        236,
+        598,
+        164,
+        25
+      ],
+      "style": "Small",
+      "text": "03    /    CORNER"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        419,
+        598,
+        152,
+        25
+      ],
+      "style": "Small",
+      "text": "04    /    TAPER"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        43,
+        643,
+        516,
+        62
+      ],
+      "style": "Text2",
+      "text": "Look for the change in the outline as a round end becomes a corner. Each shape keeps its own editable points and handles."
+    },
+    {
+      "kind": "line",
+      "points": [
+        [
+          48,
+          724
+        ],
+        [
+          564,
+          724
+        ]
+      ],
+      "stroke": {
+        "color": "#218474",
+        "width": 1,
+        "pattern": "solid"
+      }
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        45,
+        736,
+        520,
+        30
+      ],
+      "style": "Small",
+      "text": "DRAWING ARCHIVE     /     STUDIES IN FORM"
+    }
+  ]
+}

@@ -1,0 +1,297 @@
+{
+  "styles": {
+    "Page heading": {
+      "font": "Georgia",
+      "size": 25,
+      "color": "#253051",
+      "space_after": 12
+    },
+    "Note": {
+      "font": "Avenir Next",
+      "size": 12,
+      "color": "#293454",
+      "space_after": 13
+    },
+    "Divider": {
+      "font": "Avenir Next",
+      "size": 8,
+      "space_after": 2
+    }
+  },
+  "sections": [
+    {
+      "blocks": [
+        {
+          "style": "Page heading",
+          "text": "Orchard visits"
+        },
+        {
+          "style": "Note",
+          "text": "Each visit records the number of birds seen before midday. The final row gives the daily total."
+        },
+        {
+          "table": [
+            [
+              "Location",
+              "Tuesday",
+              "Thursday",
+              "Saturday"
+            ],
+            [
+              "Willow",
+              4,
+              3,
+              2
+            ],
+            [
+              "Bramble",
+              2,
+              8,
+              7
+            ],
+            [
+              "Hawthorn",
+              3,
+              1,
+              4
+            ],
+            [
+              "Total",
+              9,
+              12,
+              13
+            ]
+          ],
+          "row_height": 25,
+          "footer_rows": 1,
+          "show_title": true,
+          "name": "Cedar Spring",
+          "preset": "gray"
+        },
+        {
+          "text": "",
+          "style": "Divider"
+        },
+        {
+          "table": [
+            [
+              "Location",
+              "Tuesday",
+              "Thursday",
+              "Saturday"
+            ],
+            [
+              "Willow",
+              5,
+              3,
+              3
+            ],
+            [
+              "Bramble",
+              2,
+              9,
+              7
+            ],
+            [
+              "Hawthorn",
+              4,
+              1,
+              4
+            ],
+            [
+              "Total",
+              11,
+              13,
+              14
+            ]
+          ],
+          "row_height": 25,
+          "footer_rows": 1,
+          "show_title": true,
+          "name": "Orchard Hill",
+          "preset": "blue"
+        },
+        {
+          "text": "",
+          "style": "Divider"
+        },
+        {
+          "table": [
+            [
+              "Location",
+              "Tuesday",
+              "Thursday",
+              "Saturday"
+            ],
+            [
+              "Willow",
+              6,
+              3,
+              4
+            ],
+            [
+              "Bramble",
+              2,
+              10,
+              7
+            ],
+            [
+              "Hawthorn",
+              5,
+              1,
+              4
+            ],
+            [
+              "Total",
+              13,
+              14,
+              15
+            ]
+          ],
+          "row_height": 25,
+          "footer_rows": 1,
+          "show_title": true,
+          "name": "West Field",
+          "preset": "green"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "style": "Page heading",
+          "text": "Garden visits"
+        },
+        {
+          "style": "Note",
+          "text": "Each visit records the number of birds seen before midday. The final row gives the daily total."
+        },
+        {
+          "table": [
+            [
+              "Location",
+              "Tuesday",
+              "Thursday",
+              "Saturday"
+            ],
+            [
+              "Willow",
+              7,
+              3,
+              5
+            ],
+            [
+              "Bramble",
+              2,
+              11,
+              7
+            ],
+            [
+              "Hawthorn",
+              6,
+              1,
+              4
+            ],
+            [
+              "Total",
+              15,
+              15,
+              16
+            ]
+          ],
+          "row_height": 25,
+          "footer_rows": 1,
+          "show_title": true,
+          "name": "Rose Garden",
+          "preset": "red"
+        },
+        {
+          "text": "",
+          "style": "Divider"
+        },
+        {
+          "table": [
+            [
+              "Location",
+              "Tuesday",
+              "Thursday",
+              "Saturday"
+            ],
+            [
+              "Willow",
+              8,
+              3,
+              6
+            ],
+            [
+              "Bramble",
+              2,
+              12,
+              7
+            ],
+            [
+              "Hawthorn",
+              7,
+              1,
+              4
+            ],
+            [
+              "Total",
+              17,
+              16,
+              17
+            ]
+          ],
+          "row_height": 25,
+          "footer_rows": 1,
+          "show_title": true,
+          "name": "Herb Garden",
+          "preset": "orange"
+        },
+        {
+          "text": "",
+          "style": "Divider"
+        },
+        {
+          "table": [
+            [
+              "Location",
+              "Tuesday",
+              "Thursday",
+              "Saturday"
+            ],
+            [
+              "Willow",
+              9,
+              3,
+              7
+            ],
+            [
+              "Bramble",
+              2,
+              13,
+              7
+            ],
+            [
+              "Hawthorn",
+              8,
+              1,
+              4
+            ],
+            [
+              "Total",
+              19,
+              17,
+              18
+            ]
+          ],
+          "row_height": 25,
+          "footer_rows": 1,
+          "show_title": true,
+          "name": "Birch Walk",
+          "preset": "plain"
+        }
+      ]
+    }
+  ]
+}

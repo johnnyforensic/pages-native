@@ -1,0 +1,29 @@
+{
+  "source_sha256": "7cab1aa1b164d1c97fc4f720feabede4d9aecc99f61b0a29694ed991d1813c73",
+  "operations": [
+    {
+      "op": "appearance",
+      "object": 1732688,
+      "style": 1732686,
+      "sha256": "bf1db5a2a9ddd64ae456a4ccb4f2a9aba4251ce1a3f8516e79d57b4c9be7f70a",
+      "fill": {
+        "type": "image",
+        "asset": "dawn",
+        "mode": "fill",
+        "auxiliary_color": "#E3AA52"
+      }
+    },
+    {
+      "op": "appearance",
+      "object": 1732693,
+      "style": 1732691,
+      "sha256": "e85ae858089a7b9dd978617717c85d34c5670806ee7a639528f1ff4b6a33dda7",
+      "fill": {
+        "type": "image",
+        "asset": "dawn",
+        "mode": "stretch",
+        "auxiliary_color": "#E3AA52"
+      }
+    }
+  ]
+}

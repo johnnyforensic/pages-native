@@ -1,0 +1,29 @@
+{
+  "pages": 1,
+  "markers": [
+    {
+      "text": "Moonrise in miniature",
+      "page": 1
+    },
+    {
+      "text": "The same disk, seen under changing light.",
+      "page": 1
+    },
+    {
+      "text": "At the window",
+      "page": 1
+    }
+  ],
+  "ink": [
+    {
+      "page": 1,
+      "region": [
+        72,
+        121,
+        468,
+        263
+      ],
+      "minimum": 50000
+    }
+  ]
+}

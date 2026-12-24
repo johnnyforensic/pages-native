@@ -1,0 +1,130 @@
+{
+  "frames": true,
+  "pages": 2,
+  "markers": [
+    {
+      "page": 1,
+      "text": "Outside the",
+      "font": "Georgia",
+      "size": 34,
+      "region": [
+        53,
+        80,
+        246,
+        54
+      ],
+      "align": "left"
+    },
+    {
+      "page": 1,
+      "text": "At seven",
+      "font": "Georgia-Bold",
+      "size": 14.75,
+      "region": [
+        53,
+        251,
+        238,
+        48
+      ],
+      "align": "left"
+    },
+    {
+      "page": 1,
+      "text": "By the time I finish",
+      "region": [
+        320,
+        255,
+        239,
+        47
+      ],
+      "align": "left"
+    },
+    {
+      "page": 2,
+      "text": "A second",
+      "size": 34,
+      "region": [
+        320,
+        82,
+        238,
+        55
+      ],
+      "align": "left"
+    },
+    {
+      "page": 2,
+      "text": "chair outside.",
+      "font": "Georgia",
+      "size": 14.75,
+      "region": [
+        320,
+        446,
+        239,
+        72
+      ],
+      "align": "left"
+    },
+    {
+      "page": 2,
+      "text": "At dawn the envelope",
+      "region": [
+        53,
+        256,
+        240,
+        42
+      ],
+      "align": "left"
+    },
+    {
+      "page": 2,
+      "text": "Now I can match",
+      "region": [
+        320,
+        256,
+        239,
+        44
+      ],
+      "align": "left"
+    }
+  ],
+  "pixels": [
+    {
+      "page": 1,
+      "point": [
+        33,
+        220
+      ],
+      "color": "#FCFAF5"
+    },
+    {
+      "page": 2,
+      "point": [
+        568,
+        343
+      ],
+      "color": "#FCFAF5"
+    }
+  ],
+  "ink": [
+    {
+      "page": 1,
+      "region": [
+        320,
+        88,
+        239,
+        143
+      ],
+      "minimum": 24000
+    },
+    {
+      "page": 2,
+      "region": [
+        53,
+        88,
+        239,
+        143
+      ],
+      "minimum": 24000
+    }
+  ]
+}

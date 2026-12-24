@@ -1,0 +1,61 @@
+{
+  "sections": [
+    {
+      "blocks": [
+        {
+          "style": "Title",
+          "text": "Measure the garden"
+        },
+        {
+          "table": [
+            [
+              "Visit",
+              "Measured",
+              "Sample",
+              "Share"
+            ],
+            [
+              "Spring",
+              1234.875,
+              81.125,
+              {
+                "formula": "SUM($B$2:$C$4)"
+              }
+            ],
+            [
+              "Summer",
+              -15.25,
+              -1.875,
+              {
+                "formula": "COUNTIF(C2:C5,\">0\")"
+              }
+            ],
+            [
+              "Autumn",
+              0,
+              8.75,
+              {
+                "formula": "AVERAGEIF(B2:B5,\"<0\",C2:C5)"
+              }
+            ],
+            [
+              "Winter",
+              9213.1284,
+              15.5,
+              {
+                "formula": "SUMIF(B2:B5,0,C2:C5)"
+              }
+            ]
+          ],
+          "column_widths": [
+            90,
+            140,
+            112,
+            126
+          ],
+          "row_height": 30
+        }
+      ]
+    }
+  ]
+}

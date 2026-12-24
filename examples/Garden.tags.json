@@ -1,0 +1,10 @@
+{
+  "pages": 3,
+  "marked": true,
+  "suspects": false,
+  "structure_tree": true,
+  "descriptions_match": true,
+  "table_grids_match": true,
+  "roles": {"Table": 1, "TR": 5, "TH": 8, "TD": 12, "LI": 6, "Link": 1, "Note": 1},
+  "sequence": ["Document", "Figure", "Note", "L", "LI", "Link", "Table", "THead", "TBody", "L"]
+}

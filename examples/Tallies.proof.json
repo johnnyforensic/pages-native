@@ -1,0 +1,23 @@
+{
+  "pages": 1,
+  "markers": [
+    {
+      "text": "Winter bird counts",
+      "page": 1
+    },
+    {
+      "text": "A second observer",
+      "page": 1
+    }
+  ],
+  "tables": [
+    {
+      "object": 1734844,
+      "page": 1,
+      "origin": [
+        72,
+        118
+      ]
+    }
+  ]
+}

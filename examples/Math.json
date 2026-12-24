@@ -1,0 +1,46 @@
+{
+  "sections": [
+    {
+      "blocks": [
+        {
+          "style": "Title",
+          "text": "An evening calculation"
+        },
+        {
+          "style": "Heading",
+          "text": "Quadratic sum"
+        },
+        {
+          "runs": [
+            "Let ",
+            {
+              "equation": {
+                "asset": "math",
+                "object": 1732758,
+                "source": "x=\\frac{1}{2}\\sum_{k=1}^{n}k^2"
+              }
+            },
+            " for the first n observations."
+          ]
+        },
+        {
+          "style": "Heading",
+          "text": "Finding a root"
+        },
+        {
+          "runs": [
+            "For a square with area 49, the side length is ",
+            {
+              "equation": {
+                "asset": "math",
+                "object": 1732812,
+                "source": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msqrt><mn>49</mn></msqrt><mo>=</mo><mn>7</mn></math>"
+              }
+            },
+            "."
+          ]
+        }
+      ]
+    }
+  ]
+}

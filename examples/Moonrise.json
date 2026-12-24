@@ -1,0 +1,31 @@
+{
+  "sections": [
+    {
+      "blocks": [
+        {
+          "style": "Title",
+          "text": "Moonrise in miniature"
+        },
+        "Play the silent loop. The visible fraction of the disk changes throughout the month.",
+        {
+          "movie": "silent",
+          "width": 468,
+          "alt": "A changing crescent on a blue field.",
+          "caption": "The same disk, seen under changing light.",
+          "playback": {
+            "start": 0.5,
+            "end": 3.5,
+            "volume": 0.25,
+            "poster": 3.25,
+            "repeat": "back_and_forth"
+          }
+        },
+        {
+          "style": "Heading",
+          "text": "At the window"
+        },
+        "Sketch the Moon over three evenings. Mark which side catches the light."
+      ]
+    }
+  ]
+}

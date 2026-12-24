@@ -1,0 +1,13 @@
+{
+  "pages": 3,
+  "markers": [
+    {
+      "text": "Moonrise",
+      "page": 1
+    }
+  ],
+  "contents": true,
+  "absent": [
+    "Nightfall"
+  ]
+}

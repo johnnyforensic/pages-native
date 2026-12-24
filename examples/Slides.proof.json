@@ -1,0 +1,33 @@
+{
+  "pages": 1,
+  "markers": [
+    {
+      "text": "Light along the path",
+      "page": 1
+    },
+    {
+      "text": "One set of wings, two skies.",
+      "page": 1
+    },
+    {
+      "text": "A second look",
+      "page": 1
+    }
+  ],
+  "absent": [
+    "Dawn. Sunlight catches the wing tips.",
+    "Dusk. A luna moth spreads its wings."
+  ],
+  "ink": [
+    {
+      "page": 1,
+      "region": [
+        72,
+        142,
+        450,
+        270
+      ],
+      "minimum": 70000
+    }
+  ]
+}

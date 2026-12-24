@@ -1,0 +1,251 @@
+{
+  "mode": "layout",
+  "sections": [
+    {
+      "name": "Nocturne",
+      "background": "#FCF9F1"
+    }
+  ],
+  "styles": {
+    "Category": {
+      "font": "Avenir Next",
+      "size": 10,
+      "bold": true,
+      "color": "#006455"
+    },
+    "Title2": {
+      "font": "Georgia",
+      "size": 36,
+      "color": "#153D41"
+    },
+    "Focus": {
+      "font": "Georgia",
+      "size": 18,
+      "color": "#153D41"
+    },
+    "Text2": {
+      "font": "Avenir Next",
+      "size": 12,
+      "color": "#164751"
+    }
+  },
+  "objects": [
+    {
+      "kind": "textbox",
+      "box": [
+        40,
+        26,
+        525,
+        23
+      ],
+      "style": "Category",
+      "text": "FIELD PHOTOGRAPHY      /      COLOUR STUDY     03"
+    },
+    {
+      "kind": "rectangle",
+      "box": [
+        44,
+        56,
+        524,
+        1
+      ],
+      "fill": "#B8C6BC"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        39,
+        66,
+        525,
+        62
+      ],
+      "style": "Title2",
+      "text": "Three shades of moonlight"
+    },
+    {
+      "kind": "image",
+      "box": [
+        44,
+        138,
+        284,
+        170.4
+      ],
+      "alt": "Moth below the crescent moon in the original colours.",
+      "asset": "night"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        342,
+        144,
+        216,
+        22
+      ],
+      "style": "Category",
+      "text": "01     /     SOURCE"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        342,
+        171,
+        218,
+        36
+      ],
+      "style": "Focus",
+      "text": "Original"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        342,
+        209,
+        221,
+        95
+      ],
+      "style": "Text2",
+      "text": "Look at the green of the wings against the dark sky. The brightest marks are the eyespots and the crescent."
+    },
+    {
+      "kind": "rectangle",
+      "box": [
+        44,
+        323,
+        524,
+        1
+      ],
+      "fill": "#B8C6BC"
+    },
+    {
+      "kind": "image",
+      "box": [
+        44,
+        339,
+        284,
+        170.4
+      ],
+      "alt": "Moth in muted green against a dark sky.",
+      "asset": "night",
+      "adjustments": {
+        "asset": "soft",
+        "object": 1732770,
+        "source_sha256": "4a586bdd8c5a7602645ad18a8918b044e5b0a42bd5e752150a031b21e31630b1",
+        "parameters_sha256": "14a4b57db1f5da3c20396428d6936d73ec0d4c4b278e4831fb0d62185157e3b8"
+      }
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        342,
+        345,
+        216,
+        22
+      ],
+      "style": "Category",
+      "text": "02     /     SATURATION"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        342,
+        372,
+        218,
+        36
+      ],
+      "style": "Focus",
+      "text": "Less colour"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        342,
+        410,
+        221,
+        95
+      ],
+      "style": "Text2",
+      "text": "Lower saturation brings out the difference in brightness between the body and the long tails."
+    },
+    {
+      "kind": "rectangle",
+      "box": [
+        44,
+        524,
+        524,
+        1
+      ],
+      "fill": "#B8C6BC"
+    },
+    {
+      "kind": "image",
+      "box": [
+        44,
+        540,
+        284,
+        170.4
+      ],
+      "alt": "Moth and foliage rendered with higher exposure.",
+      "asset": "night",
+      "adjustments": {
+        "asset": "tone",
+        "object": 1732770,
+        "source_sha256": "65c81d85f33428897bc48935059c6a175cb3af50851cda3ca1c4d0c92035f1a6",
+        "parameters_sha256": "2984f8c2fd571997b532bb754f1a44e07bf358fa291f5c04fcc59be4a11a57ff"
+      }
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        342,
+        546,
+        216,
+        22
+      ],
+      "style": "Category",
+      "text": "03     /     EXPOSURE"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        342,
+        573,
+        218,
+        36
+      ],
+      "style": "Focus",
+      "text": "More detail"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        342,
+        611,
+        221,
+        95
+      ],
+      "style": "Text2",
+      "text": "Higher exposure reveals the leaves at the edge of the frame. The dark veins on each wing stay distinct."
+    },
+    {
+      "kind": "rectangle",
+      "box": [
+        44,
+        725,
+        524,
+        1
+      ],
+      "fill": "#B8C6BC"
+    },
+    {
+      "kind": "textbox",
+      "box": [
+        40,
+        734,
+        520,
+        30
+      ],
+      "style": "Category",
+      "text": "LUNA MOTH      /      ACTIAS LUNA"
+    }
+  ]
+}

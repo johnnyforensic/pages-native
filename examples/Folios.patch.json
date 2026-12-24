@@ -1,0 +1,53 @@
+{
+  "source_sha256": "9c08c58f2709a7415565be3bf27cb6f7553da3c2422a08e6fe7a679a617238c5",
+  "operations": [
+    {
+      "op": "section",
+      "section": 1732568,
+      "from": {
+        "hide_first": true
+      },
+      "to": {
+        "hide_first": false
+      }
+    },
+    {
+      "op": "section",
+      "section": 1732694,
+      "from": {
+        "start_at": 1
+      },
+      "to": {
+        "start_at": 5
+      }
+    },
+    {
+      "op": "page_format",
+      "storage": 1732473,
+      "at": 0,
+      "from": "lower-roman",
+      "to": "upper-roman"
+    },
+    {
+      "op": "page_format",
+      "storage": 1732473,
+      "at": 8,
+      "from": "lower-roman",
+      "to": "upper-roman"
+    },
+    {
+      "op": "page_format",
+      "storage": 1732592,
+      "at": 0,
+      "from": "lower-roman",
+      "to": "upper-roman"
+    },
+    {
+      "op": "page_format",
+      "storage": 1732592,
+      "at": 8,
+      "from": "lower-roman",
+      "to": "upper-roman"
+    }
+  ]
+}

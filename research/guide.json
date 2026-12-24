@@ -1,0 +1,4897 @@
+{
+  "version": "16.0",
+  "platform": "Mac",
+  "retrieved_utc": "2026-12-23",
+  "index": "https://support.apple.com/guide/pages/welcome/mac",
+  "topics": [
+    {
+      "id": "G28",
+      "source": "https://support.apple.com/guide/pages/whats-new-tan700f60676/mac",
+      "title": "What’s new in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tanbed2a85f6",
+          "title": "Version history",
+          "workflows": [
+            "G28"
+          ]
+        }
+      ],
+      "sections": [
+        "Pages 16.0",
+        "Pages 15.4",
+        "Pages 15.3",
+        "Pages 15.1",
+        "Pages 14.4",
+        "Pages 14.3",
+        "Pages 14.2",
+        "Pages 14.1",
+        "Pages 14.0",
+        "Pages 13.2",
+        "Pages 13.0"
+      ]
+    },
+    {
+      "id": "G29",
+      "source": "https://support.apple.com/guide/pages/get-started-with-pages-tan239d80198/mac",
+      "title": "Get started with Pages on Mac",
+      "tasks": [],
+      "sections": [
+        "Begin with a template",
+        "Add text",
+        "Format text",
+        "Add objects and media",
+        "Export your document"
+      ]
+    },
+    {
+      "id": "G30",
+      "source": "https://support.apple.com/guide/pages/what-is-apple-creator-studio-tane70120a5b/mac",
+      "title": "What is Apple Creator Studio?",
+      "tasks": [
+        {
+          "anchor": "tanace894d3e",
+          "title": "Learn more about Apple Creator Studio",
+          "workflows": [
+            "G30"
+          ]
+        },
+        {
+          "anchor": "tan2a638b7fa",
+          "title": "Apple Creator Studio apps and features",
+          "workflows": [
+            "G30"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G31",
+      "source": "https://support.apple.com/guide/pages/subscribe-to-apple-creator-studio-tan4b3ad0ce2/mac",
+      "title": "Subscribe to Apple Creator Studio in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan0c2b1c3a8",
+          "title": "Subscribe to Apple Creator Studio from Pages",
+          "workflows": [
+            "G31"
+          ]
+        },
+        {
+          "anchor": "tan5cba6d0ba",
+          "title": "Cancel or change your Apple Creator Studio subscription",
+          "workflows": [
+            "G31"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G32",
+      "source": "https://support.apple.com/guide/pages/apple-creator-studio-features-in-pages-tan6c34b6bfc/mac",
+      "title": "Apple Creator Studio features in Pages on Mac",
+      "tasks": []
+    },
+    {
+      "id": "G33",
+      "source": "https://support.apple.com/guide/pages/use-intelligence-features-tan9f08bf83c/mac",
+      "title": "Use Apple Creator Studio intelligence features in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tanf2616bcff",
+          "title": "Check your usage status",
+          "workflows": [
+            "G33"
+          ]
+        },
+        {
+          "anchor": "tanfffb66831",
+          "title": "Buy additional usage packs",
+          "workflows": [
+            "G33"
+          ]
+        },
+        {
+          "anchor": "tan66e1821ff",
+          "title": "Reset permissions",
+          "workflows": [
+            "G33"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G34",
+      "source": "https://support.apple.com/guide/pages/word-processing-or-page-layout-tan6129a1862/mac",
+      "title": "Intro to word-processing and page layout documents in Pages on Mac",
+      "tasks": [],
+      "sections": [
+        "How to tell which kind of document you’re viewing"
+      ]
+    },
+    {
+      "id": "G35",
+      "source": "https://support.apple.com/guide/pages/intro-to-images-charts-and-other-objects-tanc422178d0/mac",
+      "title": "Intro to images, charts, and other objects in Pages on Mac",
+      "tasks": []
+    },
+    {
+      "id": "G36",
+      "source": "https://support.apple.com/guide/pages/create-a-document-tan85812a11d/mac",
+      "title": "Create a document in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tanf27e67f2d",
+          "title": "Create a basic word-processing document",
+          "workflows": [
+            "G36"
+          ]
+        },
+        {
+          "anchor": "tanf15feebc0",
+          "title": "Create a basic page layout document",
+          "workflows": [
+            "G36"
+          ]
+        },
+        {
+          "anchor": "tanee44e6d38",
+          "title": "Create and format a document",
+          "workflows": [
+            "G36"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G37",
+      "source": "https://support.apple.com/guide/pages/intro-to-creating-a-book-tan843057764/mac",
+      "title": "Intro to creating a book in Pages on Mac",
+      "tasks": [],
+      "sections": [
+        "Choose the right book template for your content",
+        "Add your content",
+        "View your book or share it with others"
+      ]
+    },
+    {
+      "id": "G38",
+      "source": "https://support.apple.com/guide/pages/use-templates-tan5c52a733c/mac",
+      "title": "Use templates in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan4739af725",
+          "title": "Choose a template",
+          "workflows": [
+            "G38"
+          ]
+        },
+        {
+          "anchor": "apd9e913dcd65874",
+          "title": "Identify the template type",
+          "workflows": [
+            "G38"
+          ]
+        },
+        {
+          "anchor": "tan2c2d19e7e",
+          "title": "Convert to a word-processing document",
+          "workflows": [
+            "G38a"
+          ]
+        },
+        {
+          "anchor": "tan35ae19eb2",
+          "title": "Convert to a page layout document",
+          "workflows": [
+            "G38a"
+          ]
+        },
+        {
+          "anchor": "apd3c3d0663a6ac4",
+          "title": "Create new documents from a specific template",
+          "workflows": [
+            "G38b"
+          ]
+        },
+        {
+          "anchor": "tan3217f07da",
+          "title": "Use a business card template",
+          "workflows": [
+            "G38c"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G39",
+      "source": "https://support.apple.com/guide/pages/find-a-document-tan4d7be9bf0/mac",
+      "title": "Find a document in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan4f2c2a0db",
+          "title": "Find a document",
+          "workflows": [
+            "G39"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G40",
+      "source": "https://support.apple.com/guide/pages/open-or-close-a-document-tancdeedb11c/mac",
+      "title": "Open or close a document in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan4d8b01ccd",
+          "title": "Open an existing document in Pages",
+          "workflows": [
+            "G40"
+          ]
+        },
+        {
+          "anchor": "tand228ef4ff",
+          "title": "Open documents in tabs",
+          "workflows": [
+            "G40"
+          ]
+        },
+        {
+          "anchor": "apd38bbcc0641644",
+          "title": "Close a document",
+          "workflows": [
+            "G40"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G41",
+      "source": "https://support.apple.com/guide/pages/save-and-name-a-document-tan95caaa4ff/mac",
+      "title": "Save and name a document in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan09cb5ac62",
+          "title": "Save and name a new document",
+          "workflows": [
+            "G41"
+          ]
+        },
+        {
+          "anchor": "tan056ce3b15",
+          "title": "Rename a document",
+          "workflows": [
+            "G41"
+          ]
+        },
+        {
+          "anchor": "tan724862b2",
+          "title": "Save a copy of a document",
+          "workflows": [
+            "G41"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G42",
+      "source": "https://support.apple.com/guide/pages/print-a-document-or-envelope-tan0b239532d/mac",
+      "title": "Print a document or envelope in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan5b7f6e0a5",
+          "title": "Print a document",
+          "workflows": [
+            "G42"
+          ]
+        },
+        {
+          "anchor": "tand1f864b73",
+          "title": "Print an envelope",
+          "workflows": [
+            "G42"
+          ]
+        },
+        {
+          "anchor": "tanc01cc90e6",
+          "title": "Set a default printer and page size",
+          "workflows": [
+            "G42"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G43",
+      "source": "https://support.apple.com/guide/pages/undo-or-redo-changes-tana7e101d4c/mac",
+      "title": "Undo or redo changes in Pages on Mac",
+      "tasks": []
+    },
+    {
+      "id": "G44",
+      "source": "https://support.apple.com/guide/pages/use-sidebars-tan0870f78aa/mac",
+      "title": "Use sidebars in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "apd5b54f40205514",
+          "title": "Open and close sidebars",
+          "workflows": [
+            "G44"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G45",
+      "source": "https://support.apple.com/guide/pages/quick-navigation-tan72488052/mac",
+      "title": "Quick navigation in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan93e459632",
+          "title": "Show or hide Page Thumbnails view",
+          "workflows": [
+            "G45"
+          ]
+        },
+        {
+          "anchor": "tan5759cd8c8",
+          "title": "Show or hide Table of Contents view",
+          "workflows": [
+            "G45"
+          ]
+        },
+        {
+          "anchor": "apdd1fc075d08cb4",
+          "title": "Use navigation shortcuts",
+          "workflows": [
+            "G45"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G46",
+      "source": "https://support.apple.com/guide/pages/view-formatting-symbols-tan322bf978a/mac",
+      "title": "View formatting symbols on Mac",
+      "tasks": [
+        {
+          "anchor": "tand6d661340",
+          "title": "Show or hide formatting symbols",
+          "workflows": [
+            "G46"
+          ]
+        },
+        {
+          "anchor": "apddceeb3fa2a274",
+          "title": "Change the color of formatting symbols",
+          "workflows": [
+            "G46"
+          ]
+        },
+        {
+          "anchor": "tandb400e838",
+          "title": "Find and replace formatting symbols",
+          "workflows": [
+            "G46"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G47",
+      "source": "https://support.apple.com/guide/pages/view-layout-markings-tandc1c58934/mac",
+      "title": "View layout markings in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tane211321d9",
+          "title": "Show or hide layout markings",
+          "workflows": [
+            "G47"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G48",
+      "source": "https://support.apple.com/guide/pages/rulers-tan45b66cbe7/mac",
+      "title": "Use rulers in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tanb5e661253",
+          "title": "Show the vertical ruler for word-processing documents",
+          "workflows": [
+            "G48"
+          ]
+        },
+        {
+          "anchor": "tan5a6517079",
+          "title": "Show or hide rulers",
+          "workflows": [
+            "G48"
+          ]
+        },
+        {
+          "anchor": "tanbabd540fa",
+          "title": "Change ruler units",
+          "workflows": [
+            "G48"
+          ]
+        },
+        {
+          "anchor": "tancff42efa6",
+          "title": "Place zero at the center of the ruler",
+          "workflows": [
+            "G48"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G49",
+      "source": "https://support.apple.com/guide/pages/change-the-document-view-tan484d10397/mac",
+      "title": "Change the document view in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan80a1093a8",
+          "title": "Zoom in or out on a document",
+          "workflows": [
+            "G49"
+          ]
+        },
+        {
+          "anchor": "tan56fa71f64",
+          "title": "Set the default zoom level",
+          "workflows": [
+            "G49"
+          ]
+        },
+        {
+          "anchor": "tana375c3488",
+          "title": "View a document full screen",
+          "workflows": [
+            "G49"
+          ]
+        },
+        {
+          "anchor": "tan2e800909d",
+          "title": "View document pages side by side",
+          "workflows": [
+            "G49"
+          ]
+        },
+        {
+          "anchor": "tanc35211b23",
+          "title": "Open documents in separate windows in full screen",
+          "workflows": [
+            "G49"
+          ]
+        },
+        {
+          "anchor": "tanc5a8ed55a",
+          "title": "View open documents in tabs or side by side",
+          "workflows": [
+            "G49"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G50",
+      "source": "https://support.apple.com/guide/pages/view-an-optimized-version-of-your-document-tan320d2e8cf/mac",
+      "title": "View an optimized version of your document in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tancbd082870",
+          "title": "Turn Screen View on or off",
+          "workflows": [
+            "G50"
+          ]
+        },
+        {
+          "anchor": "tane2e58b5ad",
+          "title": "Adjust text size in Screen View",
+          "workflows": [
+            "G50"
+          ]
+        },
+        {
+          "anchor": "tanadb1afb74",
+          "title": "Changes to visible elements in Screen View",
+          "workflows": [
+            "G50"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G51",
+      "source": "https://support.apple.com/guide/pages/customize-the-toolbar-tanafa2f718a/mac",
+      "title": "Customize the toolbar in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan37adb1d83",
+          "title": "Hide or show the toolbar",
+          "workflows": [
+            "G51"
+          ]
+        },
+        {
+          "anchor": "apd30c2be9ce5ed4",
+          "title": "Add, remove, or rearrange toolbar buttons",
+          "workflows": [
+            "G51"
+          ]
+        },
+        {
+          "anchor": "tan904571446",
+          "title": "Hide or show the toolbar",
+          "workflows": [
+            "G51"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G52",
+      "source": "https://support.apple.com/guide/pages/set-pages-settings-tan2f9dbf1d8/mac",
+      "title": "Change Pages settings on Mac",
+      "tasks": [
+        {
+          "anchor": "apd2832d3c7aab94",
+          "title": "Open Pages settings",
+          "workflows": [
+            "G52"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G53",
+      "source": "https://support.apple.com/guide/pages/create-a-document-using-voiceover-tan793415463/mac",
+      "title": "Use VoiceOver to create a Pages document on Mac",
+      "tasks": [
+        {
+          "anchor": "tane406e2358",
+          "title": "Choose a template",
+          "workflows": [
+            "G53"
+          ]
+        },
+        {
+          "anchor": "tand80b3cc4f",
+          "title": "Add your own text",
+          "workflows": [
+            "G53"
+          ]
+        },
+        {
+          "anchor": "tan7f73f2061",
+          "title": "Style text",
+          "workflows": [
+            "G53"
+          ]
+        },
+        {
+          "anchor": "tan5743765cd",
+          "title": "Add your own media",
+          "workflows": [
+            "G53"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G54",
+      "source": "https://support.apple.com/guide/pages/voiceover-preview-comments-track-tane8864d0b4/mac",
+      "title": "Use VoiceOver to preview comments and track changes in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan871205652",
+          "title": "Preview highlights, comments, and tracked changes",
+          "workflows": [
+            "G54"
+          ]
+        },
+        {
+          "anchor": "tan29b55766c",
+          "title": "Preview text including tracked changes",
+          "workflows": [
+            "G54"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G55",
+      "source": "https://support.apple.com/guide/pages/change-pages-privacy-and-analytics-settings-tan48799d5b5/mac",
+      "title": "Change Pages privacy and analytics settings on Mac",
+      "tasks": []
+    },
+    {
+      "id": "G56",
+      "source": "https://support.apple.com/guide/pages/use-the-assistant-tan727cda5e7/mac",
+      "title": "Use the assistant in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan6f9def5f6",
+          "title": "Ask the assistant for help",
+          "workflows": [
+            "G56"
+          ]
+        },
+        {
+          "anchor": "tan96bae66a9",
+          "title": "Stop the assistant from opening automatically",
+          "workflows": [
+            "G56"
+          ]
+        },
+        {
+          "anchor": "tan76350d0f5",
+          "title": "Clear the conversation",
+          "workflows": [
+            "G56"
+          ]
+        },
+        {
+          "anchor": "tand080aa5e7",
+          "title": "Report a concern about a response",
+          "workflows": [
+            "G56"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G57",
+      "source": "https://support.apple.com/guide/pages/connect-external-agents-to-pages-tan10ca0c4eb/mac",
+      "title": "Connect external agents to Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan2affef792",
+          "title": "Allow external agents to connect",
+          "workflows": [
+            "G57"
+          ]
+        },
+        {
+          "anchor": "tan54be5e876",
+          "title": "Copy the address external agents use",
+          "workflows": [
+            "G57"
+          ]
+        },
+        {
+          "anchor": "tan498687ac0",
+          "title": "See which agents are connected",
+          "workflows": [
+            "G57"
+          ]
+        },
+        {
+          "anchor": "tan4257b3718",
+          "title": "Remove an agent’s access",
+          "workflows": [
+            "G57"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G58",
+      "source": "https://support.apple.com/guide/pages/select-text-tan0a80d512e/mac",
+      "title": "Select text in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "apde26acc8526144",
+          "title": "Place the insertion point",
+          "workflows": [
+            "G58"
+          ]
+        },
+        {
+          "anchor": "apda14c88fa229e4",
+          "title": "Select text",
+          "workflows": [
+            "G58"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G59",
+      "source": "https://support.apple.com/guide/pages/add-and-replace-text-tane185bcdb9/mac",
+      "title": "Add and replace text in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tanb0a4fb000",
+          "title": "Add and replace text in the body of a document",
+          "workflows": [
+            "G59"
+          ]
+        },
+        {
+          "anchor": "tan5a74fda74",
+          "title": "Add text in a text box",
+          "workflows": [
+            "G59"
+          ]
+        },
+        {
+          "anchor": "tanc33b379e4",
+          "title": "Set a default text box for a document",
+          "workflows": [
+            "G59"
+          ]
+        },
+        {
+          "anchor": "tand540b7759",
+          "title": "Add text inside a shape",
+          "workflows": [
+            "G59"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G60",
+      "source": "https://support.apple.com/guide/pages/copy-and-paste-text-tan6f943622b/mac",
+      "title": "Copy and paste text in Pages on Mac",
+      "tasks": []
+    },
+    {
+      "id": "G61",
+      "source": "https://support.apple.com/guide/pages/add-change-or-delete-a-merge-field-tan1ef722d07/mac",
+      "title": "Add, change, or delete a merge field in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan079123490",
+          "title": "Add a merge field",
+          "workflows": [
+            "G61",
+            "G61a",
+            "G61b"
+          ]
+        },
+        {
+          "anchor": "tan592a0ce0d",
+          "title": "Change a merge field",
+          "workflows": [
+            "G61",
+            "G61b"
+          ]
+        },
+        {
+          "anchor": "tan0fa325de3",
+          "title": "Copy and paste a merge field",
+          "workflows": [
+            "G61a"
+          ]
+        },
+        {
+          "anchor": "tane3380ff7d",
+          "title": "Delete a merge field",
+          "workflows": [
+            "G61a"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G62",
+      "source": "https://support.apple.com/guide/pages/manage-sender-information-tan78fa3e5c2/mac",
+      "title": "Manage sender information in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan1c1889b3e",
+          "title": "Verify sender field settings",
+          "workflows": [
+            "G62"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G63",
+      "source": "https://support.apple.com/guide/pages/add-change-delete-a-source-file-pages-mac-tanff6015832/mac",
+      "title": "Add, change, or delete a source file in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tana23b47e49",
+          "title": "Add a spreadsheet as a source file",
+          "workflows": [
+            "G63"
+          ]
+        },
+        {
+          "anchor": "tan30344e437",
+          "title": "Change a source spreadsheet or table",
+          "workflows": [
+            "G63"
+          ]
+        },
+        {
+          "anchor": "tan4368da8fb",
+          "title": "Remove a source file spreadsheet",
+          "workflows": [
+            "G63"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G64",
+      "source": "https://support.apple.com/guide/pages/populate-and-create-customized-documents-tane1871866b/mac",
+      "title": "Populate and create customized documents in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tanedd99c231",
+          "title": "Populate merge fields with a Contact card",
+          "workflows": [
+            "G64"
+          ]
+        },
+        {
+          "anchor": "tan4496aad24",
+          "title": "Preview individual merge field records",
+          "workflows": [
+            "G64"
+          ]
+        },
+        {
+          "anchor": "tand7835f417",
+          "title": "Merge to create customized documents",
+          "workflows": [
+            "G64",
+            "G64a"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G65",
+      "source": "https://support.apple.com/guide/pages/use-dictation-to-enter-text-tan59042a403/mac",
+      "title": "Use dictation to enter text in Pages on Mac",
+      "tasks": []
+    },
+    {
+      "id": "G66",
+      "source": "https://support.apple.com/guide/pages/accents-emoji-and-special-characters-tanec2c2fdfd/mac",
+      "title": "Accents, emoji, and special characters in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "apdbbcb7f7b2c584",
+          "title": "Use the accent menu",
+          "workflows": [
+            "G66"
+          ]
+        },
+        {
+          "anchor": "tan8eb89fc79",
+          "title": "Use key combinations",
+          "workflows": [
+            "G66"
+          ]
+        },
+        {
+          "anchor": "tan0fb96886f",
+          "title": "Add emoji",
+          "workflows": [
+            "G66"
+          ]
+        },
+        {
+          "anchor": "tan1b4dd2f25",
+          "title": "Add special characters and symbols",
+          "workflows": [
+            "G66"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G67",
+      "source": "https://support.apple.com/guide/pages/format-a-document-for-another-language-tan2a7f8e5ce/mac",
+      "title": "Format a document for another language in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tanc1d6f6e78",
+          "title": "Set up a keyboard or other input source for another language",
+          "workflows": [
+            "G67"
+          ]
+        },
+        {
+          "anchor": "tanda19ff724",
+          "title": "Create a document with the formatting of a different language",
+          "workflows": [
+            "G67"
+          ]
+        },
+        {
+          "anchor": "tan74f0b799c",
+          "title": "Change a document’s language and formatting",
+          "workflows": [
+            "G67"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G68",
+      "source": "https://support.apple.com/guide/pages/use-phonetic-guides-tana3a61f9d3/mac",
+      "title": "Use phonetic guides in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tanfbd41659",
+          "title": "Provide a phonetic guide alongside text",
+          "workflows": [
+            "G68"
+          ]
+        },
+        {
+          "anchor": "tan79be8438",
+          "title": "Change or remove phonetic guide text",
+          "workflows": [
+            "G68"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G69",
+      "source": "https://support.apple.com/guide/pages/use-bidirectional-text-tan297cf5754/mac",
+      "title": "Use bidirectional text in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan3c441dbf8",
+          "title": "Change paragraph direction",
+          "workflows": [
+            "G69"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G70",
+      "source": "https://support.apple.com/guide/pages/use-vertical-text-tanc8021e516/mac",
+      "title": "Use vertical text in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan61f767d67",
+          "title": "Use vertical text in the body of a word-processing document",
+          "workflows": [
+            "G70"
+          ]
+        },
+        {
+          "anchor": "tan479aca5d4",
+          "title": "Use vertical text in a text box or shape",
+          "workflows": [
+            "G70a"
+          ]
+        },
+        {
+          "anchor": "tan44a38d91d",
+          "title": "Fit characters horizontally in vertical text",
+          "workflows": [
+            "G70a"
+          ]
+        },
+        {
+          "anchor": "tane258b093a",
+          "title": "Make characters full width",
+          "workflows": [
+            "G70a"
+          ]
+        },
+        {
+          "anchor": "tanaea9eb613",
+          "title": "Tips for using vertical text",
+          "workflows": [
+            "G70",
+            "G70a"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G71",
+      "source": "https://support.apple.com/guide/pages/add-the-date-and-time-tan54439c059/mac",
+      "title": "Add the date and time in Pages on Mac",
+      "tasks": []
+    },
+    {
+      "id": "G72",
+      "source": "https://support.apple.com/guide/pages/add-mathematical-equations-tanca5a4fbd9/mac",
+      "title": "Add mathematical equations in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan632aab983",
+          "title": "Add an equation with LaTeX or MathML",
+          "workflows": [
+            "G72",
+            "G72a",
+            "G72c"
+          ]
+        },
+        {
+          "anchor": "tan8451e6486",
+          "title": "Edit, delete, or move an inline equation with LaTeX or MathML",
+          "workflows": [
+            "G72",
+            "G72b",
+            "G72c",
+            "G72d"
+          ]
+        },
+        {
+          "anchor": "tan345fde253",
+          "title": "Edit, delete, or move a floating equation with LaTeX or MathML",
+          "workflows": [
+            "G72a",
+            "G72b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G73",
+      "source": "https://support.apple.com/guide/pages/bookmarks-and-links-tanc1c8eb17e/mac",
+      "title": "Add bookmarks and link to them in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tanc5450d665",
+          "title": "Add a bookmark",
+          "workflows": [
+            "G73"
+          ]
+        },
+        {
+          "anchor": "tandfce83f22",
+          "title": "Jump to a bookmark",
+          "workflows": [
+            "G73"
+          ]
+        },
+        {
+          "anchor": "apdafbed0eb7a894",
+          "title": "Link to a bookmark",
+          "workflows": [
+            "G73"
+          ]
+        },
+        {
+          "anchor": "tan5dbf64834",
+          "title": "Link to and manage suggested bookmarks",
+          "workflows": [
+            "G73a"
+          ]
+        },
+        {
+          "anchor": "apd83a513ef6a1a4",
+          "title": "Rename or remove a bookmark",
+          "workflows": [
+            "G73a"
+          ]
+        },
+        {
+          "anchor": "apdc5c2b691efdf4",
+          "title": "Remove a link to a bookmark",
+          "workflows": [
+            "G73",
+            "G73a"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G74",
+      "source": "https://support.apple.com/guide/pages/add-links-tand51db403/mac",
+      "title": "Link to a webpage, email, phone number, or page in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tanb12b1f7f4",
+          "title": "Add a link",
+          "workflows": [
+            "G74",
+            "G74a"
+          ]
+        },
+        {
+          "anchor": "tand51dc0fd",
+          "title": "Edit or remove a link",
+          "workflows": [
+            "G74",
+            "G74a"
+          ]
+        },
+        {
+          "anchor": "tan002344897",
+          "title": "Turn automatic formatting on or off for URLs, email addresses, and phone numbers",
+          "workflows": [
+            "G74a"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G75",
+      "source": "https://support.apple.com/guide/pages/change-the-font-or-font-size-tane4dc5cd05/mac",
+      "title": "Change the font or font size in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "apdfda76d49aee14",
+          "title": "Change the font or font size",
+          "workflows": [
+            "G75",
+            "G75a"
+          ]
+        },
+        {
+          "anchor": "tancfde07bb2",
+          "title": "Replace fonts",
+          "workflows": [
+            "G75a"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G76",
+      "source": "https://support.apple.com/guide/pages/set-a-default-font-tanf709cafed/mac",
+      "title": "Set a default font in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan1e46570bb",
+          "title": "Set a default font and font size for Basic templates",
+          "workflows": [
+            "G76"
+          ]
+        },
+        {
+          "anchor": "apdc7fdffb83e1b4",
+          "title": "Create a custom template with your font choices",
+          "workflows": [
+            "G76"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G77",
+      "source": "https://support.apple.com/guide/pages/bold-italic-underline-and-strikethrough-tanf69e05015/mac",
+      "title": "Add bold, italic, underline, and strikethrough to text in Pages on Mac",
+      "tasks": []
+    },
+    {
+      "id": "G78",
+      "source": "https://support.apple.com/guide/pages/change-the-color-of-text-tan2484da646/mac",
+      "title": "Change the color of text or add a gradient in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan6100ecb3c",
+          "title": "Change text color",
+          "workflows": [
+            "G78",
+            "G78a"
+          ]
+        },
+        {
+          "anchor": "tanbcc57d4cc",
+          "title": "Fill text with an image",
+          "workflows": [
+            "G78b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G79",
+      "source": "https://support.apple.com/guide/pages/add-a-shadow-or-outline-to-text-tan3b05a865e/mac",
+      "title": "Add a shadow or outline to text in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "apde92e50fad27d4",
+          "title": "Add or remove a text outline",
+          "workflows": [
+            "G79"
+          ]
+        },
+        {
+          "anchor": "apd34d437d9eb654",
+          "title": "Add or remove a shadow",
+          "workflows": [
+            "G79"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G80",
+      "source": "https://support.apple.com/guide/pages/change-text-capitalization-tanf5aeecaba/mac",
+      "title": "Change text capitalization in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tanc07c244a2",
+          "title": "Capitalize sentences automatically",
+          "workflows": [
+            "G80a"
+          ]
+        },
+        {
+          "anchor": "tanf0d1e4d95",
+          "title": "Modify capitalization with formatting",
+          "workflows": [
+            "G80"
+          ]
+        },
+        {
+          "anchor": "tan4def84aae",
+          "title": "Modify capitalization with transformations",
+          "workflows": [
+            "G80a"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G81",
+      "source": "https://support.apple.com/guide/pages/intro-to-paragraph-styles-tanaa39b0aa3/mac",
+      "title": "Intro to paragraph styles in Pages on Mac",
+      "tasks": []
+    },
+    {
+      "id": "G82",
+      "source": "https://support.apple.com/guide/pages/apply-a-paragraph-style-tan2a4a61fcf/mac",
+      "title": "Apply a paragraph style in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan3de05f19a",
+          "title": "Apply a paragraph style",
+          "workflows": [
+            "G82"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G83",
+      "source": "https://support.apple.com/guide/pages/create-rename-or-delete-a-paragraph-style-tanc48ac66bd/mac",
+      "title": "Create, rename, or delete a paragraph style in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tanf4048649",
+          "title": "Create a paragraph style",
+          "workflows": [
+            "G83"
+          ]
+        },
+        {
+          "anchor": "tan33f6d9652",
+          "title": "Rename a paragraph style",
+          "workflows": [
+            "G83"
+          ]
+        },
+        {
+          "anchor": "tanba5ad9a30",
+          "title": "Delete a paragraph style",
+          "workflows": [
+            "G83"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G84",
+      "source": "https://support.apple.com/guide/pages/update-or-revert-a-paragraph-style-tan42d243e76/mac",
+      "title": "Update or revert a paragraph style in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "apd932c441ebb414",
+          "title": "Update a paragraph style",
+          "workflows": [
+            "G84"
+          ]
+        },
+        {
+          "anchor": "tana5b37ac1a",
+          "title": "Revert style changes",
+          "workflows": [
+            "G84"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G85",
+      "source": "https://support.apple.com/guide/pages/use-a-keyboard-shortcut-to-apply-a-text-style-tanb8c18c476/mac",
+      "title": "Use a keyboard shortcut to apply a text style in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "apdafcd884565b64",
+          "title": "Assign a shortcut to a style",
+          "workflows": [
+            "G85"
+          ]
+        },
+        {
+          "anchor": "tan3685f138b",
+          "title": "Use a keyboard shortcut to apply a style",
+          "workflows": [
+            "G85"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G86",
+      "source": "https://support.apple.com/guide/pages/copy-and-paste-text-styles-tan0d051d6af/mac",
+      "title": "Copy and paste text styles in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan619c93e0c",
+          "title": "Copy and paste a text style",
+          "workflows": [
+            "G86"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G87",
+      "source": "https://support.apple.com/guide/pages/format-fractions-automatically-tan031d3206d/mac",
+      "title": "Format fractions automatically in Pages on Mac",
+      "tasks": []
+    },
+    {
+      "id": "G88",
+      "source": "https://support.apple.com/guide/pages/create-and-use-character-styles-tan7aaef6765/mac",
+      "title": "Create and use character styles in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "apd1758051a2b554",
+          "title": "Apply a character style",
+          "workflows": [
+            "G88",
+            "G88b"
+          ]
+        },
+        {
+          "anchor": "apdc055798b07704",
+          "title": "Create a new character style",
+          "workflows": [
+            "G88"
+          ]
+        },
+        {
+          "anchor": "apdff0f694061ec4",
+          "title": "Update or revert a character style",
+          "workflows": [
+            "G88a"
+          ]
+        },
+        {
+          "anchor": "apda65e7b2e5d744",
+          "title": "Rename a character style",
+          "workflows": [
+            "G88a"
+          ]
+        },
+        {
+          "anchor": "apd6b1259f6f8d04",
+          "title": "Delete a character style",
+          "workflows": [
+            "G88a"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G89",
+      "source": "https://support.apple.com/guide/pages/ligatures-tanc87eaca89/mac",
+      "title": "Adjust character spacing in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan0c7cc50f8",
+          "title": "Increase or decrease the space between characters",
+          "workflows": [
+            "G89"
+          ]
+        },
+        {
+          "anchor": "tan33362e208",
+          "title": "Turn ligatures on or off for the document",
+          "workflows": [
+            "G89a"
+          ]
+        },
+        {
+          "anchor": "tan32528683e",
+          "title": "Turn ligatures on or off for selected text",
+          "workflows": [
+            "G89"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G90",
+      "source": "https://support.apple.com/guide/pages/add-drop-caps-tan91b247fab/mac",
+      "title": "Add a drop cap to a paragraph in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tanc361efdde",
+          "title": "Add a drop cap",
+          "workflows": [
+            "G90"
+          ]
+        },
+        {
+          "anchor": "tan6d00bf78b",
+          "title": "Save a custom drop cap style",
+          "workflows": [
+            "G90a"
+          ]
+        },
+        {
+          "anchor": "tan3e8f26929",
+          "title": "Delete a drop cap style",
+          "workflows": [
+            "G90a"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G91",
+      "source": "https://support.apple.com/guide/pages/raise-and-lower-characters-and-text-tan4745152e4/mac",
+      "title": "Raise and lower characters and text in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan1f9240de9",
+          "title": "Make characters superscript or subscript",
+          "workflows": [
+            "G91"
+          ]
+        },
+        {
+          "anchor": "apdb3d6f753b2404",
+          "title": "Raise and lower text without changing its size",
+          "workflows": [
+            "G91"
+          ]
+        },
+        {
+          "anchor": "tan173b86f19",
+          "title": "Make numerical suffixes superscript as you type",
+          "workflows": [
+            "G91a"
+          ]
+        },
+        {
+          "anchor": "apd5aefc1166f354",
+          "title": "Add buttons for superscript and subscript to the toolbar",
+          "workflows": [
+            "G91a"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G92",
+      "source": "https://support.apple.com/guide/pages/format-chinese-japanese-or-korean-text-tanfbd4156e/mac",
+      "title": "Format Chinese, Japanese, or Korean text in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tanfbd414f9",
+          "title": "Add Chinese or Japanese emphasis marks",
+          "workflows": [
+            "G92"
+          ]
+        },
+        {
+          "anchor": "tanfbd41062",
+          "title": "Use a Chinese, Japanese, or Korean list style",
+          "workflows": [
+            "G92"
+          ]
+        },
+        {
+          "anchor": "tan16fc779f8",
+          "title": "Use China mainland government standard font sizes",
+          "workflows": [
+            "G92"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G93",
+      "source": "https://support.apple.com/guide/pages/add-a-highlight-effect-to-text-taned4110e43/mac",
+      "title": "Add a background color to text in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tanaa668331c",
+          "title": "Add a background color to text",
+          "workflows": [
+            "G93"
+          ]
+        },
+        {
+          "anchor": "apdd714815448b54",
+          "title": "Remove a background color from text",
+          "workflows": [
+            "G93"
+          ]
+        },
+        {
+          "anchor": "tand1a021006",
+          "title": "Add a background color to a paragraph",
+          "workflows": [
+            "G93"
+          ]
+        },
+        {
+          "anchor": "apd24dae91d623c4",
+          "title": "Remove a background color from behind paragraphs",
+          "workflows": [
+            "G93"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G94",
+      "source": "https://support.apple.com/guide/pages/format-hyphens-dashes-and-quotation-marks-tanad45f9cce/mac",
+      "title": "Format hyphens, dashes, and quotation marks in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "apda610a8ca27bb4",
+          "title": "Change automatic hyphenation for a document",
+          "workflows": [
+            "G94"
+          ]
+        },
+        {
+          "anchor": "apdf881cd7bb56d4",
+          "title": "Add or remove hyphens in specific paragraphs",
+          "workflows": [
+            "G94"
+          ]
+        },
+        {
+          "anchor": "tanfac41772a",
+          "title": "Turn smart dashes on or off",
+          "workflows": [
+            "G94"
+          ]
+        },
+        {
+          "anchor": "tand0f738cf7",
+          "title": "Convert existing double hyphens to dashes",
+          "workflows": [
+            "G94"
+          ]
+        },
+        {
+          "anchor": "tanaf9752447",
+          "title": "Choose a default quotation mark style",
+          "workflows": [
+            "G94"
+          ]
+        },
+        {
+          "anchor": "tancd90c3579",
+          "title": "Change the style of existing quotation marks",
+          "workflows": [
+            "G94"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G95",
+      "source": "https://support.apple.com/guide/pages/set-line-and-paragraph-spacing-tanb74d5cbe9/mac",
+      "title": "Set line and paragraph spacing in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tand2f5b2d4f",
+          "title": "Set line spacing",
+          "workflows": [
+            "G95"
+          ]
+        },
+        {
+          "anchor": "tan67939466f",
+          "title": "Use custom line spacing",
+          "workflows": [
+            "G95"
+          ]
+        },
+        {
+          "anchor": "tanf609eb874",
+          "title": "Set paragraph spacing",
+          "workflows": [
+            "G95"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G96",
+      "source": "https://support.apple.com/guide/pages/set-paragraph-margins-tan92235a2d6/mac",
+      "title": "Set paragraph margins in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "apdcf6ac1ebb4464",
+          "title": "Change paragraph margins",
+          "workflows": [
+            "G96"
+          ]
+        },
+        {
+          "anchor": "apdd8d052127f1f4",
+          "title": "Indent the first line in a paragraph",
+          "workflows": [
+            "G96"
+          ]
+        },
+        {
+          "anchor": "tan7b3a7911e",
+          "title": "Create a hanging indent (or second-line indent)",
+          "workflows": [
+            "G96"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G97",
+      "source": "https://support.apple.com/guide/pages/format-lists-tan724896ee/mac",
+      "title": "Format lists in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan170c45897",
+          "title": "Create a list automatically",
+          "workflows": [
+            "G97"
+          ]
+        },
+        {
+          "anchor": "apdc8309f2f67394",
+          "title": "Format a list",
+          "workflows": [
+            "G97",
+            "G97a",
+            "G97b"
+          ]
+        },
+        {
+          "anchor": "tan72488af0",
+          "title": "Reorder list items",
+          "workflows": [
+            "G97"
+          ]
+        },
+        {
+          "anchor": "tan3cd0ee421",
+          "title": "Change the number or letter sequence",
+          "workflows": [
+            "G97a",
+            "G97b"
+          ]
+        },
+        {
+          "anchor": "tan255a9fb3a",
+          "title": "Customize bullets",
+          "workflows": [
+            "G97a"
+          ]
+        },
+        {
+          "anchor": "apde6df2096ec9e4",
+          "title": "Adjust the spacing and appearance of bullets, numbers, and letters",
+          "workflows": [
+            "G97",
+            "G97a"
+          ]
+        },
+        {
+          "anchor": "apdb0cfad111b584",
+          "title": "Create a hierarchical list style",
+          "workflows": [
+            "G97b",
+            "G97c"
+          ]
+        },
+        {
+          "anchor": "tan58c4e929f",
+          "title": "Update or revert a list style",
+          "workflows": [
+            "G97c"
+          ]
+        },
+        {
+          "anchor": "apd014590bbda834",
+          "title": "Rename or delete a list style",
+          "workflows": [
+            "G97c"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G98",
+      "source": "https://support.apple.com/guide/pages/set-tab-stops-tan39ebf390a/mac",
+      "title": "Set tab stops in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan72488bfc",
+          "title": "Set and remove tab stops",
+          "workflows": [
+            "G98"
+          ]
+        },
+        {
+          "anchor": "apd93b13b338efd4",
+          "title": "Set default spacing for tabs",
+          "workflows": [
+            "G98"
+          ]
+        },
+        {
+          "anchor": "apd1e7b327cf2594",
+          "title": "Add leader lines",
+          "workflows": [
+            "G98"
+          ]
+        },
+        {
+          "anchor": "apdeb414d5953fb4",
+          "title": "Change the symbol used for decimal-aligned tabs",
+          "workflows": [
+            "G98"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G99",
+      "source": "https://support.apple.com/guide/pages/align-and-justify-text-tanafea6d099/mac",
+      "title": "Align and justify text in Pages on Mac",
+      "tasks": []
+    },
+    {
+      "id": "G100",
+      "source": "https://support.apple.com/guide/pages/set-pagination-and-line-and-page-breaks-tand23f7b5d7/mac",
+      "title": "Set pagination and line and page breaks in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan72489204",
+          "title": "Force text to the next line or page",
+          "workflows": [
+            "G100"
+          ]
+        },
+        {
+          "anchor": "tan30ee01f20",
+          "title": "Prevent single lines of text from appearing at the top or bottom of a page",
+          "workflows": [
+            "G100a"
+          ]
+        },
+        {
+          "anchor": "tan7c7e6bae6",
+          "title": "Set how paragraphs break between pages",
+          "workflows": [
+            "G100a"
+          ]
+        },
+        {
+          "anchor": "apd21ed1549fea44",
+          "title": "Remove a formatting break",
+          "workflows": [
+            "G100"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G101",
+      "source": "https://support.apple.com/guide/pages/format-columns-of-text-tanea6d0807d/mac",
+      "title": "Format columns of text in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan724874a7",
+          "title": "Format columns of text",
+          "workflows": [
+            "G101"
+          ]
+        },
+        {
+          "anchor": "apd551be905150f4",
+          "title": "Force text to the top of the next column",
+          "workflows": [
+            "G101"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G102",
+      "source": "https://support.apple.com/guide/pages/link-text-boxes-tan6d9592dde/mac",
+      "title": "Link text boxes in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tanbc5117fc7",
+          "title": "Create a new thread",
+          "workflows": [
+            "G102"
+          ]
+        },
+        {
+          "anchor": "tan76f26dd0f",
+          "title": "Reorder linked text boxes",
+          "workflows": [
+            "G102a"
+          ]
+        },
+        {
+          "anchor": "tan820a9d060",
+          "title": "Assign a text box to a different thread",
+          "workflows": [
+            "G102a"
+          ]
+        },
+        {
+          "anchor": "tan0abe69155",
+          "title": "Start a new thread from a linked text box",
+          "workflows": [
+            "G102a"
+          ]
+        },
+        {
+          "anchor": "tan28f1fd219",
+          "title": "Change the style of all text or text boxes in a thread",
+          "workflows": [
+            "G102",
+            "G102b"
+          ]
+        },
+        {
+          "anchor": "tan2d9d9de63",
+          "title": "Unlink a text box",
+          "workflows": [
+            "G102a"
+          ]
+        },
+        {
+          "anchor": "tan789d706a8",
+          "title": "Delete a linked text box",
+          "workflows": [
+            "G102a"
+          ]
+        },
+        {
+          "anchor": "tan9a482dca7",
+          "title": "Lock or unlock a text box",
+          "workflows": [
+            "G102b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G103",
+      "source": "https://support.apple.com/guide/pages/add-borders-and-rules-lines-tan802e88b40/mac",
+      "title": "Add borders and rules (lines) in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan34b621ebe",
+          "title": "Add a border or rule to paragraphs",
+          "workflows": [
+            "G103"
+          ]
+        },
+        {
+          "anchor": "apd69a883e541bb4",
+          "title": "Remove a border or rule",
+          "workflows": [
+            "G103"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G104",
+      "source": "https://support.apple.com/guide/pages/set-paper-size-and-orientation-tan249e04269/mac",
+      "title": "Set paper size and orientation in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "apdb186a06d09664",
+          "title": "Set the page orientation",
+          "workflows": [
+            "G104"
+          ]
+        },
+        {
+          "anchor": "apd30e898e907214",
+          "title": "Set a default printer and standard paper size",
+          "workflows": [
+            "G104"
+          ]
+        },
+        {
+          "anchor": "apd11aad067f0724",
+          "title": "Set a custom paper size",
+          "workflows": [
+            "G104"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G105",
+      "source": "https://support.apple.com/guide/pages/set-document-margins-tanf2202113e/mac",
+      "title": "Set document margins in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tanca9167b76",
+          "title": "Set document margins for a word-processing document",
+          "workflows": [
+            "G105"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G106",
+      "source": "https://support.apple.com/guide/pages/set-up-facing-pages-tan026e4c95a/mac",
+      "title": "Set up facing pages in Pages documents on Mac",
+      "tasks": [
+        {
+          "anchor": "tan19250e955",
+          "title": "Set up facing pages in a word-processing document",
+          "workflows": [
+            "G106"
+          ]
+        },
+        {
+          "anchor": "tanb84dcc0f7",
+          "title": "Set up facing pages in a page layout document",
+          "workflows": [
+            "G106"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G107",
+      "source": "https://support.apple.com/guide/pages/page-templates-tan1959e234e/mac",
+      "title": "Create and use page templates in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan11b15f6ae",
+          "title": "Add a new page template",
+          "workflows": [
+            "G107",
+            "G107a"
+          ]
+        },
+        {
+          "anchor": "tan4a01f1034",
+          "title": "Edit a page template",
+          "workflows": [
+            "G107a",
+            "G107b"
+          ]
+        },
+        {
+          "anchor": "tana2911c0e6",
+          "title": "Rename a page template",
+          "workflows": [
+            "G107"
+          ]
+        },
+        {
+          "anchor": "tan94cbebad0",
+          "title": "Create a new page template based on a page in the document",
+          "workflows": [
+            "G107a"
+          ]
+        },
+        {
+          "anchor": "tan91262468c",
+          "title": "Tag objects to simplify switching page templates",
+          "workflows": [
+            "G107a"
+          ]
+        },
+        {
+          "anchor": "tanfa1302e4f",
+          "title": "Apply a different page template",
+          "workflows": [
+            "G107"
+          ]
+        },
+        {
+          "anchor": "tan76e3e8450",
+          "title": "Reapply a page template",
+          "workflows": [
+            "G107"
+          ]
+        },
+        {
+          "anchor": "tanf49f286d9",
+          "title": "Delete a page template",
+          "workflows": [
+            "G107"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G108",
+      "source": "https://support.apple.com/guide/pages/add-pages-tan57c5708f7/mac",
+      "title": "Add pages in Pages on Mac",
+      "tasks": []
+    },
+    {
+      "id": "G109",
+      "source": "https://support.apple.com/guide/pages/add-and-format-sections-tan7984a4b96/mac",
+      "title": "Add and format sections in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan02ea94703",
+          "title": "Start a new section at the insertion point",
+          "workflows": [
+            "G109"
+          ]
+        },
+        {
+          "anchor": "tan90745123c",
+          "title": "Start a new section at the top of the current page",
+          "workflows": [
+            "G109"
+          ]
+        },
+        {
+          "anchor": "tand758f7e55",
+          "title": "Add a blank section after the current section",
+          "workflows": [
+            "G109"
+          ]
+        },
+        {
+          "anchor": "tanb4805be07",
+          "title": "Format a section",
+          "workflows": [
+            "G109"
+          ]
+        },
+        {
+          "anchor": "tan20d750687",
+          "title": "View a document’s sections",
+          "workflows": [
+            "G109"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G110",
+      "source": "https://support.apple.com/guide/pages/rearrange-pages-or-sections-tanfec22c609/mac",
+      "title": "Rearrange pages or sections in Pages on Mac",
+      "tasks": []
+    },
+    {
+      "id": "G111",
+      "source": "https://support.apple.com/guide/pages/duplicate-pages-or-sections-tan8569ca593/mac",
+      "title": "Duplicate pages or sections in Pages on Mac",
+      "tasks": []
+    },
+    {
+      "id": "G112",
+      "source": "https://support.apple.com/guide/pages/delete-pages-or-sections-tan754170cbb/mac",
+      "title": "Delete pages or sections in Pages on Mac",
+      "tasks": []
+    },
+    {
+      "id": "G113",
+      "source": "https://support.apple.com/guide/pages/table-of-contents-tan5b8c588d6/mac",
+      "title": "Create a table of contents in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan810386863",
+          "title": "Create a table of contents",
+          "workflows": [
+            "G113",
+            "G113a"
+          ]
+        },
+        {
+          "anchor": "tan4cfcfcb17",
+          "title": "Insert a table of contents into a word-processing document, format the text, and add leader lines",
+          "workflows": [
+            "G113",
+            "G113b"
+          ]
+        },
+        {
+          "anchor": "tanf3c9eb4f3",
+          "title": "Customize the paragraph styles in an inserted table of contents",
+          "workflows": [
+            "G113b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G114",
+      "source": "https://support.apple.com/guide/pages/bibliography-tan0e6bf8310/mac",
+      "title": "Add a bibliography in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tancb07ebf80",
+          "title": "Choose a bibliography format",
+          "workflows": [
+            "G114"
+          ]
+        },
+        {
+          "anchor": "tand9533af75",
+          "title": "Add a citation",
+          "workflows": [
+            "G114"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G115",
+      "source": "https://support.apple.com/guide/pages/footnotes-and-endnotes-tanbb3f4cb/mac",
+      "title": "Use footnotes and endnotes in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tanbb3f67f",
+          "title": "Insert a note",
+          "workflows": [
+            "G115"
+          ]
+        },
+        {
+          "anchor": "tanbb3eb29",
+          "title": "Convert notes from one type to another",
+          "workflows": [
+            "G115"
+          ]
+        },
+        {
+          "anchor": "tanbb3f23d",
+          "title": "Change the look of note text",
+          "workflows": [
+            "G115a"
+          ]
+        },
+        {
+          "anchor": "tanbb3f152",
+          "title": "Change the symbol for notes",
+          "workflows": [
+            "G115a"
+          ]
+        },
+        {
+          "anchor": "tanbb3f3f1",
+          "title": "Change numbering for notes",
+          "workflows": [
+            "G115a"
+          ]
+        },
+        {
+          "anchor": "tanbb3f317",
+          "title": "Remove a note",
+          "workflows": [
+            "G115"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G116",
+      "source": "https://support.apple.com/guide/pages/headers-and-footers-tan7248753e/mac",
+      "title": "Add and remove headers and footers in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tanf3ffd42ff",
+          "title": "Add headers and footers in a word-processing document",
+          "workflows": [
+            "G116",
+            "G116a",
+            "G116d"
+          ]
+        },
+        {
+          "anchor": "tan22893cc79",
+          "title": "Add headers and footers in a page layout document",
+          "workflows": [
+            "G116b"
+          ]
+        },
+        {
+          "anchor": "tan75ced9d37",
+          "title": "Add an image to a header or footer",
+          "workflows": [
+            "G116c"
+          ]
+        },
+        {
+          "anchor": "tand537a5cc3",
+          "title": "Delete headers or footers in a document",
+          "workflows": [
+            "G116",
+            "G116a",
+            "G116b",
+            "G116c"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G117",
+      "source": "https://support.apple.com/guide/pages/add-page-numbers-tan5387422b5/mac",
+      "title": "Add page numbers in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "apddb095d256bef4",
+          "title": "Add page numbers",
+          "workflows": [
+            "G117"
+          ]
+        },
+        {
+          "anchor": "tan3e6763ea1",
+          "title": "Add page numbers outside the header or footer",
+          "workflows": [
+            "G117"
+          ]
+        },
+        {
+          "anchor": "tan6e9c6ec3e",
+          "title": "Change the starting number and number style",
+          "workflows": [
+            "G117a"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G118",
+      "source": "https://support.apple.com/guide/pages/change-the-page-background-tanc71e3248e/mac",
+      "title": "Change the page background in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tancda1bc326",
+          "title": "Change the background of individual pages",
+          "workflows": [
+            "G118"
+          ]
+        },
+        {
+          "anchor": "tan78cb88997",
+          "title": "Change the background of a page template",
+          "workflows": [
+            "G118"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G119",
+      "source": "https://support.apple.com/guide/pages/add-a-border-around-a-page-tanbac0a687f/mac",
+      "title": "Add a border around a page in Pages on Mac",
+      "tasks": []
+    },
+    {
+      "id": "G120",
+      "source": "https://support.apple.com/guide/pages/add-watermarks-and-background-objects-tan9fdc65243/mac",
+      "title": "Add watermarks and background objects in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tanf32b3d55e",
+          "title": "Add a watermark (section layout object)",
+          "workflows": [
+            "G120"
+          ]
+        },
+        {
+          "anchor": "tanf0519af0e",
+          "title": "Edit or delete a section layout object",
+          "workflows": [
+            "G120",
+            "G120a"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G121",
+      "source": "https://support.apple.com/guide/pages/create-a-custom-template-tan526e83fd0/mac",
+      "title": "Create a custom template in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "apd728d3ad122394",
+          "title": "Save a document as a template",
+          "workflows": [
+            "G121"
+          ]
+        },
+        {
+          "anchor": "tana86697ad2",
+          "title": "Create a custom template",
+          "workflows": [
+            "G121"
+          ]
+        },
+        {
+          "anchor": "apd7050096616994",
+          "title": "Rename or delete a custom template",
+          "workflows": [
+            "G121"
+          ]
+        },
+        {
+          "anchor": "tan6a8c23448",
+          "title": "Edit a custom template",
+          "workflows": [
+            "G121"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G122",
+      "source": "https://support.apple.com/guide/pages/add-an-image-tanb3bc78786/mac",
+      "title": "Add an image in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tand7e39e01e",
+          "title": "Add or replace an image",
+          "workflows": [
+            "G122",
+            "G122c"
+          ]
+        },
+        {
+          "anchor": "tan7142ebbc6",
+          "title": "Generate an image from a text description",
+          "workflows": [
+            "G122b"
+          ]
+        },
+        {
+          "anchor": "tan36c6d76db",
+          "title": "Create a media placeholder",
+          "workflows": [
+            "G122a"
+          ]
+        },
+        {
+          "anchor": "tancc7f79169",
+          "title": "Take a photo or scan with iPhone or iPad and add it to a document",
+          "workflows": [
+            "G122b"
+          ]
+        },
+        {
+          "anchor": "tan8a5df0cb5",
+          "title": "If you can’t replace an image or other object",
+          "workflows": [
+            "G122",
+            "G122a"
+          ]
+        },
+        {
+          "anchor": "tan21fbd947b",
+          "title": "Add an image description",
+          "workflows": [
+            "G122a"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G123",
+      "source": "https://support.apple.com/guide/pages/add-an-image-gallery-tand1fd03aa2/mac",
+      "title": "Add an image gallery in Pages on Mac",
+      "tasks": []
+    },
+    {
+      "id": "G124",
+      "source": "https://support.apple.com/guide/pages/edit-an-image-tan0fbbd8428/mac",
+      "title": "Edit an image in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tanbca27890d",
+          "title": "Mask (crop) a photo",
+          "workflows": [
+            "G124"
+          ]
+        },
+        {
+          "anchor": "tan2c08c2f3f",
+          "title": "Auto Crop a photo",
+          "workflows": [
+            "G124c"
+          ]
+        },
+        {
+          "anchor": "tan47ab87a02",
+          "title": "Remove a background or color from a photo",
+          "workflows": [
+            "G124b"
+          ]
+        },
+        {
+          "anchor": "tand424be76b",
+          "title": "Adjust exposure, saturation, and other image settings",
+          "workflows": [
+            "G124a"
+          ]
+        },
+        {
+          "anchor": "tan7d3e5a2b1",
+          "title": "Edit an image with Pixelmator Pro",
+          "workflows": [
+            "G124c"
+          ]
+        },
+        {
+          "anchor": "tana7add1eca",
+          "title": "Edit an image with a text description",
+          "workflows": [
+            "G124c"
+          ]
+        },
+        {
+          "anchor": "tanb6b1703b4",
+          "title": "Increase resolution with Super Resolution",
+          "workflows": [
+            "G124c"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G125",
+      "source": "https://support.apple.com/guide/pages/add-and-edit-a-shape-tan9ad18c384/mac",
+      "title": "Add and edit a shape in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan91a491164",
+          "title": "Add a shape",
+          "workflows": [
+            "G125",
+            "G125a"
+          ]
+        },
+        {
+          "anchor": "tan6d923a673",
+          "title": "Adjust curves along the edge of a shape",
+          "workflows": [
+            "G125b"
+          ]
+        },
+        {
+          "anchor": "tanf18c127ae",
+          "title": "Adjust the features of a shape",
+          "workflows": [
+            "G125a"
+          ]
+        },
+        {
+          "anchor": "tandaf2c8e1",
+          "title": "Generate a shape",
+          "workflows": [
+            "G125b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G126",
+      "source": "https://support.apple.com/guide/pages/combine-or-break-apart-shapes-tan719325126/mac",
+      "title": "Combine or break apart shapes in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tana4d86f5ec",
+          "title": "Break apart a compound shape",
+          "workflows": [
+            "G126"
+          ]
+        },
+        {
+          "anchor": "tan72c1a6713",
+          "title": "Break apart an SVG image into shapes",
+          "workflows": [
+            "G126"
+          ]
+        },
+        {
+          "anchor": "tan09f047131",
+          "title": "Combine shapes to create a new shape",
+          "workflows": [
+            "G126"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G127",
+      "source": "https://support.apple.com/guide/pages/draw-a-shape-tan34681a1cd/mac",
+      "title": "Draw a shape in Pages on Mac",
+      "tasks": []
+    },
+    {
+      "id": "G128",
+      "source": "https://support.apple.com/guide/pages/save-a-shape-to-the-shapes-library-tancb0d1c0b3/mac",
+      "title": "Save a shape to the shapes library in Pages on Mac",
+      "tasks": []
+    },
+    {
+      "id": "G129",
+      "source": "https://support.apple.com/guide/pages/add-and-align-text-inside-a-shape-tan3c3a4ec1b/mac",
+      "title": "Add and align text inside a shape in Pages on Mac",
+      "tasks": []
+    },
+    {
+      "id": "G130",
+      "source": "https://support.apple.com/guide/pages/add-3d-objects-tan70600c88d/mac",
+      "title": "Add 3D objects in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tand13234666",
+          "title": "Add or replace a 3D object",
+          "workflows": [
+            "G130"
+          ]
+        },
+        {
+          "anchor": "tanadde82f07",
+          "title": "Edit a 3D object",
+          "workflows": [
+            "G130"
+          ]
+        },
+        {
+          "anchor": "tan2c3dd5955",
+          "title": "Add a description to a 3D object",
+          "workflows": [
+            "G130"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G131",
+      "source": "https://support.apple.com/guide/pages/add-lines-and-arrows-tana3148ea61/mac",
+      "title": "Add lines and arrows in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan9ae7c4baf",
+          "title": "Add and edit a line",
+          "workflows": [
+            "G131",
+            "G131a"
+          ]
+        },
+        {
+          "anchor": "apd4a50de93c5a04",
+          "title": "Edit line curves and corners",
+          "workflows": [
+            "G131"
+          ]
+        },
+        {
+          "anchor": "apd3b0c16083d514",
+          "title": "Connect two objects with a line",
+          "workflows": [
+            "G131b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G132",
+      "source": "https://support.apple.com/guide/pages/animate-share-or-save-drawings-tane3a18e6f4/mac",
+      "title": "Animate, share, or save drawings in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan0dc215c9c",
+          "title": "Animate a drawing",
+          "workflows": [
+            "G132"
+          ]
+        },
+        {
+          "anchor": "tan930f45303",
+          "title": "Add a drawing description",
+          "workflows": [
+            "G132"
+          ]
+        },
+        {
+          "anchor": "tan547f059f1",
+          "title": "Share or save a drawing",
+          "workflows": [
+            "G132"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G133",
+      "source": "https://support.apple.com/guide/pages/add-video-and-audio-tan785873ed3/mac",
+      "title": "Add video and audio in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan1d7c1bb63",
+          "title": "Add video or audio",
+          "workflows": [
+            "G133",
+            "G133b"
+          ]
+        },
+        {
+          "anchor": "tan7c52a9f38",
+          "title": "Add a premium video from the Content Hub",
+          "workflows": [
+            "G133a"
+          ]
+        },
+        {
+          "anchor": "tanc86d152c9",
+          "title": "Add a video from the web",
+          "workflows": [
+            "G133a"
+          ]
+        },
+        {
+          "anchor": "apd85744679f08e4",
+          "title": "Replace video or audio",
+          "workflows": [
+            "G133"
+          ]
+        },
+        {
+          "anchor": "tan55e97c1d8",
+          "title": "Add a video description",
+          "workflows": [
+            "G133"
+          ]
+        },
+        {
+          "anchor": "tan023f8e67c",
+          "title": "Add an audio description",
+          "workflows": [
+            "G133"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G134",
+      "source": "https://support.apple.com/guide/pages/record-audio-tana6bcd99e0/mac",
+      "title": "Record audio in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tancd3c3ce1f",
+          "title": "Record audio",
+          "workflows": [
+            "G134"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G135",
+      "source": "https://support.apple.com/guide/pages/edit-video-and-audio-tan5c3a11718/mac",
+      "title": "Edit video and audio in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan1742b7b36",
+          "title": "Set video or audio looping",
+          "workflows": [
+            "G135"
+          ]
+        },
+        {
+          "anchor": "apd5d31928d155a4",
+          "title": "Trim video or audio",
+          "workflows": [
+            "G135"
+          ]
+        },
+        {
+          "anchor": "apd0a819a2978524",
+          "title": "Change the thumbnail for a video",
+          "workflows": [
+            "G135"
+          ]
+        },
+        {
+          "anchor": "tane762bda6a",
+          "title": "Adjust playback volume",
+          "workflows": [
+            "G135"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G136",
+      "source": "https://support.apple.com/guide/pages/set-movie-and-image-formats-tandbe460fa9/mac",
+      "title": "Set movie and image formats for Pages documents on Mac",
+      "tasks": [
+        {
+          "anchor": "tan310f41c1d",
+          "title": "Optimize video and image formats",
+          "workflows": [
+            "G136"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G137",
+      "source": "https://support.apple.com/guide/pages/position-and-align-objects-tanc9ead56b9/mac",
+      "title": "Position and align objects in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tanebe27af3d",
+          "title": "Align an object using x and y coordinates",
+          "workflows": [
+            "G137"
+          ]
+        },
+        {
+          "anchor": "apd7f91cf0c53a24",
+          "title": "Move an object incrementally",
+          "workflows": [
+            "G137"
+          ]
+        },
+        {
+          "anchor": "tanabcea4a9b",
+          "title": "Align objects vertically or horizontally",
+          "workflows": [
+            "G137"
+          ]
+        },
+        {
+          "anchor": "tanb92b97c22",
+          "title": "Equally space objects",
+          "workflows": [
+            "G137"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G138",
+      "source": "https://support.apple.com/guide/pages/place-objects-with-text-tand6205cf6d/mac",
+      "title": "Place objects with text in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan7676a8a09",
+          "title": "Anchor an object to the page or to text",
+          "workflows": [
+            "G138"
+          ]
+        },
+        {
+          "anchor": "tan206cba0fd",
+          "title": "Wrap text around an object",
+          "workflows": [
+            "G138a"
+          ]
+        },
+        {
+          "anchor": "tane97685f79",
+          "title": "Place objects inline with text in a text box or shape",
+          "workflows": [
+            "G138b"
+          ]
+        },
+        {
+          "anchor": "tan099a7a047",
+          "title": "Move an inline object to the page",
+          "workflows": [
+            "G138"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G139",
+      "source": "https://support.apple.com/guide/pages/use-alignment-guides-tan5e2833bf7/mac",
+      "title": "Use alignment guides in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tandf1c0f1ce",
+          "title": "Turn on alignment guides",
+          "workflows": [
+            "G139"
+          ]
+        },
+        {
+          "anchor": "tan32bdb192e",
+          "title": "Add persistent alignment guides",
+          "workflows": [
+            "G139"
+          ]
+        },
+        {
+          "anchor": "tanfb9095f5e",
+          "title": "Remove, hide, or clear persistent alignment guides",
+          "workflows": [
+            "G139"
+          ]
+        },
+        {
+          "anchor": "apd8b79d37816734",
+          "title": "Change the color of alignment guides",
+          "workflows": [
+            "G139"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G140",
+      "source": "https://support.apple.com/guide/pages/layer-group-and-lock-objects-tan5eab46568/mac",
+      "title": "Layer, group, and lock objects in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tand83566db7",
+          "title": "Layer objects",
+          "workflows": [
+            "G140"
+          ]
+        },
+        {
+          "anchor": "tan375f17b3e",
+          "title": "Group or ungroup objects",
+          "workflows": [
+            "G140"
+          ]
+        },
+        {
+          "anchor": "tan18b6b6130",
+          "title": "Lock or unlock objects",
+          "workflows": [
+            "G140a"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G141",
+      "source": "https://support.apple.com/guide/pages/change-the-transparency-of-an-object-tane985ef30f/mac",
+      "title": "Change object transparency in Pages on Mac",
+      "tasks": []
+    },
+    {
+      "id": "G142",
+      "source": "https://support.apple.com/guide/pages/fill-shapes-text-boxes-color-image-tana91415979/mac",
+      "title": "Fill shapes and text boxes with color or an image in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tane15075296",
+          "title": "Fill with a color or gradient",
+          "workflows": [
+            "G142",
+            "G142a"
+          ]
+        },
+        {
+          "anchor": "tan600efbcdd",
+          "title": "Fill with an image",
+          "workflows": [
+            "G142b"
+          ]
+        },
+        {
+          "anchor": "tan4052fce19",
+          "title": "Save a custom fill",
+          "workflows": [
+            "G142",
+            "G142a",
+            "G142b"
+          ]
+        },
+        {
+          "anchor": "tan2b6e0ff2a",
+          "title": "Remove a fill",
+          "workflows": [
+            "G142",
+            "G142a",
+            "G142b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G143",
+      "source": "https://support.apple.com/guide/pages/add-a-border-to-an-object-tan14a575e90/mac",
+      "title": "Add a border to an object in Pages on Mac",
+      "tasks": []
+    },
+    {
+      "id": "G144",
+      "source": "https://support.apple.com/guide/pages/add-a-caption-or-title-taneb1d1f4a5/mac",
+      "title": "Add a caption or title to objects in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan169e64b4e",
+          "title": "Add a caption",
+          "workflows": [
+            "G144"
+          ]
+        },
+        {
+          "anchor": "tandd9af3f84",
+          "title": "Add a title",
+          "workflows": [
+            "G144a"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G145",
+      "source": "https://support.apple.com/guide/pages/add-a-reflection-or-shadow-tan0f46b6d67/mac",
+      "title": "Add a reflection or shadow in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan77b029d9c",
+          "title": "Add a reflection",
+          "workflows": [
+            "G145"
+          ]
+        },
+        {
+          "anchor": "tan151f71fdf",
+          "title": "Add a shadow",
+          "workflows": [
+            "G145"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G146",
+      "source": "https://support.apple.com/guide/pages/use-object-styles-tan8728fa657/mac",
+      "title": "Use object styles in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "taneeda44d7e",
+          "title": "Apply a style to an object",
+          "workflows": [
+            "G146"
+          ]
+        },
+        {
+          "anchor": "tanc130ee150",
+          "title": "Create a new object style",
+          "workflows": [
+            "G146"
+          ]
+        },
+        {
+          "anchor": "tand0412a866",
+          "title": "Organize or delete object styles",
+          "workflows": [
+            "G146"
+          ]
+        },
+        {
+          "anchor": "tan6a5b4484a",
+          "title": "Redefine object styles",
+          "workflows": [
+            "G146"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G147",
+      "source": "https://support.apple.com/guide/pages/resize-rotate-and-flip-objects-tan114930688/mac",
+      "title": "Resize, rotate, and flip objects in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan01a9acca0",
+          "title": "Resize an object",
+          "workflows": [
+            "G147"
+          ]
+        },
+        {
+          "anchor": "tan17caa1e1f",
+          "title": "Rotate an object",
+          "workflows": [
+            "G147"
+          ]
+        },
+        {
+          "anchor": "tan95857f622",
+          "title": "Flip an object",
+          "workflows": [
+            "G147"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G148",
+      "source": "https://support.apple.com/guide/pages/add-or-delete-a-table-tan0c9e54229/mac",
+      "title": "Add or delete a table in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "apd81b1621085d54",
+          "title": "Add a new table",
+          "workflows": [
+            "G148"
+          ]
+        },
+        {
+          "anchor": "tana4afd0c87",
+          "title": "Create a table from existing cells",
+          "workflows": [
+            "G148a"
+          ]
+        },
+        {
+          "anchor": "tan0f08f35b8",
+          "title": "Delete a table",
+          "workflows": [
+            "G148a"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G149",
+      "source": "https://support.apple.com/guide/pages/select-tables-cells-rows-and-columns-tan661e2f40a/mac",
+      "title": "Select tables, cells, rows, and columns in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan51164cffd",
+          "title": "Select a table",
+          "workflows": [
+            "G149"
+          ]
+        },
+        {
+          "anchor": "tan486a990c2",
+          "title": "Select cells",
+          "workflows": [
+            "G149"
+          ]
+        },
+        {
+          "anchor": "tana3f5d303d",
+          "title": "Select rows and columns",
+          "workflows": [
+            "G149"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G150",
+      "source": "https://support.apple.com/guide/pages/add-or-remove-table-rows-and-columns-tanc921265e9/mac",
+      "title": "Add or remove table rows and columns in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan513afe1f2",
+          "title": "Add or remove table rows and columns",
+          "workflows": [
+            "G150"
+          ]
+        },
+        {
+          "anchor": "tan14880eae9",
+          "title": "Add or remove header rows and columns",
+          "workflows": [
+            "G150a"
+          ]
+        },
+        {
+          "anchor": "tand53ce447e",
+          "title": "Repeat table header rows on multiple pages",
+          "workflows": [
+            "G150a"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G151",
+      "source": "https://support.apple.com/guide/pages/move-table-rows-and-columns-tana511f116b/mac",
+      "title": "Move table rows and columns in Pages on Mac",
+      "tasks": []
+    },
+    {
+      "id": "G152",
+      "source": "https://support.apple.com/guide/pages/resize-table-rows-and-columns-tane5bb1a9b6/mac",
+      "title": "Resize table rows and columns in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "apd62d1dfa178d94",
+          "title": "Resize table rows or columns manually",
+          "workflows": [
+            "G152"
+          ]
+        },
+        {
+          "anchor": "apd4f30da73f8854",
+          "title": "Resize a table row or column precisely",
+          "workflows": [
+            "G152"
+          ]
+        },
+        {
+          "anchor": "apd293a64db14544",
+          "title": "Size a table row or column to fit its contents",
+          "workflows": [
+            "G152"
+          ]
+        },
+        {
+          "anchor": "apd0a8ce400f2d24",
+          "title": "Make table rows or columns the same size",
+          "workflows": [
+            "G152"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G153",
+      "source": "https://support.apple.com/guide/pages/merge-or-unmerge-table-cells-taneef63d4fa/mac",
+      "title": "Merge or unmerge table cells in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "apd9cffdd1d94d34",
+          "title": "Merge cells",
+          "workflows": [
+            "G153"
+          ]
+        },
+        {
+          "anchor": "apddb699c212c974",
+          "title": "Unmerge cells",
+          "workflows": [
+            "G153"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G154",
+      "source": "https://support.apple.com/guide/pages/change-the-look-of-table-text-tana77607537/mac",
+      "title": "Change the look of table text in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan9fe676b4e",
+          "title": "Change the font, size, and color of selected table text",
+          "workflows": [
+            "G154"
+          ]
+        },
+        {
+          "anchor": "tan9d2ff9672",
+          "title": "Change the font size for all table text",
+          "workflows": [
+            "G154"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G155",
+      "source": "https://support.apple.com/guide/pages/show-hide-or-edit-a-table-title-tanc388a772c/mac",
+      "title": "Show, hide, or edit a table title in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "apdf44f93370bfb4",
+          "title": "Show or hide a table title",
+          "workflows": [
+            "G155"
+          ]
+        },
+        {
+          "anchor": "apd306ad2aa7e034",
+          "title": "Edit a table title",
+          "workflows": [
+            "G155"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G156",
+      "source": "https://support.apple.com/guide/pages/change-table-gridlines-and-colors-tanc80345ef4/mac",
+      "title": "Change table gridlines and colors in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan08ed3a334",
+          "title": "Change the table outline and gridlines",
+          "workflows": [
+            "G156"
+          ]
+        },
+        {
+          "anchor": "tan34189b416",
+          "title": "Change the border and background of table cells",
+          "workflows": [
+            "G156"
+          ]
+        },
+        {
+          "anchor": "tane73964dd8",
+          "title": "Alternate the table row colors",
+          "workflows": [
+            "G156"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G157",
+      "source": "https://support.apple.com/guide/pages/use-table-styles-tan6698de8db/mac",
+      "title": "Use table styles in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan913099f41",
+          "title": "Apply a different style to a table",
+          "workflows": [
+            "G157"
+          ]
+        },
+        {
+          "anchor": "tanfa4516a90",
+          "title": "Revert changes to a table style",
+          "workflows": [
+            "G157"
+          ]
+        },
+        {
+          "anchor": "tanf0ee39d45",
+          "title": "Save a table as a new style",
+          "workflows": [
+            "G157"
+          ]
+        },
+        {
+          "anchor": "apdf87da35f40474",
+          "title": "Create a table style that uses the colors in an image",
+          "workflows": [
+            "G157"
+          ]
+        },
+        {
+          "anchor": "tan3835acaa6",
+          "title": "Redefine a table style",
+          "workflows": [
+            "G157"
+          ]
+        },
+        {
+          "anchor": "tan3225c0819",
+          "title": "Organize table styles",
+          "workflows": [
+            "G157"
+          ]
+        },
+        {
+          "anchor": "tan12b0566b1",
+          "title": "Delete a table style",
+          "workflows": [
+            "G157"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G158",
+      "source": "https://support.apple.com/guide/pages/resize-move-or-lock-a-table-tand4b4df5c5/mac",
+      "title": "Resize, move, or lock a table in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan4cb8c4b8b",
+          "title": "Resize a table",
+          "workflows": [
+            "G158"
+          ]
+        },
+        {
+          "anchor": "tan5768c45ed",
+          "title": "Move a table",
+          "workflows": [
+            "G158"
+          ]
+        },
+        {
+          "anchor": "tance3b33aa2",
+          "title": "Lock or unlock a table",
+          "workflows": [
+            "G158"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G159",
+      "source": "https://support.apple.com/guide/pages/add-and-edit-cell-content-tan3af7438f2/mac",
+      "title": "Add and edit cell content in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tanc4eaf563f",
+          "title": "Add content to cells",
+          "workflows": [
+            "G159",
+            "G159c"
+          ]
+        },
+        {
+          "anchor": "tan04aff32fd",
+          "title": "Wrap text to fit in a cell",
+          "workflows": [
+            "G159a"
+          ]
+        },
+        {
+          "anchor": "apd0622e39b73184",
+          "title": "Clear content from a range of cells",
+          "workflows": [
+            "G159c"
+          ]
+        },
+        {
+          "anchor": "tan3ef9627ea",
+          "title": "Autofill cells",
+          "workflows": [
+            "G159d"
+          ]
+        },
+        {
+          "anchor": "apd905207c087ec4",
+          "title": "Turn autocomplete suggestions off or on",
+          "workflows": [
+            "G159e"
+          ]
+        },
+        {
+          "anchor": "tande97f7066",
+          "title": "Add an object to a table cell",
+          "workflows": [
+            "G159b"
+          ]
+        },
+        {
+          "anchor": "tancbc0e78a9",
+          "title": "Show a table cell’s row and column",
+          "workflows": [
+            "G159b"
+          ]
+        },
+        {
+          "anchor": "apd3e65ff9589a24",
+          "title": "Copy or move table cells",
+          "workflows": [
+            "G159c",
+            "G159e"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G160",
+      "source": "https://support.apple.com/guide/pages/format-dates-currency-and-more-tan0e0aa7b51/mac",
+      "title": "Format dates, currency, and more in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan50b6df35c",
+          "title": "Format cells automatically",
+          "workflows": [
+            "G160"
+          ]
+        },
+        {
+          "anchor": "tan670cd6f9c",
+          "title": "Numbers",
+          "workflows": [
+            "G160",
+            "G160b"
+          ]
+        },
+        {
+          "anchor": "tan82712a268",
+          "title": "Currency (units of monetary value)",
+          "workflows": [
+            "G160a"
+          ]
+        },
+        {
+          "anchor": "tan7245d70c5",
+          "title": "Percentages",
+          "workflows": [
+            "G160a"
+          ]
+        },
+        {
+          "anchor": "tan8463be56b",
+          "title": "Date and time",
+          "workflows": [
+            "G160c"
+          ]
+        },
+        {
+          "anchor": "tanf971f4439",
+          "title": "Durations (units of time)",
+          "workflows": [
+            "G160c"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G161",
+      "source": "https://support.apple.com/guide/pages/create-a-custom-table-cell-format-tan090042718/mac",
+      "title": "Create a custom table cell format in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tanfb4fe47f6",
+          "title": "Create a custom number format",
+          "workflows": [
+            "G161",
+            "G161b"
+          ]
+        },
+        {
+          "anchor": "tan8b4278883",
+          "title": "Create a custom date and time format",
+          "workflows": [
+            "G161",
+            "G161b"
+          ]
+        },
+        {
+          "anchor": "tan6afbd1842",
+          "title": "Create a custom text format",
+          "workflows": [
+            "G161",
+            "G161b"
+          ]
+        },
+        {
+          "anchor": "tan2e3e99368",
+          "title": "Edit or delete a custom cell format",
+          "workflows": [
+            "G161",
+            "G161a",
+            "G161b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G162",
+      "source": "https://support.apple.com/guide/pages/format-tables-for-bidirectional-text-tan3ac4e1b94/mac",
+      "title": "Format tables for bidirectional text in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan8f86278ba",
+          "title": "Change text direction in a table",
+          "workflows": [
+            "G162"
+          ]
+        },
+        {
+          "anchor": "tan19f9a88dd",
+          "title": "Reverse table direction",
+          "workflows": [
+            "G162"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G163",
+      "source": "https://support.apple.com/guide/pages/highlight-cells-conditionally-tan1c959548d/mac",
+      "title": "Highlight cells conditionally in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tancd41ab0bd",
+          "title": "Add a highlighting rule",
+          "workflows": [
+            "G163",
+            "G163a",
+            "G163b",
+            "G163c"
+          ]
+        },
+        {
+          "anchor": "tan62853fdce",
+          "title": "Repeat a highlighting rule",
+          "workflows": [
+            "G163d"
+          ]
+        },
+        {
+          "anchor": "tanf8fab1a62",
+          "title": "Delete a highlighting rule",
+          "workflows": [
+            "G163d"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G164",
+      "source": "https://support.apple.com/guide/pages/alphabetize-or-sort-table-data-tan407430bc2/mac",
+      "title": "Alphabetize or sort table data in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan08fc06774",
+          "title": "Alphabetize or sort table data",
+          "workflows": [
+            "G164"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G165",
+      "source": "https://support.apple.com/guide/pages/calculate-values-using-data-in-table-cells-tana41710df7/mac",
+      "title": "Calculate values using data in table cells in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tanda3622470",
+          "title": "Use the Formula Editor like a calculator",
+          "workflows": [
+            "G165a"
+          ]
+        },
+        {
+          "anchor": "tan36df34946",
+          "title": "Insert a formula",
+          "workflows": [
+            "G165",
+            "G165a"
+          ]
+        },
+        {
+          "anchor": "tana750ac09e",
+          "title": "Insert a function",
+          "workflows": [
+            "G165",
+            "G165b",
+            "G165c",
+            "G165d"
+          ]
+        },
+        {
+          "anchor": "tanf43e5db10",
+          "title": "Compare values using a formula",
+          "workflows": [
+            "G165a"
+          ]
+        },
+        {
+          "anchor": "apde83f6e84ec164",
+          "title": "Refer to cells in formulas",
+          "workflows": [
+            "G165a",
+            "G165c",
+            "G165e"
+          ]
+        },
+        {
+          "anchor": "tan23361374d",
+          "title": "Preserve row or column references in formulas",
+          "workflows": [
+            "G165a",
+            "G165e"
+          ]
+        },
+        {
+          "anchor": "tan70f248084",
+          "title": "Change an existing formula",
+          "workflows": [
+            "G165",
+            "G165a",
+            "G165b",
+            "G165c",
+            "G165d"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G166",
+      "source": "https://support.apple.com/guide/pages/use-the-formulas-and-functions-help-tana9f77ed23/mac",
+      "title": "Use the Formulas and Functions Help",
+      "tasks": []
+    },
+    {
+      "id": "G167",
+      "source": "https://support.apple.com/guide/pages/add-or-delete-a-chart-tanb07e899b3/mac",
+      "title": "Add or delete a chart in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tand16c475d7",
+          "title": "Add a column, bar, line, area, pie, donut, or radar chart",
+          "workflows": [
+            "G167",
+            "G167a"
+          ]
+        },
+        {
+          "anchor": "apd2bf9ab9832ee4",
+          "title": "Add scatter charts",
+          "workflows": [
+            "G167a"
+          ]
+        },
+        {
+          "anchor": "apd98971e4c96374",
+          "title": "Add bubble charts",
+          "workflows": [
+            "G167a"
+          ]
+        },
+        {
+          "anchor": "apd3dfa3b9dae244",
+          "title": "Add an interactive chart",
+          "workflows": [
+            "G167"
+          ]
+        },
+        {
+          "anchor": "tanf3169fef5",
+          "title": "Delete a chart",
+          "workflows": [
+            "G167b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G168",
+      "source": "https://support.apple.com/guide/pages/change-a-chart-from-one-type-to-another-tan5836bce3d/mac",
+      "title": "Change a chart’s type in Pages on Mac",
+      "tasks": []
+    },
+    {
+      "id": "G169",
+      "source": "https://support.apple.com/guide/pages/modify-chart-data-tana5ac9c5ea/mac",
+      "title": "Modify chart data in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tanb403f1e23",
+          "title": "Add or delete a data series",
+          "workflows": [
+            "G169a"
+          ]
+        },
+        {
+          "anchor": "tanedb08b597",
+          "title": "Switch rows and columns as data series",
+          "workflows": [
+            "G169a"
+          ]
+        },
+        {
+          "anchor": "tan6a8bcb1db",
+          "title": "Share the x-axis for multiple values along the y-axis for scatter and bubble charts",
+          "workflows": [
+            "G169",
+            "G169a"
+          ]
+        },
+        {
+          "anchor": "tan8a71426e2",
+          "title": "About chart downsampling",
+          "workflows": [
+            "G169a"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G170",
+      "source": "https://support.apple.com/guide/pages/move-resize-and-rotate-a-chart-tan365bd1dea/mac",
+      "title": "Move, resize, and rotate a chart in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tanb872c0cbc",
+          "title": "Move a chart",
+          "workflows": [
+            "G170"
+          ]
+        },
+        {
+          "anchor": "tanebcead4c0",
+          "title": "Resize a chart",
+          "workflows": [
+            "G170"
+          ]
+        },
+        {
+          "anchor": "tan68e2277e0",
+          "title": "Rotate a 3D, radar, pie, or donut chart",
+          "workflows": [
+            "G170"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G171",
+      "source": "https://support.apple.com/guide/pages/change-the-look-of-data-series-tanece59000a/mac",
+      "title": "Change the look of bars, wedges, and more in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan6775fcb95",
+          "title": "Change colors and shadows in chart elements",
+          "workflows": [
+            "G171",
+            "G171c",
+            "G171d",
+            "G171e",
+            "G171f",
+            "G171g"
+          ]
+        },
+        {
+          "anchor": "tan33d3e683c",
+          "title": "Change the spacing in bar or column charts",
+          "workflows": [
+            "G171",
+            "G171f"
+          ]
+        },
+        {
+          "anchor": "tan195c0a2c8",
+          "title": "Add rounded corners to bar, column, mixed, and two-axis charts",
+          "workflows": [
+            "G171"
+          ]
+        },
+        {
+          "anchor": "tanda3388c9a",
+          "title": "Change the depth of a 3D chart and the shape of series elements",
+          "workflows": [
+            "G171f",
+            "G171g"
+          ]
+        },
+        {
+          "anchor": "tanc72490c17",
+          "title": "Bevel the edges between series or wedges in 3D stacked and pie charts",
+          "workflows": [
+            "G171f",
+            "G171g"
+          ]
+        },
+        {
+          "anchor": "tan8c08e85dc",
+          "title": "Change the position of pie chart wedges or donut chart segments",
+          "workflows": [
+            "G171a",
+            "G171c"
+          ]
+        },
+        {
+          "anchor": "tan4fe21964e",
+          "title": "Resize the center hole of a donut chart",
+          "workflows": [
+            "G171a"
+          ]
+        },
+        {
+          "anchor": "tan1ced1b66c",
+          "title": "Add or change data symbols in line, scatter, and radar charts",
+          "workflows": [
+            "G171b",
+            "G171e"
+          ]
+        },
+        {
+          "anchor": "tand35a0f85e",
+          "title": "Change the grid style of radar charts",
+          "workflows": [
+            "G171e"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G172",
+      "source": "https://support.apple.com/guide/pages/add-a-legend-gridlines-and-other-markings-tan8ba5fdcfa/mac",
+      "title": "Add a legend, gridlines, and other markings in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan022abd47b",
+          "title": "Add a legend",
+          "workflows": [
+            "G172"
+          ]
+        },
+        {
+          "anchor": "apdc0e8fa9f3c2f4",
+          "title": "Modify axis lines and gridlines",
+          "workflows": [
+            "G172",
+            "G172d",
+            "G172e"
+          ]
+        },
+        {
+          "anchor": "apd8c2f9696e0604",
+          "title": "Show or remove reference lines",
+          "workflows": [
+            "G172a"
+          ]
+        },
+        {
+          "anchor": "tana1278acd6",
+          "title": "Show or remove error bars",
+          "workflows": [
+            "G172b"
+          ]
+        },
+        {
+          "anchor": "tan38c047521",
+          "title": "Show or remove trendlines",
+          "workflows": [
+            "G172c"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G173",
+      "source": "https://support.apple.com/guide/pages/change-the-look-of-chart-text-and-labels-tan8ba5fdcfc/mac",
+      "title": "Change the look of chart text and labels in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan4d677151b",
+          "title": "Change the font, style, and size of chart text",
+          "workflows": [
+            "G173"
+          ]
+        },
+        {
+          "anchor": "tanf3515d917",
+          "title": "Edit the chart title",
+          "workflows": [
+            "G173"
+          ]
+        },
+        {
+          "anchor": "tan77e4e1c60",
+          "title": "Add and modify chart value labels",
+          "workflows": [
+            "G173"
+          ]
+        },
+        {
+          "anchor": "tan5a2c54ec6",
+          "title": "Modify axis labels",
+          "workflows": [
+            "G173"
+          ]
+        },
+        {
+          "anchor": "tanbc2d80292",
+          "title": "Add summary labels",
+          "workflows": [
+            "G173"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G174",
+      "source": "https://support.apple.com/guide/pages/add-a-border-and-background-to-a-chart-tanbb81779d8/mac",
+      "title": "Add a border and background to a chart in Pages on Mac",
+      "tasks": []
+    },
+    {
+      "id": "G175",
+      "source": "https://support.apple.com/guide/pages/use-chart-styles-tan532dc7442/mac",
+      "title": "Use chart styles in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan15c6dfc0d",
+          "title": "Apply a different style to a chart",
+          "workflows": [
+            "G175"
+          ]
+        },
+        {
+          "anchor": "apd0d33ef3ffa764",
+          "title": "Save a chart as a new style",
+          "workflows": [
+            "G175a"
+          ]
+        },
+        {
+          "anchor": "apdf785208376a44",
+          "title": "Create a chart style that uses the colors in an image",
+          "workflows": [
+            "G175",
+            "G175a"
+          ]
+        },
+        {
+          "anchor": "apd953379df89894",
+          "title": "Redefine a chart style",
+          "workflows": [
+            "G175a"
+          ]
+        },
+        {
+          "anchor": "apdb9f574b450b84",
+          "title": "Organize chart styles",
+          "workflows": [
+            "G175a"
+          ]
+        },
+        {
+          "anchor": "apd798064e921df4",
+          "title": "Delete a chart style",
+          "workflows": [
+            "G175a"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G176",
+      "source": "https://support.apple.com/guide/pages/check-spelling-tanf3d8c3e49/mac",
+      "title": "Check spelling in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "taneef7a8eec",
+          "title": "Check spelling and grammar",
+          "workflows": [
+            "G176"
+          ]
+        },
+        {
+          "anchor": "apdb8b34077d7d04",
+          "title": "Use autocorrection",
+          "workflows": [
+            "G176"
+          ]
+        },
+        {
+          "anchor": "apdc5cec8c610a84",
+          "title": "Add and remove words from the spelling dictionary",
+          "workflows": [
+            "G176"
+          ]
+        },
+        {
+          "anchor": "tan45123f71a",
+          "title": "Use the Spelling and Grammar window",
+          "workflows": [
+            "G176"
+          ]
+        },
+        {
+          "anchor": "tan3c8212200",
+          "title": "Set up spell checking for multiple languages",
+          "workflows": [
+            "G176"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G177",
+      "source": "https://support.apple.com/guide/pages/look-up-words-tan9ef3ea9f8/mac",
+      "title": "Look up words in Pages on Mac",
+      "tasks": []
+    },
+    {
+      "id": "G178",
+      "source": "https://support.apple.com/guide/pages/find-and-replace-text-tan72486d0d/mac",
+      "title": "Find and replace text in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tanf90828910",
+          "title": "Search for text",
+          "workflows": [
+            "G178"
+          ]
+        },
+        {
+          "anchor": "tan599e89443",
+          "title": "Replace text",
+          "workflows": [
+            "G178"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G179",
+      "source": "https://support.apple.com/guide/pages/replace-text-automatically-tanca15d8a79/mac",
+      "title": "Replace text automatically in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan1e91b4342",
+          "title": "Replace text as you type",
+          "workflows": [
+            "G179"
+          ]
+        },
+        {
+          "anchor": "tanc7d44572e",
+          "title": "Replace existing text in a document",
+          "workflows": [
+            "G179"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G180",
+      "source": "https://support.apple.com/guide/pages/show-word-count-and-other-statistics-tand47165437/mac",
+      "title": "Show word count and other statistics in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan2c71a9f3d",
+          "title": "Show word, character, or paragraph count",
+          "workflows": [
+            "G180"
+          ]
+        },
+        {
+          "anchor": "apdb6278fcb3ce64",
+          "title": "Add the page count to a document",
+          "workflows": [
+            "G180"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G181",
+      "source": "https://support.apple.com/guide/pages/view-annotations-tand3c0ae813/mac",
+      "title": "View annotations in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tane64d05b4c",
+          "title": "Delete annotations",
+          "workflows": [
+            "G181"
+          ]
+        },
+        {
+          "anchor": "tan363ef2398",
+          "title": "Show or hide annotations",
+          "workflows": [
+            "G181"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G182",
+      "source": "https://support.apple.com/guide/pages/set-author-name-and-comment-color-tan6704f1b0f/mac",
+      "title": "Set author name and comment color in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan9ea5c1e58",
+          "title": "Set your author name",
+          "workflows": [
+            "G182"
+          ]
+        },
+        {
+          "anchor": "apd1e2f686a65194",
+          "title": "Change your author color",
+          "workflows": [
+            "G182"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G183",
+      "source": "https://support.apple.com/guide/pages/highlight-text-tanccc10941c/mac",
+      "title": "Highlight and comment on text in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "apd29acbc98d0be4",
+          "title": "Highlight text",
+          "workflows": [
+            "G183"
+          ]
+        },
+        {
+          "anchor": "tan22085f0e3",
+          "title": "Add a comment to highlighted text",
+          "workflows": [
+            "G183"
+          ]
+        },
+        {
+          "anchor": "tan52ad78938",
+          "title": "Remove a highlight",
+          "workflows": [
+            "G183"
+          ]
+        },
+        {
+          "anchor": "tan1503a92fd",
+          "title": "Remove all highlights and comments from text",
+          "workflows": [
+            "G183"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G184",
+      "source": "https://support.apple.com/guide/pages/add-and-print-comments-tancde3b34f/mac",
+      "title": "Add and print comments in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tand65923717",
+          "title": "Add, edit, or delete a comment",
+          "workflows": [
+            "G184"
+          ]
+        },
+        {
+          "anchor": "tan110c96123",
+          "title": "Change the size of comment text",
+          "workflows": [
+            "G184b"
+          ]
+        },
+        {
+          "anchor": "apdc65138f850884",
+          "title": "Review comments",
+          "workflows": [
+            "G184"
+          ]
+        },
+        {
+          "anchor": "tan179e98263",
+          "title": "Reply to a comment or edit your reply",
+          "workflows": [
+            "G184a"
+          ]
+        },
+        {
+          "anchor": "tan4ce1951c8",
+          "title": "Delete a conversation",
+          "workflows": [
+            "G184a"
+          ]
+        },
+        {
+          "anchor": "apd80f7c05005e24",
+          "title": "Show or hide comments",
+          "workflows": [
+            "G184b"
+          ]
+        },
+        {
+          "anchor": "apd79c48da3ddb74",
+          "title": "Manage comments in the Comments & Changes pane",
+          "workflows": [
+            "G184",
+            "G184a"
+          ]
+        },
+        {
+          "anchor": "tan4a8de492a",
+          "title": "Print comments",
+          "workflows": [
+            "G184b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G185",
+      "source": "https://support.apple.com/guide/pages/track-changes-tan2685b84ff/mac",
+      "title": "Track changes in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tana2eb2ee62",
+          "title": "Turn change tracking on or off",
+          "workflows": [
+            "G185",
+            "G185b"
+          ]
+        },
+        {
+          "anchor": "tanc70726eb1",
+          "title": "View or hide tracked changes in the document",
+          "workflows": [
+            "G185b"
+          ]
+        },
+        {
+          "anchor": "tan626d820ba",
+          "title": "Accept or reject changes",
+          "workflows": [
+            "G185a"
+          ]
+        },
+        {
+          "anchor": "apdef9d949835e94",
+          "title": "Review changes in the Comments & Changes sidebar",
+          "workflows": [
+            "G185",
+            "G185a"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G186",
+      "source": "https://support.apple.com/guide/pages/send-a-document-tan78c0ddfdb/mac",
+      "title": "Send a document in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan89dd23722",
+          "title": "Send a copy of a Pages document",
+          "workflows": [
+            "G186"
+          ]
+        },
+        {
+          "anchor": "apd75a3ac7eb4cf4",
+          "title": "Send a copy of a Pages document in another format",
+          "workflows": [
+            "G186"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G187",
+      "source": "https://support.apple.com/guide/pages/publish-a-book-to-apple-books-tan229f2ef0c/mac",
+      "title": "Publish a book to Apple Books in Pages on Mac",
+      "tasks": []
+    },
+    {
+      "id": "G188",
+      "source": "https://support.apple.com/guide/pages/intro-to-collaboration-tan72489eaa/mac",
+      "title": "Intro to collaboration in Pages",
+      "tasks": [],
+      "sections": [
+        "iCloud requirements",
+        "Minimum system requirements",
+        "Work offline"
+      ]
+    },
+    {
+      "id": "G189",
+      "source": "https://support.apple.com/guide/pages/invite-others-to-collaborate-tan1b320e5a8/mac",
+      "title": "Invite others to collaborate in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tande608b110",
+          "title": "Invite people to collaborate",
+          "workflows": [
+            "G189"
+          ]
+        },
+        {
+          "anchor": "tan3410c071a",
+          "title": "Invite more people to sign in to the document",
+          "workflows": [
+            "G189"
+          ]
+        },
+        {
+          "anchor": "tan644c97f80",
+          "title": "Send the link to more people (no Apple Account required)",
+          "workflows": [
+            "G189"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G190",
+      "source": "https://support.apple.com/guide/pages/collaborate-on-a-shared-document-tan6df85201f/mac",
+      "title": "Collaborate on a shared Pages document on Mac",
+      "tasks": [
+        {
+          "anchor": "tand416b5f7e",
+          "title": "Accept an invitation to collaborate",
+          "workflows": [
+            "G190"
+          ]
+        },
+        {
+          "anchor": "apd3ec7e033986c4",
+          "title": "Collaborate on a shared document",
+          "workflows": [
+            "G190"
+          ]
+        },
+        {
+          "anchor": "tan3377ad1ed",
+          "title": "Edit while offline",
+          "workflows": [
+            "G190"
+          ]
+        },
+        {
+          "anchor": "tan619a95813",
+          "title": "Opt out of a shared document",
+          "workflows": [
+            "G190"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G191",
+      "source": "https://support.apple.com/guide/pages/see-the-latest-activity-in-a-shared-document-tan985ba6c07/mac",
+      "title": "See the latest activity in a shared document in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan944793f87",
+          "title": "View activity in a shared document",
+          "workflows": [
+            "G191"
+          ]
+        },
+        {
+          "anchor": "tan4bafda214",
+          "title": "See participants at work in the document",
+          "workflows": [
+            "G191"
+          ]
+        },
+        {
+          "anchor": "tanc50f478eb",
+          "title": "Manage activity notifications",
+          "workflows": [
+            "G191"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G192",
+      "source": "https://support.apple.com/guide/pages/change-a-shared-documents-settings-tan227ad0c21/mac",
+      "title": "Change a shared document’s settings in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan009b97126",
+          "title": "Change access or permission for everyone",
+          "workflows": [
+            "G192"
+          ]
+        },
+        {
+          "anchor": "tan05c29f019",
+          "title": "Change access or permission for individual participants",
+          "workflows": [
+            "G192"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G193",
+      "source": "https://support.apple.com/guide/pages/stop-sharing-a-document-tanbe5d4e9dd/mac",
+      "title": "Stop sharing a document in Pages on Mac",
+      "tasks": []
+    },
+    {
+      "id": "G194",
+      "source": "https://support.apple.com/guide/pages/shared-folders-and-collaboration-tan5006838fd/mac",
+      "title": "Shared folders and collaboration in Pages",
+      "tasks": []
+    },
+    {
+      "id": "G195",
+      "source": "https://support.apple.com/guide/pages/use-box-to-collaborate-tan2478c2308/mac",
+      "title": "Use Box with Pages on Mac",
+      "tasks": []
+    },
+    {
+      "id": "G196",
+      "source": "https://support.apple.com/guide/pages/use-icloud-drive-with-pages-tan79be8e93/mac",
+      "title": "Use iCloud Drive with Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan565eb02e3",
+          "title": "Set up iCloud Drive on your Mac",
+          "workflows": [
+            "G196"
+          ]
+        },
+        {
+          "anchor": "apd9fc5d32799084",
+          "title": "Open the Pages for iCloud web app",
+          "workflows": [
+            "G196"
+          ]
+        },
+        {
+          "anchor": "tana6d223eac",
+          "title": "Tips for managing documents across computers and devices",
+          "workflows": [
+            "G196"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G197",
+      "source": "https://support.apple.com/guide/pages/export-to-word-pdf-or-another-file-format-tance1161f26/mac",
+      "title": "Convert to Word, PDF, or another file format in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tanc35f1b3cf",
+          "title": "Save a copy of a Pages document in another format",
+          "workflows": [
+            "G197",
+            "G197b",
+            "G197c",
+            "G197d",
+            "G197e",
+            "G197f"
+          ]
+        },
+        {
+          "anchor": "tan760e00de8",
+          "title": "Export a book or other document in EPUB format",
+          "workflows": [
+            "G197a"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G198",
+      "source": "https://support.apple.com/guide/pages/open-an-ibooks-author-book-in-pages-tanee9d5036e/mac",
+      "title": "Open an iBooks Author book in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan7f0b60b2d",
+          "title": "Open a book in Pages",
+          "workflows": [
+            "G198"
+          ]
+        },
+        {
+          "anchor": "tan1f9ab219c",
+          "title": "Reuse saved cover and widget content",
+          "workflows": [
+            "G198"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G199",
+      "source": "https://support.apple.com/guide/pages/reduce-the-document-file-size-tan0a3e805bf/mac",
+      "title": "Reduce a document’s file size in Pages on Mac",
+      "tasks": []
+    },
+    {
+      "id": "G200",
+      "source": "https://support.apple.com/guide/pages/save-a-large-document-as-a-package-file-tan58a72d4cc/mac",
+      "title": "Save a large Pages document as a package file on Mac",
+      "tasks": []
+    },
+    {
+      "id": "G201",
+      "source": "https://support.apple.com/guide/pages/restore-an-earlier-version-of-a-document-tan7f1de6ec5/mac",
+      "title": "Restore an earlier document version in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "apd95eb0b7f9be44",
+          "title": "View, copy, and restore an earlier version",
+          "workflows": [
+            "G201"
+          ]
+        },
+        {
+          "anchor": "tan45c3076fb",
+          "title": "Revert to your last opened or last saved version",
+          "workflows": [
+            "G201"
+          ]
+        },
+        {
+          "anchor": "apda8b8e03684d44",
+          "title": "Copy text and objects from previous versions",
+          "workflows": [
+            "G201"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G202",
+      "source": "https://support.apple.com/guide/pages/move-a-document-tandb9f7c3b0/mac",
+      "title": "Move a Pages document on Mac",
+      "tasks": []
+    },
+    {
+      "id": "G203",
+      "source": "https://support.apple.com/guide/pages/delete-a-document-tancfc4d5c02/mac",
+      "title": "Delete a Pages document on Mac",
+      "tasks": [
+        {
+          "anchor": "tanaa02493f0",
+          "title": "Delete a document",
+          "workflows": [
+            "G203"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G204",
+      "source": "https://support.apple.com/guide/pages/lock-a-document-tan9efdf9906/mac",
+      "title": "Lock a Pages document on Mac",
+      "tasks": [
+        {
+          "anchor": "tan7458a770a",
+          "title": "Lock or unlock a document",
+          "workflows": [
+            "G204"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G205",
+      "source": "https://support.apple.com/guide/pages/password-protect-a-document-tanca246d3ac/mac",
+      "title": "Password-protect a Pages document on Mac",
+      "tasks": [
+        {
+          "anchor": "tanceb3f86e9",
+          "title": "Require a password to open a document",
+          "workflows": [
+            "G205"
+          ]
+        },
+        {
+          "anchor": "tan389c1d7c2",
+          "title": "Change or remove a password",
+          "workflows": [
+            "G205"
+          ]
+        },
+        {
+          "anchor": "tan25b8acec8",
+          "title": "Set up Touch ID to open password-protected documents",
+          "workflows": [
+            "G205"
+          ]
+        },
+        {
+          "anchor": "tane268a9702",
+          "title": "Open a password-protected document with Touch ID",
+          "workflows": [
+            "G205"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G206",
+      "source": "https://support.apple.com/guide/pages/create-and-manage-custom-templates-tanb343cb739/mac",
+      "title": "Create and manage Pages templates on Mac",
+      "tasks": [
+        {
+          "anchor": "apdd3a0f07486b34",
+          "title": "Save a document as a template",
+          "workflows": [
+            "G206"
+          ]
+        },
+        {
+          "anchor": "tane0aaf94a5",
+          "title": "Install a template from another source on your Mac",
+          "workflows": [
+            "G206"
+          ]
+        },
+        {
+          "anchor": "tan5bf0b6f3e",
+          "title": "Edit a custom template",
+          "workflows": [
+            "G206"
+          ]
+        },
+        {
+          "anchor": "apd05a1cd5658ad4",
+          "title": "Rename or delete a custom template",
+          "workflows": [
+            "G206"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G207",
+      "source": "https://support.apple.com/guide/pages/transfer-documents-with-airdrop-tandd4d43aed/mac",
+      "title": "Use AirDrop to transfer Pages documents",
+      "tasks": []
+    },
+    {
+      "id": "G208",
+      "source": "https://support.apple.com/guide/pages/transfer-documents-with-handoff-tanc2dcd8bf5/mac",
+      "title": "Use Handoff to transfer Pages documents",
+      "tasks": [
+        {
+          "anchor": "tandf607c94b",
+          "title": "Turn on Handoff",
+          "workflows": [
+            "G208"
+          ]
+        },
+        {
+          "anchor": "apd9a1d888b9ccd4",
+          "title": "Hand off a document to iPhone or iPad",
+          "workflows": [
+            "G208"
+          ]
+        },
+        {
+          "anchor": "apde8d84d7c2ab04",
+          "title": "Hand off a document to a Mac",
+          "workflows": [
+            "G208"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G209",
+      "source": "https://support.apple.com/guide/pages/transfer-documents-with-the-finder-tanb5b5c055/mac",
+      "title": "Use the Finder to transfer Pages documents",
+      "tasks": [
+        {
+          "anchor": "tan913c70b36",
+          "title": "Transfer documents from your computer with the Finder",
+          "workflows": [
+            "G209"
+          ]
+        },
+        {
+          "anchor": "tan298649eb4",
+          "title": "Transfer documents to your computer with the Finder",
+          "workflows": [
+            "G209"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G210",
+      "source": "https://support.apple.com/guide/pages/if-you-cant-add-or-delete-a-page-tanca2e6d185/mac",
+      "title": "If you can’t add or delete a page in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "apd9a48b0085eb74",
+          "title": "Find out which type of document you have",
+          "workflows": [
+            "G210"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G211",
+      "source": "https://support.apple.com/guide/pages/if-you-cant-remove-something-from-a-document-tandbcfe3f68/mac",
+      "title": "If you can’t remove something from a document in Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "apde9feb905e3004",
+          "title": "Blue dots between words",
+          "workflows": [
+            "G211"
+          ]
+        },
+        {
+          "anchor": "apd7c7c1e8f6bc24",
+          "title": "A gray border around the document and header and footer boxes",
+          "workflows": [
+            "G211"
+          ]
+        },
+        {
+          "anchor": "apd4bc5cb0695694",
+          "title": "A highlight on text",
+          "workflows": [
+            "G211"
+          ]
+        },
+        {
+          "anchor": "tan5703a458f",
+          "title": "The underline for a website address or email address",
+          "workflows": [
+            "G211"
+          ]
+        },
+        {
+          "anchor": "apde3bd72b698564",
+          "title": "Headers or footers on a page (not in a table)",
+          "workflows": [
+            "G211"
+          ]
+        },
+        {
+          "anchor": "apdf7c52e1a9a594",
+          "title": "A shape, line, or image",
+          "workflows": [
+            "G211"
+          ]
+        },
+        {
+          "anchor": "tanc01bbcc66",
+          "title": "A background color on a page",
+          "workflows": [
+            "G211"
+          ]
+        },
+        {
+          "anchor": "apdbe0d542eeb324",
+          "title": "An empty page",
+          "workflows": [
+            "G211"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G212",
+      "source": "https://support.apple.com/guide/pages/if-you-cant-find-a-button-or-control-tan5dce57d64/mac",
+      "title": "If you can’t find a button or control in Pages on Mac",
+      "tasks": []
+    },
+    {
+      "id": "G213",
+      "source": "https://support.apple.com/guide/pages/if-page-formatting-keeps-changing-tan2912b4b86/mac",
+      "title": "If page formatting keeps changing on Mac",
+      "tasks": [
+        {
+          "anchor": "tanb46016820",
+          "title": "Copy a paragraph’s formatting",
+          "workflows": [
+            "G213"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G214",
+      "source": "https://support.apple.com/guide/pages/keyboard-shortcuts-tanc0ffef022/mac",
+      "title": "Keyboard shortcuts for Pages on Mac",
+      "tasks": [
+        {
+          "anchor": "tan69624b124",
+          "title": "General",
+          "workflows": [
+            "G214"
+          ]
+        },
+        {
+          "anchor": "tan548520eb6",
+          "title": "Move around within a document",
+          "workflows": [
+            "G214"
+          ]
+        },
+        {
+          "anchor": "tan831c07155",
+          "title": "Select text",
+          "workflows": [
+            "G214"
+          ]
+        },
+        {
+          "anchor": "tan636bf777e",
+          "title": "Format text",
+          "workflows": [
+            "G214"
+          ]
+        },
+        {
+          "anchor": "tan306946e7f",
+          "title": "Find and delete text, use comments, and check spelling",
+          "workflows": [
+            "G214"
+          ]
+        },
+        {
+          "anchor": "tanc952992da",
+          "title": "Move, group, layer, and resize objects",
+          "workflows": [
+            "G214"
+          ]
+        },
+        {
+          "anchor": "tan3a7027e39",
+          "title": "Modify editable shapes",
+          "workflows": [
+            "G214"
+          ]
+        },
+        {
+          "anchor": "tan8405d613f",
+          "title": "Work with tables",
+          "workflows": [
+            "G214"
+          ]
+        },
+        {
+          "anchor": "tandbb62a757",
+          "title": "Edit chart data",
+          "workflows": [
+            "G214"
+          ]
+        },
+        {
+          "anchor": "tan742839ab8",
+          "title": "Create cell references in formulas",
+          "workflows": [
+            "G214"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G215",
+      "source": "https://support.apple.com/guide/pages/keyboard-shortcut-symbols-tan014c3bd19/mac",
+      "title": "Keyboard shortcut symbols for Pages on Mac",
+      "tasks": []
+    }
+  ]
+}

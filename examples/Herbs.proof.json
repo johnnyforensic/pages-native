@@ -1,0 +1,198 @@
+{
+  "pages": 2,
+  "frames": true,
+  "markers": [
+    {
+      "page": 1,
+      "text": "Fennel draws",
+      "font": "Georgia",
+      "size": 29
+    },
+    {
+      "page": 1,
+      "text": "Morning"
+    },
+    {
+      "page": 1,
+      "text": "Evening"
+    },
+    {
+      "page": 1,
+      "text": "26.4"
+    },
+    {
+      "page": 1,
+      "text": "Mean"
+    },
+    {
+      "page": 1,
+      "text": "Visits per half hour"
+    },
+    {
+      "page": 1,
+      "text": "39",
+      "occurrence": 2
+    },
+    {
+      "page": 1,
+      "text": "34",
+      "occurrence": 2
+    },
+    {
+      "page": 1,
+      "text": "Sage",
+      "occurrence": 1
+    },
+    {
+      "page": 1,
+      "text": "Dill",
+      "occurrence": 2
+    },
+    {
+      "page": 2,
+      "text": "Change in visits"
+    },
+    {
+      "page": 2,
+      "text": "Visits gained or lost"
+    },
+    {
+      "page": 2,
+      "text": "largest increase"
+    },
+    {
+      "page": 2,
+      "text": "Sage",
+      "occurrence": 2
+    },
+    {
+      "page": 2,
+      "text": "Dill",
+      "occurrence": 2
+    }
+  ],
+  "pixels": [
+    {
+      "page": 1,
+      "point": [
+        105,
+        403
+      ],
+      "color": "#006D68"
+    },
+    {
+      "page": 1,
+      "point": [
+        304,
+        316
+      ],
+      "color": "#B55232"
+    },
+    {
+      "page": 2,
+      "point": [
+        362,
+        297
+      ],
+      "color": "#006D68"
+    },
+    {
+      "page": 2,
+      "point": [
+        636,
+        397
+      ],
+      "color": "#006D68"
+    },
+    {
+      "page": 2,
+      "point": [
+        584,
+        312
+      ],
+      "color": "#F3F8F5"
+    }
+  ],
+  "ink": [
+    {
+      "page": 1,
+      "region": [
+        80,
+        200,
+        632,
+        280
+      ],
+      "minimum": 45000
+    },
+    {
+      "page": 2,
+      "region": [
+        80,
+        200,
+        632,
+        280
+      ],
+      "minimum": 26000
+    },
+    {
+      "page": 2,
+      "region": [
+        138,
+        345,
+        10,
+        24
+      ],
+      "metric": "dark",
+      "contrast": 186,
+      "minimum": 7
+    },
+    {
+      "page": 2,
+      "region": [
+        265,
+        295,
+        10,
+        24
+      ],
+      "metric": "dark",
+      "contrast": 186,
+      "minimum": 7
+    },
+    {
+      "page": 2,
+      "region": [
+        391,
+        253,
+        10,
+        24
+      ],
+      "metric": "dark",
+      "contrast": 186,
+      "minimum": 7
+    },
+    {
+      "page": 2,
+      "region": [
+        517,
+        317,
+        10,
+        24
+      ],
+      "metric": "dark",
+      "contrast": 186,
+      "minimum": 7
+    },
+    {
+      "page": 2,
+      "region": [
+        644,
+        436,
+        10,
+        24
+      ],
+      "metric": "dark",
+      "contrast": 186,
+      "minimum": 7
+    }
+  ]
+}

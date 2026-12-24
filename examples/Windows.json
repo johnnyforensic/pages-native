@@ -1,0 +1,820 @@
+{
+  "mode": "layout",
+  "sections": [
+    {
+      "name": "Through a window",
+      "background": "#F9F6ED"
+    },
+    {
+      "name": "Shape studies",
+      "background": "#F9F6ED"
+    }
+  ],
+  "styles": {
+    "Kicker": {
+      "font": "Avenir Next",
+      "size": 10,
+      "bold": true,
+      "color": "#00726E"
+    },
+    "HeadingA": {
+      "font": "Georgia",
+      "size": 33,
+      "color": "#122F3F"
+    },
+    "GuideA": {
+      "font": "Avenir Next",
+      "size": 12,
+      "color": "#12333F"
+    },
+    "TagA": {
+      "font": "Avenir Next",
+      "size": 11,
+      "bold": true,
+      "align": "center",
+      "color": "#12333F"
+    }
+  },
+  "objects": [
+    {
+      "page": 1,
+      "box": [
+        36,
+        27,
+        470,
+        26
+      ],
+      "kind": "textbox",
+      "text": "ORCHARD STUDIES      /      01",
+      "style": "Kicker"
+    },
+    {
+      "page": 1,
+      "box": [
+        35,
+        51,
+        538,
+        55
+      ],
+      "kind": "textbox",
+      "text": "Through a window",
+      "style": "HeadingA"
+    },
+    {
+      "page": 1,
+      "box": [
+        36,
+        103,
+        540,
+        36
+      ],
+      "kind": "textbox",
+      "text": "Twelve views of the same moth. Each crop keeps the whole drawing.",
+      "style": "GuideA"
+    },
+    {
+      "page": 1,
+      "kind": "image",
+      "box": [
+        46,
+        167,
+        160,
+        96
+      ],
+      "asset": "night",
+      "alt": "A green moth viewed through a rectangle frame.",
+      "mask": {
+        "shape": "rectangle",
+        "box": [
+          18,
+          8,
+          124,
+          80
+        ]
+      }
+    },
+    {
+      "page": 1,
+      "box": [
+        46,
+        269,
+        160,
+        27
+      ],
+      "kind": "textbox",
+      "text": "Rectangle",
+      "style": "TagA"
+    },
+    {
+      "page": 1,
+      "kind": "image",
+      "box": [
+        226,
+        167,
+        160,
+        96
+      ],
+      "asset": "night",
+      "alt": "A green moth viewed through a rounded rectangle frame.",
+      "mask": {
+        "shape": "rounded",
+        "box": [
+          18,
+          8,
+          124,
+          80
+        ],
+        "radius": 16
+      }
+    },
+    {
+      "page": 1,
+      "box": [
+        226,
+        269,
+        160,
+        27
+      ],
+      "kind": "textbox",
+      "text": "Rounded rectangle",
+      "style": "TagA"
+    },
+    {
+      "page": 1,
+      "kind": "image",
+      "box": [
+        406,
+        167,
+        160,
+        96
+      ],
+      "asset": "night",
+      "alt": "A green moth viewed through a oval frame.",
+      "mask": {
+        "shape": "oval",
+        "box": [
+          40,
+          8,
+          80,
+          80
+        ]
+      }
+    },
+    {
+      "page": 1,
+      "box": [
+        406,
+        269,
+        160,
+        27
+      ],
+      "kind": "textbox",
+      "text": "Oval",
+      "style": "TagA"
+    },
+    {
+      "page": 1,
+      "kind": "image",
+      "box": [
+        46,
+        313,
+        160,
+        96
+      ],
+      "asset": "night",
+      "alt": "A green moth viewed through a triangle frame.",
+      "mask": {
+        "shape": "triangle",
+        "box": [
+          40,
+          8,
+          80,
+          80
+        ]
+      }
+    },
+    {
+      "page": 1,
+      "box": [
+        46,
+        415,
+        160,
+        27
+      ],
+      "kind": "textbox",
+      "text": "Triangle",
+      "style": "TagA"
+    },
+    {
+      "page": 1,
+      "kind": "image",
+      "box": [
+        226,
+        313,
+        160,
+        96
+      ],
+      "asset": "night",
+      "alt": "A green moth viewed through a right triangle frame.",
+      "mask": {
+        "shape": "right_triangle",
+        "box": [
+          40,
+          8,
+          80,
+          80
+        ]
+      }
+    },
+    {
+      "page": 1,
+      "box": [
+        226,
+        415,
+        160,
+        27
+      ],
+      "kind": "textbox",
+      "text": "Right triangle",
+      "style": "TagA"
+    },
+    {
+      "page": 1,
+      "kind": "image",
+      "box": [
+        406,
+        313,
+        160,
+        96
+      ],
+      "asset": "night",
+      "alt": "A green moth viewed through a diamond frame.",
+      "mask": {
+        "shape": "diamond",
+        "box": [
+          40,
+          8,
+          80,
+          80
+        ]
+      }
+    },
+    {
+      "page": 1,
+      "box": [
+        406,
+        415,
+        160,
+        27
+      ],
+      "kind": "textbox",
+      "text": "Diamond",
+      "style": "TagA"
+    },
+    {
+      "page": 1,
+      "kind": "image",
+      "box": [
+        46,
+        459,
+        160,
+        96
+      ],
+      "asset": "night",
+      "alt": "A green moth viewed through a arrow frame.",
+      "mask": {
+        "shape": "arrow",
+        "box": [
+          27,
+          8,
+          106,
+          80
+        ]
+      }
+    },
+    {
+      "page": 1,
+      "box": [
+        46,
+        561,
+        160,
+        27
+      ],
+      "kind": "textbox",
+      "text": "Arrow",
+      "style": "TagA"
+    },
+    {
+      "page": 1,
+      "kind": "image",
+      "box": [
+        226,
+        459,
+        160,
+        96
+      ],
+      "asset": "night",
+      "alt": "A green moth viewed through a double arrow frame.",
+      "mask": {
+        "shape": "double_arrow",
+        "box": [
+          27,
+          8,
+          106,
+          80
+        ]
+      }
+    },
+    {
+      "page": 1,
+      "box": [
+        226,
+        561,
+        160,
+        27
+      ],
+      "kind": "textbox",
+      "text": "Double arrow",
+      "style": "TagA"
+    },
+    {
+      "page": 1,
+      "kind": "image",
+      "box": [
+        406,
+        459,
+        160,
+        96
+      ],
+      "asset": "night",
+      "alt": "A green moth viewed through a star frame.",
+      "mask": {
+        "shape": "star",
+        "box": [
+          40,
+          8,
+          80,
+          80
+        ],
+        "points": 7,
+        "inner": 0.46
+      }
+    },
+    {
+      "page": 1,
+      "box": [
+        406,
+        561,
+        160,
+        27
+      ],
+      "kind": "textbox",
+      "text": "Star",
+      "style": "TagA"
+    },
+    {
+      "page": 1,
+      "kind": "image",
+      "box": [
+        46,
+        605,
+        160,
+        96
+      ],
+      "asset": "night",
+      "alt": "A green moth viewed through a quote bubble frame.",
+      "mask": {
+        "shape": "bubble",
+        "box": [
+          27,
+          22.4,
+          106,
+          51.2
+        ]
+      }
+    },
+    {
+      "page": 1,
+      "box": [
+        46,
+        707,
+        160,
+        27
+      ],
+      "kind": "textbox",
+      "text": "Quote bubble",
+      "style": "TagA"
+    },
+    {
+      "page": 1,
+      "kind": "image",
+      "box": [
+        226,
+        605,
+        160,
+        96
+      ],
+      "asset": "night",
+      "alt": "A green moth viewed through a callout frame.",
+      "mask": {
+        "shape": "callout",
+        "box": [
+          40,
+          8,
+          80,
+          80
+        ]
+      }
+    },
+    {
+      "page": 1,
+      "box": [
+        226,
+        707,
+        160,
+        27
+      ],
+      "kind": "textbox",
+      "text": "Callout",
+      "style": "TagA"
+    },
+    {
+      "page": 1,
+      "kind": "image",
+      "box": [
+        406,
+        605,
+        160,
+        96
+      ],
+      "asset": "night",
+      "alt": "A green moth viewed through a polygon frame.",
+      "mask": {
+        "shape": "polygon",
+        "box": [
+          40,
+          8,
+          80,
+          80
+        ],
+        "points": 6
+      }
+    },
+    {
+      "page": 1,
+      "box": [
+        406,
+        707,
+        160,
+        27
+      ],
+      "kind": "textbox",
+      "text": "Polygon",
+      "style": "TagA"
+    },
+    {
+      "kind": "rectangle",
+      "box": [
+        41,
+        751,
+        530,
+        1
+      ],
+      "page": 1,
+      "fill": "#21746C"
+    },
+    {
+      "page": 2,
+      "box": [
+        36,
+        27,
+        470,
+        26
+      ],
+      "kind": "textbox",
+      "text": "ORCHARD STUDIES      /      02",
+      "style": "Kicker"
+    },
+    {
+      "page": 2,
+      "box": [
+        35,
+        51,
+        538,
+        55
+      ],
+      "kind": "textbox",
+      "text": "Shape studies",
+      "style": "HeadingA"
+    },
+    {
+      "page": 2,
+      "box": [
+        36,
+        103,
+        540,
+        36
+      ],
+      "kind": "textbox",
+      "text": "Follow the outline of each frame. Notice where the corners turn into curves.",
+      "style": "GuideA"
+    },
+    {
+      "page": 2,
+      "kind": "rectangle",
+      "box": [
+        64,
+        175,
+        124,
+        80
+      ],
+      "fill": "#00726E"
+    },
+    {
+      "page": 2,
+      "box": [
+        46,
+        269,
+        160,
+        27
+      ],
+      "kind": "textbox",
+      "text": "Rectangle",
+      "style": "TagA"
+    },
+    {
+      "page": 2,
+      "kind": "rounded",
+      "box": [
+        244,
+        175,
+        124,
+        80
+      ],
+      "fill": "#00726E",
+      "parameters": {
+        "radius": 16
+      }
+    },
+    {
+      "page": 2,
+      "box": [
+        226,
+        269,
+        160,
+        27
+      ],
+      "kind": "textbox",
+      "text": "Rounded rectangle",
+      "style": "TagA"
+    },
+    {
+      "page": 2,
+      "kind": "ellipse",
+      "box": [
+        446,
+        175,
+        80,
+        80
+      ],
+      "fill": "#00726E"
+    },
+    {
+      "page": 2,
+      "box": [
+        406,
+        269,
+        160,
+        27
+      ],
+      "kind": "textbox",
+      "text": "Oval",
+      "style": "TagA"
+    },
+    {
+      "page": 2,
+      "kind": "triangle",
+      "box": [
+        86,
+        321,
+        80,
+        80
+      ],
+      "fill": "#288F86"
+    },
+    {
+      "page": 2,
+      "box": [
+        46,
+        415,
+        160,
+        27
+      ],
+      "kind": "textbox",
+      "text": "Triangle",
+      "style": "TagA"
+    },
+    {
+      "page": 2,
+      "kind": "right_triangle",
+      "box": [
+        266,
+        321,
+        80,
+        80
+      ],
+      "fill": "#288F86"
+    },
+    {
+      "page": 2,
+      "box": [
+        226,
+        415,
+        160,
+        27
+      ],
+      "kind": "textbox",
+      "text": "Right triangle",
+      "style": "TagA"
+    },
+    {
+      "page": 2,
+      "kind": "diamond",
+      "box": [
+        446,
+        321,
+        80,
+        80
+      ],
+      "fill": "#288F86"
+    },
+    {
+      "page": 2,
+      "box": [
+        406,
+        415,
+        160,
+        27
+      ],
+      "kind": "textbox",
+      "text": "Diamond",
+      "style": "TagA"
+    },
+    {
+      "page": 2,
+      "kind": "arrow",
+      "box": [
+        73,
+        467,
+        106,
+        80
+      ],
+      "fill": "#165367"
+    },
+    {
+      "page": 2,
+      "box": [
+        46,
+        561,
+        160,
+        27
+      ],
+      "kind": "textbox",
+      "text": "Arrow",
+      "style": "TagA"
+    },
+    {
+      "page": 2,
+      "kind": "double_arrow",
+      "box": [
+        253,
+        467,
+        106,
+        80
+      ],
+      "fill": "#165367"
+    },
+    {
+      "page": 2,
+      "box": [
+        226,
+        561,
+        160,
+        27
+      ],
+      "kind": "textbox",
+      "text": "Double arrow",
+      "style": "TagA"
+    },
+    {
+      "page": 2,
+      "kind": "star",
+      "box": [
+        446,
+        467,
+        80,
+        80
+      ],
+      "fill": "#165367",
+      "parameters": {
+        "points": 7,
+        "inner": 0.46
+      }
+    },
+    {
+      "page": 2,
+      "box": [
+        406,
+        561,
+        160,
+        27
+      ],
+      "kind": "textbox",
+      "text": "Star",
+      "style": "TagA"
+    },
+    {
+      "page": 2,
+      "kind": "bubble",
+      "box": [
+        73,
+        627.4,
+        106,
+        51.2
+      ],
+      "fill": "#9B5D43"
+    },
+    {
+      "page": 2,
+      "box": [
+        46,
+        707,
+        160,
+        27
+      ],
+      "kind": "textbox",
+      "text": "Quote bubble",
+      "style": "TagA"
+    },
+    {
+      "page": 2,
+      "kind": "callout",
+      "box": [
+        266,
+        613,
+        80,
+        80
+      ],
+      "fill": "#9B5D43"
+    },
+    {
+      "page": 2,
+      "box": [
+        226,
+        707,
+        160,
+        27
+      ],
+      "kind": "textbox",
+      "text": "Callout",
+      "style": "TagA"
+    },
+    {
+      "page": 2,
+      "kind": "regular_polygon",
+      "box": [
+        446,
+        613,
+        80,
+        80
+      ],
+      "fill": "#9B5D43",
+      "parameters": {
+        "points": 6
+      }
+    },
+    {
+      "page": 2,
+      "box": [
+        406,
+        707,
+        160,
+        27
+      ],
+      "kind": "textbox",
+      "text": "Polygon",
+      "style": "TagA"
+    },
+    {
+      "kind": "rectangle",
+      "box": [
+        41,
+        751,
+        530,
+        1
+      ],
+      "page": 2,
+      "fill": "#21746C"
+    }
+  ]
+}

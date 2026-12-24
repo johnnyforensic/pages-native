@@ -1,0 +1,145 @@
+{
+  "mode": "flow",
+  "paper": "Letter",
+  "orientation": "landscape",
+  "styles": {
+    "Section name": {
+      "font": "Avenir Next",
+      "size": 12,
+      "color": "#FFFCEE",
+      "bold": true,
+      "align": "center"
+    },
+    "Values": {
+      "font": "Avenir Next",
+      "size": 12,
+      "color": "#12333F",
+      "align": "center"
+    },
+    "Spot": {
+      "font": "Avenir Next",
+      "size": 12,
+      "color": "#006D68",
+      "bold": true
+    },
+    "Lead": {
+      "font": "Georgia",
+      "size": 28,
+      "color": "#12333F",
+      "space_after": 16
+    },
+    "Summary note": {
+      "font": "Georgia",
+      "size": 13,
+      "color": "#12333F",
+      "space_after": 16,
+      "line_spacing": 1.18
+    }
+  },
+  "sections": [
+    {
+      "blocks": [
+        {
+          "style": "Lead",
+          "text": "A walk around the garden"
+        },
+        {
+          "style": "Summary note",
+          "text": "Eight stops, six columns and one missing value. Both visits to the greenhouse appear in the table."
+        },
+        {
+          "table": [
+            [
+              "Location",
+              "Lacewings",
+              "Moths",
+              "Beetles",
+              "Minutes",
+              "Shelter"
+            ],
+            [
+              "East gate",
+              2,
+              11,
+              0,
+              7.5,
+              false
+            ],
+            [
+              "Oak walk",
+              4,
+              10,
+              1,
+              9.0,
+              true
+            ],
+            [
+              "Greenhouse",
+              6,
+              9,
+              2,
+              10.5,
+              false
+            ],
+            [
+              "Kitchen",
+              8,
+              null,
+              3,
+              12.0,
+              true
+            ],
+            [
+              "Sand bed",
+              10,
+              7,
+              0,
+              13.5,
+              false
+            ],
+            [
+              "Wood lot",
+              12,
+              6,
+              1,
+              15.0,
+              true
+            ],
+            [
+              "Greenhouse",
+              14,
+              5,
+              2,
+              16.5,
+              false
+            ],
+            [
+              "Far hedge",
+              16,
+              4,
+              3,
+              18.0,
+              true
+            ]
+          ],
+          "caption": "Table 1    Counts from eight stops along the east path.",
+          "column_widths": [
+            162,
+            105,
+            85,
+            102,
+            95,
+            99
+          ],
+          "row_height": 30,
+          "header_fill": "#006D68",
+          "label_fill": "#DDF1E6",
+          "stripe_fill": "#F9F6ED",
+          "header_style": "Section name",
+          "cell_style": "Values",
+          "label_style": "Spot"
+        }
+      ]
+    }
+  ]
+}

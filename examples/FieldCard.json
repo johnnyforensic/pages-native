@@ -1,0 +1,314 @@
+{
+  "mode": "flow",
+  "paper": "Letter",
+  "orientation": "landscape",
+  "header": {
+    "left": "NIGHT GARDEN",
+    "right": "FIELD CARD     /     03",
+    "style": "Folio"
+  },
+  "footer": {
+    "left": "EAST HEDGE",
+    "right": "{page}   /   {pages}",
+    "style": "Page count"
+  },
+  "margins": {
+    "left": 48,
+    "right": 48,
+    "top": 116,
+    "bottom": 64,
+    "header": 25,
+    "footer": 28
+  },
+  "styles": {
+    "Strip label": {
+      "font": "Avenir Next",
+      "size": 12,
+      "color": "#006D68",
+      "bold": true,
+      "uppercase": true,
+      "space_after": 13
+    },
+    "Stop name": {
+      "font": "Georgia",
+      "size": 26,
+      "color": "#12333F",
+      "space_after": 18
+    },
+    "Stop text": {
+      "font": "Avenir Next",
+      "size": 14,
+      "color": "#12333F",
+      "space_after": 17
+    },
+    "Tools": {
+      "font": "Avenir Next",
+      "size": 12,
+      "color": "#235976",
+      "bold": true,
+      "space_before": 14,
+      "space_after": 10
+    },
+    "Work list": {
+      "font": "Avenir Next",
+      "size": 13,
+      "color": "#12333F",
+      "space_after": 10
+    },
+    "Short note": {
+      "font": "Avenir Next",
+      "size": 13,
+      "color": "#12333F",
+      "italic": true,
+      "space_before": 14
+    },
+    "Heading bar": {
+      "font": "Avenir Next",
+      "size": 12,
+      "color": "#FFFCEE",
+      "bold": true,
+      "align": "center"
+    },
+    "Pencil": {
+      "font": "Avenir Next",
+      "size": 10,
+      "color": "#006D68",
+      "bold": true
+    },
+    "Folio": {
+      "font": "Avenir Next",
+      "size": 9,
+      "color": "#006D68",
+      "bold": true,
+      "base": "Header & Footer"
+    },
+    "Page count": {
+      "font": "Avenir Next",
+      "size": 9,
+      "color": "#12333F",
+      "base": "Header & Footer"
+    }
+  },
+  "sections": [
+    {
+      "name": "Three stations",
+      "columns": 3,
+      "gap": 0.045,
+      "blocks": [
+        {
+          "style": "Strip label",
+          "text": "Station   01"
+        },
+        {
+          "style": "Stop name",
+          "text": "Hang the sheet"
+        },
+        {
+          "style": "Stop text",
+          "text": "An hour before sunset, choose a sheltered opening in the hedge. Leave enough room to stand behind the sheet."
+        },
+        {
+          "style": "Tools",
+          "text": "PACK"
+        },
+        {
+          "style": "Work list",
+          "text": "Two pegs and a cotton cord",
+          "list": "dash"
+        },
+        {
+          "style": "Work list",
+          "text": "One clean white sheet",
+          "list": "dash"
+        },
+        {
+          "style": "Work list",
+          "text": "A pencil and a folded ruler",
+          "list": "dash"
+        },
+        {
+          "style": "Short note",
+          "text": "Pull the cord straight. A deep fold can hide a small moth."
+        },
+        {
+          "style": "Strip label",
+          "text": "Station   02",
+          "break_before": "column"
+        },
+        {
+          "style": "Stop name",
+          "text": "Watch the edge"
+        },
+        {
+          "style": "Stop text",
+          "text": "Begin with the seam closest to the lantern. Follow it down to the hem, then scan the open cloth."
+        },
+        {
+          "style": "Tools",
+          "text": "CHECKLIST"
+        },
+        {
+          "style": "Work list",
+          "text": "Count each new arrival",
+          "list": "dash"
+        },
+        {
+          "style": "Work list",
+          "text": "Record its resting position",
+          "list": "dash"
+        },
+        {
+          "style": "Work list",
+          "text": "Note when the wind rises",
+          "list": "dash"
+        },
+        {
+          "style": "Short note",
+          "text": "Give the next watcher time to find the last insect you counted."
+        },
+        {
+          "style": "Strip label",
+          "text": "Station   03",
+          "break_before": "column"
+        },
+        {
+          "style": "Stop name",
+          "text": "Pack the kit"
+        },
+        {
+          "style": "Stop text",
+          "text": "Wait for the last visitor to leave. Fold the cloth inward and keep the marked side on top."
+        },
+        {
+          "style": "Tools",
+          "text": "CHECKLIST"
+        },
+        {
+          "style": "Work list",
+          "text": "Label the outer fold",
+          "list": "dash"
+        },
+        {
+          "style": "Work list",
+          "text": "Check the pegs for mud",
+          "list": "dash"
+        },
+        {
+          "style": "Work list",
+          "text": "Tuck the tally inside the cover",
+          "list": "dash"
+        },
+        {
+          "style": "Short note",
+          "text": "Leave the sheet to dry before storing it with the drawings."
+        }
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "page": 1,
+      "kind": "rectangle",
+      "box": [
+        48,
+        56,
+        696,
+        33
+      ],
+      "fill": "#006D68",
+      "text": "EVENING WATCH      /      BEFORE, DURING AND AFTER",
+      "style": "Heading bar"
+    },
+    {
+      "page": 1,
+      "kind": "rectangle",
+      "box": [
+        275,
+        116,
+        1,
+        375
+      ],
+      "fill": "#CBDAD4"
+    },
+    {
+      "page": 1,
+      "kind": "rectangle",
+      "box": [
+        517,
+        116,
+        1,
+        375
+      ],
+      "fill": "#CBDAD4"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        44,
+        513,
+        120,
+        23
+      ],
+      "style": "Pencil",
+      "text": "WATCHER"
+    },
+    {
+      "page": 1,
+      "kind": "rectangle",
+      "box": [
+        113,
+        531,
+        148,
+        1
+      ],
+      "fill": "#006D68"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        286,
+        513,
+        140,
+        23
+      ],
+      "style": "Pencil",
+      "text": "START TIME"
+    },
+    {
+      "page": 1,
+      "kind": "rectangle",
+      "box": [
+        362,
+        531,
+        141,
+        1
+      ],
+      "fill": "#006D68"
+    },
+    {
+      "page": 1,
+      "kind": "textbox",
+      "box": [
+        529,
+        513,
+        142,
+        23
+      ],
+      "style": "Pencil",
+      "text": "FINISH TIME"
+    },
+    {
+      "page": 1,
+      "kind": "rectangle",
+      "box": [
+        610,
+        531,
+        134,
+        1
+      ],
+      "fill": "#006D68"
+    }
+  ]
+}

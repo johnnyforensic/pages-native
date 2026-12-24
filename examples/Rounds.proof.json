@@ -1,0 +1,31 @@
+{
+  "pages": 1,
+  "markers": [
+    {
+      "text": "Counting winter birds",
+      "page": 1
+    },
+    {
+      "text": "An evening survey",
+      "page": 1
+    }
+  ],
+  "tables": [
+    {
+      "object": 1734844,
+      "page": 1,
+      "origin": [
+        72,
+        118
+      ]
+    },
+    {
+      "object": 1737601,
+      "page": 1,
+      "origin": [
+        72,
+        399
+      ]
+    }
+  ]
+}

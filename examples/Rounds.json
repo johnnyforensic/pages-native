@@ -1,0 +1,168 @@
+{
+  "styles": {
+    "Table title": {
+      "font": "Georgia",
+      "size": 28,
+      "color": "#173A32",
+      "space_after": 13
+    },
+    "Introduction": {
+      "font": "Avenir Next",
+      "size": 12,
+      "color": "#243C36",
+      "line_spacing": 1.2,
+      "space_after": 16
+    },
+    "Heading cell": {
+      "font": "Avenir Next",
+      "size": 12,
+      "color": "#FFFFFF",
+      "bold": true
+    },
+    "Section cell": {
+      "font": "Avenir Next",
+      "size": 12,
+      "color": "#1C594C",
+      "bold": true
+    },
+    "Field cell": {
+      "font": "Avenir Next",
+      "size": 12,
+      "color": "#134B44"
+    }
+  },
+  "sections": [
+    {
+      "blocks": [
+        {
+          "style": "Table title",
+          "text": "Counting winter birds"
+        },
+        {
+          "table": [
+            [
+              "Site",
+              "Plot",
+              "First",
+              "Last",
+              "Change"
+            ],
+            [
+              "North",
+              "Trail",
+              "Dawn",
+              "Dusk",
+              "Total"
+            ],
+            [
+              "Birch",
+              "Gate",
+              12,
+              13,
+              1
+            ],
+            [
+              "Pine",
+              "Wall",
+              15,
+              13,
+              -2
+            ],
+            [
+              "Oak",
+              "Path",
+              10,
+              11,
+              1
+            ],
+            [
+              "Point",
+              "Lane",
+              9,
+              11,
+              2
+            ],
+            [
+              "Group",
+              "Count",
+              46,
+              48,
+              2
+            ]
+          ],
+          "column_widths": [
+            96,
+            93,
+            90,
+            89,
+            90
+          ],
+          "row_height": 32,
+          "header_fill": "#095047",
+          "label_fill": "#DCF1E9",
+          "stripe_fill": "#EEF4E1",
+          "header_rows": 2,
+          "header_columns": 2,
+          "footer_rows": 1,
+          "repeat_headers": false,
+          "header_style": "Heading cell",
+          "label_style": "Section cell",
+          "cell_style": "Field cell",
+          "footer_style": "Heading cell",
+          "footer_fill": "#166355"
+        },
+        {
+          "style": "Introduction",
+          "text": "An evening survey found two more birds than the morning count. The seasonal counts below cover all four stations."
+        },
+        {
+          "table": [
+            [
+              "Zone",
+              "Spring",
+              "Summer",
+              "Fall"
+            ],
+            [
+              "Meadow",
+              21,
+              42,
+              32
+            ],
+            [
+              "Pond",
+              16,
+              25,
+              22
+            ],
+            [
+              "Creek",
+              12,
+              14,
+              18
+            ],
+            [
+              "Harbour",
+              23,
+              30,
+              27
+            ]
+          ],
+          "row_height": 31,
+          "header_style": "Heading cell",
+          "label_style": "Section cell",
+          "cell_style": "Field cell",
+          "header_fill": "#694232",
+          "label_fill": "#EADDC9",
+          "stripe_fill": "#FBF3E7",
+          "column_widths": [
+            149,
+            106,
+            102,
+            101
+          ]
+        }
+      ]
+    }
+  ]
+}

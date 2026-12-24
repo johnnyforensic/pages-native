@@ -1,0 +1,115 @@
+{
+  "styles": {
+    "TitleCard": {
+      "font": "Georgia",
+      "size": 38,
+      "color": "#163B37",
+      "space_before": 5,
+      "space_after": 20
+    },
+    "HeadingCard": {
+      "font": "Avenir Next",
+      "size": 12,
+      "color": "#A0492C",
+      "bold": true,
+      "space_before": 18,
+      "space_after": 9
+    },
+    "ItemCard": {
+      "font": "Georgia",
+      "size": 17,
+      "color": "#163B37",
+      "line_spacing": 1.2,
+      "space_after": 6
+    }
+  },
+  "header": {
+    "left": "NATURAL HISTORY CLUB",
+    "right": "GARDEN RECORD    /    {page}"
+  },
+  "sections": [
+    {
+      "background": "#F9F6EC",
+      "blocks": [
+        {
+          "style": "HeadingCard",
+          "text": "VISITOR RECORD"
+        },
+        {
+          "style": "TitleCard",
+          "runs": [
+            {
+              "placeholder": "Garden name"
+            }
+          ]
+        },
+        {
+          "style": "ItemCard",
+          "runs": [
+            "Observer     ",
+            {
+              "placeholder": "Your name"
+            }
+          ]
+        },
+        {
+          "style": "ItemCard",
+          "runs": [
+            "Time             ",
+            {
+              "placeholder": "Start"
+            },
+            "   to   ",
+            {
+              "placeholder": "Finish"
+            }
+          ]
+        },
+        {
+          "style": "HeadingCard",
+          "text": "CONDITIONS"
+        },
+        {
+          "style": "ItemCard",
+          "runs": [
+            {
+              "placeholder": "Describe the sky and the wind."
+            }
+          ]
+        },
+        {
+          "style": "HeadingCard",
+          "text": "OBSERVATIONS"
+        },
+        {
+          "style": "ItemCard",
+          "runs": [
+            {
+              "placeholder": "Which species did you see?"
+            }
+          ]
+        },
+        {
+          "style": "ItemCard",
+          "runs": [
+            {
+              "placeholder": "Where did they land?"
+            }
+          ]
+        },
+        {
+          "style": "HeadingCard",
+          "text": "NEXT VISIT"
+        },
+        {
+          "style": "ItemCard",
+          "runs": [
+            {
+              "placeholder": "What would you look for next time?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
